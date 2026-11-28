@@ -5,7 +5,6 @@ player_id,player,team,height,pos
 4592699,Enrique Freeman,MIN,81.0,F
 4431734,Tristan Enaruna,CLE,80.0,F
 4433159,Dalen Terry,OKC,78.0,G
-4596528,Lawson Lovering,LAL,85.0,C
 4585618,Keshon Gilbert,ATL,76.0,G
 4433268,Trey Alexander,UTA,77.0,G
 4278039,Nickeil Alexander-Walker,ATL,77.0,G
@@ -266,6 +265,7 @@ player_id,player,team,height,pos
 5105550,GG Jackson,MEM,81.0,F
 4065733,Ty Jerome,MEM,77.0,G
 5231919,Karim Lopez,MEM,80.0,F
+4596528,Lawson Lovering,MEM,85.0,C
 4683934,Jahmai Mashack,MEM,75.0,G
 4594326,Kris Murray,MEM,80.0,F
 4431785,Scotty Pippen Jr.,MEM,74.0,G
