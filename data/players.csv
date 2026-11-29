@@ -7,6 +7,7 @@ player_id,player,team,height,pos
 4433159,Dalen Terry,OKC,78.0,G
 4585618,Keshon Gilbert,ATL,76.0,G
 4433268,Trey Alexander,UTA,77.0,G
+5289900,Mohamed Diawara,NYK,81.0,F
 4278039,Nickeil Alexander-Walker,ATL,77.0,G
 4684443,Rafael Castro,ATL,81.0,F
 4869342,Dyson Daniels,ATL,79.0,G
@@ -353,7 +354,6 @@ player_id,player,team,height,pos
 3934672,Jalen Brunson,NYK,74.0,G
 2528426,Jordan Clarkson,NYK,77.0,G
 5211983,Pacome Dadiet,NYK,81.0,F
-5289900,Mohamed Diawara,NYK,81.0,F
 6585,Andre Drummond,NYK,83.0,C
 3062679,Josh Hart,NYK,77.0,G
 4897943,Dalton Knecht,NYK,78.0,F
