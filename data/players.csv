@@ -7,6 +7,7 @@ player_id,player,team,height,pos
 4433159,Dalen Terry,OKC,78.0,G
 4585618,Keshon Gilbert,ATL,76.0,G
 4433268,Trey Alexander,UTA,77.0,G
+4065673,Tony Bradley,UTA,82.0,C
 4278039,Nickeil Alexander-Walker,ATL,77.0,G
 4684443,Rafael Castro,ATL,81.0,F
 4869342,Dyson Daniels,ATL,79.0,G
@@ -331,6 +332,7 @@ player_id,player,team,height,pos
 4397136,Saddiq Bey,NOP,80.0,F
 4712862,Malik Dia,NOP,81.0,F
 5144091,Jeremiah Fears,NOP,75.0,G
+4437244,Jalen Green,NOP,76.0,G
 5170947,AJ Johnson,NOP,77.0,G
 4277813,Herbert Jones,NOP,79.0,F
 3442,DeAndre Jordan,NOP,83.0,C
@@ -339,7 +341,6 @@ player_id,player,team,height,pos
 4576086,Bryce McGowens,NOP,78.0,G
 5061589,Yves Missi,NOP,83.0,C
 4397688,Trey Murphy III,NOP,80.0,F
-3907497,Dejounte Murray,NOP,76.0,G
 4703115,Jaron Pierre Jr.,NOP,78.0,G
 4277956,Jordan Poole,NOP,76.0,G
 4869780,Derik Queen,NOP,81.0,C
@@ -424,10 +425,10 @@ player_id,player,team,height,pos
 5105977,Rasheer Fleming,PHX,81.0,F
 4278585,Collin Gillespie,PHX,73.0,G
 4278402,Jordan Goodwin,PHX,75.0,G
-4437244,Jalen Green,PHX,76.0,G
 4601023,Oso Ighodaro,PHX,83.0,F
 3913174,Luke Kennard,PHX,77.0,G
 5203685,Khaman Maluach,PHX,86.0,C
+3907497,Dejounte Murray,PHX,76.0,G
 5041953,Koa Peat,PHX,80.0,F
 4066268,Duop Reath,PHX,81.0,C
 4592714,Pat Spencer,PHX,74.0,G
@@ -505,7 +506,6 @@ player_id,player,team,height,pos
 4684682,Jonas Aidoo,UTA,83.0,C
 4873138,Ace Bailey,UTA,81.0,G
 4277919,Mo Bamba,UTA,84.0,C
-4065673,Tony Bradley,UTA,82.0,C
 4683736,Kobe Bufkin,UTA,76.0,G
 4683766,Isaiah Collier,UTA,76.0,G
 4684793,Kyle Filipowski,UTA,83.0,F
@@ -520,6 +520,7 @@ player_id,player,team,height,pos
 4065663,Josh Okogie,UTA,76.0,G
 5041955,Darryn Peterson,UTA,77.0,G
 5105839,Brice Sensabaugh,UTA,78.0,F
+4432174,Cam Thomas,UTA,75.0,G
 4278129,Deandre Ayton,WAS,84.0,C
 4432187,Reece Beekman,WAS,75.0,G
 4845374,Bub Carrington,WAS,76.0,G

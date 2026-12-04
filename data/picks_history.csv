@@ -4219,120 +4219,153 @@ pick_id,date,kind,tier,game_id,player_id,player,team,stat,side,line,prob,fair,ed
 2026-11-29|5175737|ftm|over|3.5|shadow|shadow,2026-11-29,shadow,Shadow test,401910059,5175737,Yaxel Lendeborg,GSW,ftm,over,3.5,0.7609,,,,miss,3.0
 2026-11-29|3913176|ftm|under|3.5|shadow|shadow,2026-11-29,shadow,Shadow test,401910059,3913176,Brandon Ingram,LAC,ftm,under,3.5,0.5452,,,,hit,0.0
 2026-11-29|4396907|ftm|over|2.5|shadow|shadow,2026-11-29,shadow,Shadow test,401910059,4396907,Darius Garland,LAC,ftm,over,2.5,0.5781,,,,miss,1.0
-2026-11-30|4397424|fg3m|under|0.5|card|likely,2026-11-30,card,Most likely,401910065,4397424,Neemias Queta,BOS,fg3m,under,0.5,0.8508,0.8522,-0.0014,-830.0,pending,
-2026-11-30|4278078|ast|under|1.5|card|likely,2026-11-30,card,Most likely,401910065,4278078,P.J. Washington,DAL,ast,under,1.5,0.6279,0.5867,0.0411,-167.0,pending,
-2026-11-30|4395725|ra|under|9.5|card|likely,2026-11-30,card,Most likely,401910066,4395725,Tyler Herro,MIL,ra,under,9.5,0.5909,0.5523,0.0387,-144.0,pending,
-2026-11-30|3134907|ra|under|7.5|card|fair,2026-11-30,card,Fair price,401910066,3134907,Kyle Kuzma,MIL,ra,under,7.5,0.5771,0.5343,0.0428,-133.0,pending,
-2026-11-30|3945274|ra|under|13.5|card|fair,2026-11-30,card,Fair price,401910064,3945274,Luka Doncic,LAL,ra,under,13.5,0.5768,0.5314,0.0454,-131.0,pending,
-2026-11-30|3064514|ast|under|4.5|card|fair,2026-11-30,card,Fair price,401910063,3064514,Julius Randle,BKN,ast,under,4.5,0.5689,0.5212,0.0477,-126.0,pending,
-2026-11-30|3134907|pr|under|18.5|card|fair,2026-11-30,card,Fair price,401910066,3134907,Kyle Kuzma,MIL,pr,under,18.5,0.5686,0.5232,0.0453,-127.0,pending,
-2026-11-30|4592691|pa|under|7.5|card|fair,2026-11-30,card,Fair price,401910064,4592691,Jake LaRavia,LAL,pa,under,7.5,0.5682,0.5343,0.0339,-133.0,pending,
-2026-11-30|4591725|pra|under|22.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pra,under,22.5,0.5637,0.5203,0.0434,-125.0,pending,
-2026-11-30|4278104|pts|under|19.5|card|fair,2026-11-30,card,Fair price,401910063,4278104,Michael Porter Jr.,BKN,pts,under,19.5,0.5637,0.5218,0.0419,-124.0,pending,
-2026-11-30|4278104|pa|under|21.5|card|fair,2026-11-30,card,Fair price,401910063,4278104,Michael Porter Jr.,BKN,pa,under,21.5,0.5585,0.5162,0.0422,-123.0,pending,
-2026-11-30|4591725|pr|under|17.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pr,under,17.5,0.5574,0.5162,0.0412,-123.0,pending,
-2026-11-30|4395725|pra|under|30.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,pra,under,30.5,0.5564,0.5192,0.0373,-125.0,pending,
-2026-11-30|3202|pr|under|25.5|card|fair,2026-11-30,card,Fair price,401910064,3202,Kevin Durant,HOU,pr,under,25.5,0.549,0.5122,0.0369,-121.0,pending,
-2026-11-30|4395725|fg3m|under|2.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,fg3m,under,2.5,0.5413,0.5244,0.0169,-127.0,pending,
-2026-11-30|4591725|pa|under|17.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pa,under,17.5,0.5413,0.4949,0.0463,-112.0,pending,
-2026-11-30|4432639|pa|under|15.5|card|fair,2026-11-30,card,Fair price,401910064,4432639,Jabari Smith Jr.,HOU,pa,under,15.5,0.5397,0.5,0.0397,-115.0,pending,
-2026-11-30|4591725|pts|under|12.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pts,under,12.5,0.538,0.4948,0.0432,-110.0,pending,
-2026-11-30|4395628|reb|over|5.5|card|fair,2026-11-30,card,Fair price,401910067,4395628,Zion Williamson,NOP,reb,over,5.5,0.5377,0.5343,0.0034,-133.0,pending,
-2026-11-30|4278078|fg3m|over|1.5|card|fair,2026-11-30,card,Fair price,401910065,4278078,P.J. Washington,DAL,fg3m,over,1.5,0.5345,0.5567,-0.0221,-147.0,pending,
-2026-11-30|4395725|pts|under|20.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,pts,under,20.5,0.5342,0.4979,0.0363,-112.0,pending,
-2026-11-30|4395725|pa|under|25.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,pa,under,25.5,0.5337,0.4949,0.0388,-112.0,pending,
-2026-11-30|3134907|pra|under|20.5|card|fair,2026-11-30,card,Fair price,401910066,3134907,Kyle Kuzma,MIL,pra,under,20.5,0.5327,0.4847,0.048,-107.0,pending,
-2026-11-30|5101761|ra|under|5.5|card|fair,2026-11-30,card,Fair price,401910063,5101761,Mikel Brown Jr.,BKN,ra,under,5.5,0.5214,0.4686,0.0528,100.0,pending,
-2026-11-30|4591725|ast|under|4.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,ast,under,4.5,0.5202,0.4686,0.0517,100.0,pending,
-2026-11-30|4278073|fgm|over|11.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278073,Shai Gilgeous-Alexander,OKC,fgm,over,11.5,0.5053,,,,pending,
-2026-11-30|3064514|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,3064514,Julius Randle,BKN,fgm,under,7.5,0.5693,,,,pending,
-2026-11-30|4900671|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4900671,Ajay Mitchell,OKC,fgm,under,7.5,0.612,,,,pending,
-2026-11-30|4278104|fgm|under|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278104,Michael Porter Jr.,BKN,fgm,under,6.5,0.5605,,,,pending,
-2026-11-30|4683778|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4683778,Jared McCain,OKC,fgm,under,5.0,0.5157,,,,pending,
-2026-11-30|5101761|fgm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,5101761,Mikel Brown Jr.,BKN,fgm,under,4.5,0.6324,,,,pending,
-2026-11-30|4278073|fta|over|8.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278073,Shai Gilgeous-Alexander,OKC,fta,over,8.5,0.5459,,,,pending,
-2026-11-30|3064514|fta|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,3064514,Julius Randle,BKN,fta,under,6.0,0.607,,,,pending,
-2026-11-30|4900671|fta|under|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4900671,Ajay Mitchell,OKC,fta,under,3.5,0.544,,,,pending,
-2026-11-30|4278104|fta|over|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278104,Michael Porter Jr.,BKN,fta,over,3.5,0.5494,,,,pending,
-2026-11-30|5101761|fta|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,5101761,Mikel Brown Jr.,BKN,fta,under,2.5,0.5977,,,,pending,
-2026-11-30|4278073|ftm|over|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278073,Shai Gilgeous-Alexander,OKC,ftm,over,6.5,0.5817,,,,pending,
-2026-11-30|3064514|ftm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,3064514,Julius Randle,BKN,ftm,under,4.5,0.5174,,,,pending,
-2026-11-30|4278104|ftm|over|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278104,Michael Porter Jr.,BKN,ftm,over,2.5,0.6214,,,,pending,
-2026-11-30|4900671|ftm|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4900671,Ajay Mitchell,OKC,ftm,under,2.5,0.5051,,,,pending,
-2026-11-30|4683778|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4683778,Jared McCain,OKC,ftm,under,1.5,0.5699,,,,pending,
-2026-11-30|3945274|fgm|over|10.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3945274,Luka Doncic,LAL,fgm,over,10.0,0.6467,,,,pending,
-2026-11-30|4871144|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4871144,Alperen Sengun,HOU,fgm,under,7.5,0.5206,,,,pending,
-2026-11-30|3202|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3202,Kevin Durant,HOU,fgm,under,7.5,0.5889,,,,pending,
-2026-11-30|4684740|fgm|under|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4684740,Amen Thompson,HOU,fgm,under,6.5,0.5535,,,,pending,
-2026-11-30|4432639|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4432639,Jabari Smith Jr.,HOU,fgm,under,5.0,0.5165,,,,pending,
-2026-11-30|2991230|fgm|over|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,2991230,Fred VanVleet,HOU,fgm,over,4.5,0.5092,,,,pending,
-2026-11-30|3945274|fta|under|8.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3945274,Luka Doncic,LAL,fta,under,8.5,0.6216,,,,pending,
-2026-11-30|4871144|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4871144,Alperen Sengun,HOU,fta,under,5.5,0.5831,,,,pending,
-2026-11-30|3202|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3202,Kevin Durant,HOU,fta,under,5.5,0.5012,,,,pending,
-2026-11-30|4066457|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4066457,Austin Reaves,LAL,fta,under,5.5,0.5215,,,,pending,
-2026-11-30|4684740|fta|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4684740,Amen Thompson,HOU,fta,over,4.0,0.576,,,,pending,
-2026-11-30|4433192|fta|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4433192,Tari Eason,HOU,fta,under,1.5,0.6749,,,,pending,
-2026-11-30|4592691|fta|under|0.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4592691,Jake LaRavia,LAL,fta,under,0.5,0.5174,,,,pending,
-2026-11-30|3945274|ftm|under|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3945274,Luka Doncic,LAL,ftm,under,7.0,0.6174,,,,pending,
-2026-11-30|4066457|ftm|over|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4066457,Austin Reaves,LAL,ftm,over,4.5,0.5328,,,,pending,
-2026-11-30|3202|ftm|over|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3202,Kevin Durant,HOU,ftm,over,4.5,0.5297,,,,pending,
-2026-11-30|4871144|ftm|under|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4871144,Alperen Sengun,HOU,ftm,under,3.5,0.5254,,,,pending,
-2026-11-30|4684740|ftm|over|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4684740,Amen Thompson,HOU,ftm,over,3.0,0.5084,,,,pending,
-2026-11-30|4432639|ftm|over|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4432639,Jabari Smith Jr.,HOU,ftm,over,1.5,0.502,,,,pending,
-2026-11-30|2991230|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,2991230,Fred VanVleet,HOU,ftm,under,1.5,0.7492,,,,pending,
-2026-11-30|4065648|fgm|under|9.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4065648,Jayson Tatum,BOS,fgm,under,9.5,0.6332,,,,pending,
-2026-11-30|5041939|fgm|over|8.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,5041939,Cooper Flagg,DAL,fgm,over,8.0,0.5529,,,,pending,
-2026-11-30|6442|fgm|over|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,6442,Kyrie Irving,DAL,fgm,over,7.0,0.5952,,,,pending,
-2026-11-30|4066354|fgm|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4066354,Payton Pritchard,BOS,fgm,under,5.5,0.6461,,,,pending,
-2026-11-30|3078576|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,3078576,Derrick White,BOS,fgm,under,5.0,0.6114,,,,pending,
-2026-11-30|4397424|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4397424,Neemias Queta,BOS,fgm,under,5.0,0.6416,,,,pending,
-2026-11-30|4278594|fgm|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4278594,Naji Marshall,DAL,fgm,over,4.0,0.5374,,,,pending,
-2026-11-30|4065648|fta|under|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4065648,Jayson Tatum,BOS,fta,under,7.0,0.5389,,,,pending,
-2026-11-30|5041939|fta|over|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,5041939,Cooper Flagg,DAL,fta,over,6.0,0.5535,,,,pending,
-2026-11-30|4066354|fta|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4066354,Payton Pritchard,BOS,fta,under,1.5,0.6516,,,,pending,
-2026-11-30|6442|fta|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,6442,Kyrie Irving,DAL,fta,under,3.0,0.6358,,,,pending,
-2026-11-30|5041939|ftm|over|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,5041939,Cooper Flagg,DAL,ftm,over,5.0,0.5662,,,,pending,
-2026-11-30|4065648|ftm|over|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4065648,Jayson Tatum,BOS,ftm,over,5.0,0.5448,,,,pending,
-2026-11-30|6442|ftm|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,6442,Kyrie Irving,DAL,ftm,under,2.5,0.6022,,,,pending,
-2026-11-30|4278594|ftm|over|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4278594,Naji Marshall,DAL,ftm,over,1.5,0.5011,,,,pending,
-2026-11-30|4397424|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4397424,Neemias Queta,BOS,ftm,under,1.5,0.5108,,,,pending,
-2026-11-30|4066354|ftm|over|0.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4066354,Payton Pritchard,BOS,ftm,over,0.5,0.5366,,,,pending,
-2026-11-30|4066259|fgm|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4066259,De'Aaron Fox,SAS,fgm,under,6.0,0.7972,,,,pending,
-2026-11-30|4395630|fgm|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395630,Devin Vassell,SAS,fgm,under,6.0,0.8603,,,,pending,
-2026-11-30|3134907|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,3134907,Kyle Kuzma,MIL,fgm,under,5.0,0.5881,,,,pending,
-2026-11-30|4592479|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4592479,Julian Champagnie,SAS,fgm,under,5.0,0.7039,,,,pending,
-2026-11-30|5082206|fgm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,5082206,Brayden Burries,MIL,fgm,under,4.5,0.5312,,,,pending,
-2026-11-30|4845367|fta|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4845367,Stephon Castle,SAS,fta,under,6.0,0.7572,,,,pending,
-2026-11-30|4395725|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395725,Tyler Herro,MIL,fta,under,4.0,0.6019,,,,pending,
-2026-11-30|4066259|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4066259,De'Aaron Fox,SAS,fta,under,4.0,0.5562,,,,pending,
-2026-11-30|5082206|fta|over|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,5082206,Brayden Burries,MIL,fta,over,2.5,0.5268,,,,pending,
-2026-11-30|4395630|fta|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395630,Devin Vassell,SAS,fta,under,2.5,0.58,,,,pending,
-2026-11-30|4592479|fta|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4592479,Julian Champagnie,SAS,fta,under,1.5,0.6201,,,,pending,
-2026-11-30|4845367|ftm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4845367,Stephon Castle,SAS,ftm,under,4.5,0.6831,,,,pending,
-2026-11-30|4066259|ftm|over|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4066259,De'Aaron Fox,SAS,ftm,over,2.5,0.6051,,,,pending,
-2026-11-30|3134907|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,3134907,Kyle Kuzma,MIL,ftm,under,1.5,0.663,,,,pending,
-2026-11-30|4395725|ftm|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395725,Tyler Herro,MIL,ftm,under,3.0,0.5131,,,,pending,
-2026-11-30|5142620|fgm|under|9.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5142620,Darius Acuff Jr.,SAC,fgm,under,9.5,0.5434,,,,pending,
-2026-11-30|5144091|fgm|under|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5144091,Jeremiah Fears,NOP,fgm,under,7.0,0.6066,,,,pending,
-2026-11-30|3155942|fgm|under|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,3155942,Domantas Sabonis,SAC,fgm,under,6.5,0.6178,,,,pending,
-2026-11-30|4397136|fgm|over|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4397136,Saddiq Bey,NOP,fgm,over,5.5,0.5468,,,,pending,
-2026-11-30|4065732|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4065732,De'Andre Hunter,SAC,fgm,under,5.0,0.5265,,,,pending,
-2026-11-30|4594327|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4594327,Keegan Murray,SAC,fgm,under,5.0,0.5594,,,,pending,
-2026-11-30|4277956|fgm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4277956,Jordan Poole,NOP,fgm,under,4.5,0.5802,,,,pending,
-2026-11-30|4395628|fta|over|8.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4395628,Zion Williamson,NOP,fta,over,8.0,0.5803,,,,pending,
-2026-11-30|5142620|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5142620,Darius Acuff Jr.,SAC,fta,under,5.5,0.5417,,,,pending,
-2026-11-30|4065732|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4065732,De'Andre Hunter,SAC,fta,under,4.0,0.5375,,,,pending,
-2026-11-30|4277956|fta|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4277956,Jordan Poole,NOP,fta,over,4.0,0.6027,,,,pending,
-2026-11-30|4397136|fta|over|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4397136,Saddiq Bey,NOP,fta,over,3.5,0.557,,,,pending,
-2026-11-30|5144091|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5144091,Jeremiah Fears,NOP,fta,under,4.0,0.5367,,,,pending,
-2026-11-30|3155942|fta|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,3155942,Domantas Sabonis,SAC,fta,over,4.0,0.6211,,,,pending,
-2026-11-30|4395628|ftm|over|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4395628,Zion Williamson,NOP,ftm,over,6.0,0.5664,,,,pending,
-2026-11-30|5142620|ftm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5142620,Darius Acuff Jr.,SAC,ftm,under,4.5,0.5193,,,,pending,
-2026-11-30|4277956|ftm|over|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4277956,Jordan Poole,NOP,ftm,over,3.5,0.5886,,,,pending,
-2026-11-30|4065732|ftm|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4065732,De'Andre Hunter,SAC,ftm,under,3.0,0.5177,,,,pending,
-2026-11-30|3155942|ftm|over|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,3155942,Domantas Sabonis,SAC,ftm,over,3.0,0.6169,,,,pending,
-2026-11-30|4397136|ftm|over|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4397136,Saddiq Bey,NOP,ftm,over,3.0,0.5436,,,,pending,
-2026-11-30|5144091|ftm|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5144091,Jeremiah Fears,NOP,ftm,under,3.0,0.5127,,,,pending,
-2026-11-30|3134907|ra|under|7.5|card|prizepicks,2026-11-30,card,PrizePicks,401910066,3134907,Kyle Kuzma,MIL,ra,under,7.5,0.5771,0.5343,0.0771,,pending,
-2026-11-30|4066354|pa|under|19.5|card|prizepicks,2026-11-30,card,PrizePicks,401910065,4066354,Payton Pritchard,BOS,pa,under,19.5,0.5718,0.5244,0.0718,,pending,
-2026-11-30|2991230|ast|under|5.0|card|prizepicks,2026-11-30,card,PrizePicks,401910064,2991230,Fred VanVleet,HOU,ast,under,5.0,0.5802,0.5434,0.0802,,pending,
+2026-11-30|4397424|fg3m|under|0.5|card|likely,2026-11-30,card,Most likely,401910065,4397424,Neemias Queta,BOS,fg3m,under,0.5,0.8508,0.8522,-0.0014,-830.0,hit,0.0
+2026-11-30|4278078|ast|under|1.5|card|likely,2026-11-30,card,Most likely,401910065,4278078,P.J. Washington,DAL,ast,under,1.5,0.6279,0.5867,0.0411,-167.0,miss,2.0
+2026-11-30|4395725|ra|under|9.5|card|likely,2026-11-30,card,Most likely,401910066,4395725,Tyler Herro,MIL,ra,under,9.5,0.5909,0.5523,0.0387,-144.0,miss,10.0
+2026-11-30|3134907|ra|under|7.5|card|fair,2026-11-30,card,Fair price,401910066,3134907,Kyle Kuzma,MIL,ra,under,7.5,0.5771,0.5343,0.0428,-133.0,miss,11.0
+2026-11-30|3945274|ra|under|13.5|card|fair,2026-11-30,card,Fair price,401910064,3945274,Luka Doncic,LAL,ra,under,13.5,0.5768,0.5314,0.0454,-131.0,hit,10.0
+2026-11-30|3064514|ast|under|4.5|card|fair,2026-11-30,card,Fair price,401910063,3064514,Julius Randle,BKN,ast,under,4.5,0.5689,0.5212,0.0477,-126.0,hit,4.0
+2026-11-30|3134907|pr|under|18.5|card|fair,2026-11-30,card,Fair price,401910066,3134907,Kyle Kuzma,MIL,pr,under,18.5,0.5686,0.5232,0.0453,-127.0,miss,27.0
+2026-11-30|4592691|pa|under|7.5|card|fair,2026-11-30,card,Fair price,401910064,4592691,Jake LaRavia,LAL,pa,under,7.5,0.5682,0.5343,0.0339,-133.0,hit,7.0
+2026-11-30|4591725|pra|under|22.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pra,under,22.5,0.5637,0.5203,0.0434,-125.0,miss,36.0
+2026-11-30|4278104|pts|under|19.5|card|fair,2026-11-30,card,Fair price,401910063,4278104,Michael Porter Jr.,BKN,pts,under,19.5,0.5637,0.5218,0.0419,-124.0,miss,24.0
+2026-11-30|4278104|pa|under|21.5|card|fair,2026-11-30,card,Fair price,401910063,4278104,Michael Porter Jr.,BKN,pa,under,21.5,0.5585,0.5162,0.0422,-123.0,miss,29.0
+2026-11-30|4591725|pr|under|17.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pr,under,17.5,0.5574,0.5162,0.0412,-123.0,miss,28.0
+2026-11-30|4395725|pra|under|30.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,pra,under,30.5,0.5564,0.5192,0.0373,-125.0,hit,29.0
+2026-11-30|3202|pr|under|25.5|card|fair,2026-11-30,card,Fair price,401910064,3202,Kevin Durant,HOU,pr,under,25.5,0.549,0.5122,0.0369,-121.0,hit,19.0
+2026-11-30|4395725|fg3m|under|2.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,fg3m,under,2.5,0.5413,0.5244,0.0169,-127.0,hit,2.0
+2026-11-30|4591725|pa|under|17.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pa,under,17.5,0.5413,0.4949,0.0463,-112.0,miss,29.0
+2026-11-30|4432639|pa|under|15.5|card|fair,2026-11-30,card,Fair price,401910064,4432639,Jabari Smith Jr.,HOU,pa,under,15.5,0.5397,0.5,0.0397,-115.0,miss,20.0
+2026-11-30|4591725|pts|under|12.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,pts,under,12.5,0.538,0.4948,0.0432,-110.0,miss,21.0
+2026-11-30|4395628|reb|over|5.5|card|fair,2026-11-30,card,Fair price,401910067,4395628,Zion Williamson,NOP,reb,over,5.5,0.5377,0.5343,0.0034,-133.0,hit,12.0
+2026-11-30|4278078|fg3m|over|1.5|card|fair,2026-11-30,card,Fair price,401910065,4278078,P.J. Washington,DAL,fg3m,over,1.5,0.5345,0.5567,-0.0221,-147.0,miss,1.0
+2026-11-30|4395725|pts|under|20.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,pts,under,20.5,0.5342,0.4979,0.0363,-112.0,hit,19.0
+2026-11-30|4395725|pa|under|25.5|card|fair,2026-11-30,card,Fair price,401910066,4395725,Tyler Herro,MIL,pa,under,25.5,0.5337,0.4949,0.0388,-112.0,hit,25.0
+2026-11-30|3134907|pra|under|20.5|card|fair,2026-11-30,card,Fair price,401910066,3134907,Kyle Kuzma,MIL,pra,under,20.5,0.5327,0.4847,0.048,-107.0,miss,29.0
+2026-11-30|5101761|ra|under|5.5|card|fair,2026-11-30,card,Fair price,401910063,5101761,Mikel Brown Jr.,BKN,ra,under,5.5,0.5214,0.4686,0.0528,100.0,miss,8.0
+2026-11-30|4591725|ast|under|4.5|card|fair,2026-11-30,card,Fair price,401910066,4591725,Ryan Rollins,MIL,ast,under,4.5,0.5202,0.4686,0.0517,100.0,miss,8.0
+2026-11-30|4278073|fgm|over|11.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278073,Shai Gilgeous-Alexander,OKC,fgm,over,11.5,0.5053,,,,hit,13.0
+2026-11-30|3064514|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,3064514,Julius Randle,BKN,fgm,under,7.5,0.5693,,,,hit,6.0
+2026-11-30|4900671|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4900671,Ajay Mitchell,OKC,fgm,under,7.5,0.612,,,,hit,7.0
+2026-11-30|4278104|fgm|under|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278104,Michael Porter Jr.,BKN,fgm,under,6.5,0.5605,,,,miss,9.0
+2026-11-30|4683778|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4683778,Jared McCain,OKC,fgm,under,5.0,0.5157,,,,miss,9.0
+2026-11-30|5101761|fgm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,5101761,Mikel Brown Jr.,BKN,fgm,under,4.5,0.6324,,,,hit,4.0
+2026-11-30|4278073|fta|over|8.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278073,Shai Gilgeous-Alexander,OKC,fta,over,8.5,0.5459,,,,miss,3.0
+2026-11-30|3064514|fta|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,3064514,Julius Randle,BKN,fta,under,6.0,0.607,,,,push,6.0
+2026-11-30|4900671|fta|under|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4900671,Ajay Mitchell,OKC,fta,under,3.5,0.544,,,,hit,1.0
+2026-11-30|4278104|fta|over|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278104,Michael Porter Jr.,BKN,fta,over,3.5,0.5494,,,,miss,0.0
+2026-11-30|5101761|fta|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,5101761,Mikel Brown Jr.,BKN,fta,under,2.5,0.5977,,,,hit,0.0
+2026-11-30|4278073|ftm|over|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278073,Shai Gilgeous-Alexander,OKC,ftm,over,6.5,0.5817,,,,miss,3.0
+2026-11-30|3064514|ftm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,3064514,Julius Randle,BKN,ftm,under,4.5,0.5174,,,,hit,4.0
+2026-11-30|4278104|ftm|over|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4278104,Michael Porter Jr.,BKN,ftm,over,2.5,0.6214,,,,miss,0.0
+2026-11-30|4900671|ftm|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4900671,Ajay Mitchell,OKC,ftm,under,2.5,0.5051,,,,hit,1.0
+2026-11-30|4683778|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910063,4683778,Jared McCain,OKC,ftm,under,1.5,0.5699,,,,hit,0.0
+2026-11-30|3945274|fgm|over|10.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3945274,Luka Doncic,LAL,fgm,over,10.0,0.6467,,,,miss,9.0
+2026-11-30|4871144|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4871144,Alperen Sengun,HOU,fgm,under,7.5,0.5206,,,,miss,10.0
+2026-11-30|3202|fgm|under|7.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3202,Kevin Durant,HOU,fgm,under,7.5,0.5889,,,,hit,5.0
+2026-11-30|4684740|fgm|under|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4684740,Amen Thompson,HOU,fgm,under,6.5,0.5535,,,,miss,9.0
+2026-11-30|4432639|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4432639,Jabari Smith Jr.,HOU,fgm,under,5.0,0.5165,,,,miss,6.0
+2026-11-30|2991230|fgm|over|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,2991230,Fred VanVleet,HOU,fgm,over,4.5,0.5092,,,,miss,3.0
+2026-11-30|3945274|fta|under|8.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3945274,Luka Doncic,LAL,fta,under,8.5,0.6216,,,,hit,6.0
+2026-11-30|4871144|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4871144,Alperen Sengun,HOU,fta,under,5.5,0.5831,,,,miss,8.0
+2026-11-30|3202|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3202,Kevin Durant,HOU,fta,under,5.5,0.5012,,,,hit,3.0
+2026-11-30|4066457|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4066457,Austin Reaves,LAL,fta,under,5.5,0.5215,,,,hit,3.0
+2026-11-30|4684740|fta|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4684740,Amen Thompson,HOU,fta,over,4.0,0.576,,,,miss,3.0
+2026-11-30|4433192|fta|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4433192,Tari Eason,HOU,fta,under,1.5,0.6749,,,,hit,0.0
+2026-11-30|4592691|fta|under|0.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4592691,Jake LaRavia,LAL,fta,under,0.5,0.5174,,,,hit,0.0
+2026-11-30|3945274|ftm|under|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3945274,Luka Doncic,LAL,ftm,under,7.0,0.6174,,,,hit,6.0
+2026-11-30|4066457|ftm|over|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4066457,Austin Reaves,LAL,ftm,over,4.5,0.5328,,,,miss,3.0
+2026-11-30|3202|ftm|over|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,3202,Kevin Durant,HOU,ftm,over,4.5,0.5297,,,,miss,3.0
+2026-11-30|4871144|ftm|under|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4871144,Alperen Sengun,HOU,ftm,under,3.5,0.5254,,,,miss,6.0
+2026-11-30|4684740|ftm|over|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4684740,Amen Thompson,HOU,ftm,over,3.0,0.5084,,,,miss,2.0
+2026-11-30|4432639|ftm|over|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,4432639,Jabari Smith Jr.,HOU,ftm,over,1.5,0.502,,,,hit,4.0
+2026-11-30|2991230|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910064,2991230,Fred VanVleet,HOU,ftm,under,1.5,0.7492,,,,hit,1.0
+2026-11-30|4065648|fgm|under|9.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4065648,Jayson Tatum,BOS,fgm,under,9.5,0.6332,,,,hit,7.0
+2026-11-30|5041939|fgm|over|8.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,5041939,Cooper Flagg,DAL,fgm,over,8.0,0.5529,,,,miss,5.0
+2026-11-30|6442|fgm|over|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,6442,Kyrie Irving,DAL,fgm,over,7.0,0.5952,,,,miss,3.0
+2026-11-30|4066354|fgm|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4066354,Payton Pritchard,BOS,fgm,under,5.5,0.6461,,,,miss,6.0
+2026-11-30|3078576|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,3078576,Derrick White,BOS,fgm,under,5.0,0.6114,,,,push,5.0
+2026-11-30|4397424|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4397424,Neemias Queta,BOS,fgm,under,5.0,0.6416,,,,push,5.0
+2026-11-30|4278594|fgm|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4278594,Naji Marshall,DAL,fgm,over,4.0,0.5374,,,,push,4.0
+2026-11-30|4065648|fta|under|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4065648,Jayson Tatum,BOS,fta,under,7.0,0.5389,,,,miss,10.0
+2026-11-30|5041939|fta|over|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,5041939,Cooper Flagg,DAL,fta,over,6.0,0.5535,,,,miss,5.0
+2026-11-30|4066354|fta|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4066354,Payton Pritchard,BOS,fta,under,1.5,0.6516,,,,miss,2.0
+2026-11-30|6442|fta|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,6442,Kyrie Irving,DAL,fta,under,3.0,0.6358,,,,miss,9.0
+2026-11-30|5041939|ftm|over|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,5041939,Cooper Flagg,DAL,ftm,over,5.0,0.5662,,,,push,5.0
+2026-11-30|4065648|ftm|over|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4065648,Jayson Tatum,BOS,ftm,over,5.0,0.5448,,,,hit,6.0
+2026-11-30|6442|ftm|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,6442,Kyrie Irving,DAL,ftm,under,2.5,0.6022,,,,miss,8.0
+2026-11-30|4278594|ftm|over|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4278594,Naji Marshall,DAL,ftm,over,1.5,0.5011,,,,miss,1.0
+2026-11-30|4397424|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4397424,Neemias Queta,BOS,ftm,under,1.5,0.5108,,,,miss,2.0
+2026-11-30|4066354|ftm|over|0.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910065,4066354,Payton Pritchard,BOS,ftm,over,0.5,0.5366,,,,hit,1.0
+2026-11-30|4066259|fgm|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4066259,De'Aaron Fox,SAS,fgm,under,6.0,0.7972,,,,miss,7.0
+2026-11-30|4395630|fgm|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395630,Devin Vassell,SAS,fgm,under,6.0,0.8603,,,,hit,5.0
+2026-11-30|3134907|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,3134907,Kyle Kuzma,MIL,fgm,under,5.0,0.5881,,,,miss,8.0
+2026-11-30|4592479|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4592479,Julian Champagnie,SAS,fgm,under,5.0,0.7039,,,,miss,8.0
+2026-11-30|5082206|fgm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,5082206,Brayden Burries,MIL,fgm,under,4.5,0.5312,,,,hit,3.0
+2026-11-30|4845367|fta|under|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4845367,Stephon Castle,SAS,fta,under,6.0,0.7572,,,,hit,3.0
+2026-11-30|4395725|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395725,Tyler Herro,MIL,fta,under,4.0,0.6019,,,,hit,3.0
+2026-11-30|4066259|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4066259,De'Aaron Fox,SAS,fta,under,4.0,0.5562,,,,hit,2.0
+2026-11-30|5082206|fta|over|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,5082206,Brayden Burries,MIL,fta,over,2.5,0.5268,,,,miss,2.0
+2026-11-30|4395630|fta|under|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395630,Devin Vassell,SAS,fta,under,2.5,0.58,,,,hit,2.0
+2026-11-30|4592479|fta|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4592479,Julian Champagnie,SAS,fta,under,1.5,0.6201,,,,miss,4.0
+2026-11-30|4845367|ftm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4845367,Stephon Castle,SAS,ftm,under,4.5,0.6831,,,,hit,2.0
+2026-11-30|4066259|ftm|over|2.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4066259,De'Aaron Fox,SAS,ftm,over,2.5,0.6051,,,,miss,2.0
+2026-11-30|3134907|ftm|under|1.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,3134907,Kyle Kuzma,MIL,ftm,under,1.5,0.663,,,,hit,0.0
+2026-11-30|4395725|ftm|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910066,4395725,Tyler Herro,MIL,ftm,under,3.0,0.5131,,,,push,3.0
+2026-11-30|5142620|fgm|under|9.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5142620,Darius Acuff Jr.,SAC,fgm,under,9.5,0.5434,,,,miss,14.0
+2026-11-30|5144091|fgm|under|7.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5144091,Jeremiah Fears,NOP,fgm,under,7.0,0.6066,,,,hit,6.0
+2026-11-30|3155942|fgm|under|6.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,3155942,Domantas Sabonis,SAC,fgm,under,6.5,0.6178,,,,hit,2.0
+2026-11-30|4397136|fgm|over|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4397136,Saddiq Bey,NOP,fgm,over,5.5,0.5468,,,,miss,3.0
+2026-11-30|4065732|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4065732,De'Andre Hunter,SAC,fgm,under,5.0,0.5265,,,,hit,2.0
+2026-11-30|4594327|fgm|under|5.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4594327,Keegan Murray,SAC,fgm,under,5.0,0.5594,,,,push,5.0
+2026-11-30|4277956|fgm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4277956,Jordan Poole,NOP,fgm,under,4.5,0.5802,,,,hit,3.0
+2026-11-30|4395628|fta|over|8.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4395628,Zion Williamson,NOP,fta,over,8.0,0.5803,,,,push,8.0
+2026-11-30|5142620|fta|under|5.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5142620,Darius Acuff Jr.,SAC,fta,under,5.5,0.5417,,,,hit,2.0
+2026-11-30|4065732|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4065732,De'Andre Hunter,SAC,fta,under,4.0,0.5375,,,,miss,6.0
+2026-11-30|4277956|fta|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4277956,Jordan Poole,NOP,fta,over,4.0,0.6027,,,,miss,2.0
+2026-11-30|4397136|fta|over|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4397136,Saddiq Bey,NOP,fta,over,3.5,0.557,,,,hit,4.0
+2026-11-30|5144091|fta|under|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5144091,Jeremiah Fears,NOP,fta,under,4.0,0.5367,,,,miss,12.0
+2026-11-30|3155942|fta|over|4.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,3155942,Domantas Sabonis,SAC,fta,over,4.0,0.6211,,,,miss,2.0
+2026-11-30|4395628|ftm|over|6.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4395628,Zion Williamson,NOP,ftm,over,6.0,0.5664,,,,miss,4.0
+2026-11-30|5142620|ftm|under|4.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5142620,Darius Acuff Jr.,SAC,ftm,under,4.5,0.5193,,,,hit,2.0
+2026-11-30|4277956|ftm|over|3.5|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4277956,Jordan Poole,NOP,ftm,over,3.5,0.5886,,,,miss,2.0
+2026-11-30|4065732|ftm|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4065732,De'Andre Hunter,SAC,ftm,under,3.0,0.5177,,,,push,3.0
+2026-11-30|3155942|ftm|over|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,3155942,Domantas Sabonis,SAC,ftm,over,3.0,0.6169,,,,miss,2.0
+2026-11-30|4397136|ftm|over|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,4397136,Saddiq Bey,NOP,ftm,over,3.0,0.5436,,,,hit,4.0
+2026-11-30|5144091|ftm|under|3.0|shadow|shadow,2026-11-30,shadow,Shadow test,401910067,5144091,Jeremiah Fears,NOP,ftm,under,3.0,0.5127,,,,miss,9.0
+2026-11-30|3134907|ra|under|7.5|card|prizepicks,2026-11-30,card,PrizePicks,401910066,3134907,Kyle Kuzma,MIL,ra,under,7.5,0.5771,0.5343,0.0771,,miss,11.0
+2026-11-30|4066354|pa|under|19.5|card|prizepicks,2026-11-30,card,PrizePicks,401910065,4066354,Payton Pritchard,BOS,pa,under,19.5,0.5718,0.5244,0.0718,,hit,19.0
+2026-11-30|2991230|ast|under|5.0|card|prizepicks,2026-11-30,card,PrizePicks,401910064,2991230,Fred VanVleet,HOU,ast,under,5.0,0.5802,0.5434,0.0802,,miss,10.0
+2026-12-04|5037871|fg3m|under|1.5|card|likely,2026-12-04,card,Most likely,401909451,5037871,Dylan Harper,SAS,fg3m,under,1.5,0.67,0.6471,0.0229,-222.0,pending,
+2026-12-04|4701230|fg3m|under|1.5|card|likely,2026-12-04,card,Most likely,401909450,4701230,Jalen Johnson,ATL,fg3m,under,1.5,0.6124,0.5867,0.0257,-167.0,pending,
+2026-12-04|4431678|fg3m|under|2.5|card|likely,2026-12-04,card,Most likely,401909450,4431678,Tyrese Maxey,PHI,fg3m,under,2.5,0.5973,0.5746,0.0227,-159.0,pending,
+2026-12-04|4278039|fg3m|under|3.5|card|likely,2026-12-04,card,Most likely,401909450,4278039,Nickeil Alexander-Walker,ATL,fg3m,under,3.5,0.5942,0.5664,0.0278,-153.0,pending,
+2026-12-04|4066259|ast|under|5.5|card|likely,2026-12-04,card,Most likely,401909451,4066259,De'Aaron Fox,SAS,ast,under,5.5,0.5925,0.5497,0.0429,-142.0,pending,
+2026-12-04|1966|ast|under|7.5|card|likely,2026-12-04,card,Most likely,401909450,1966,LeBron James,PHI,ast,under,7.5,0.5864,0.5431,0.0433,-138.0,pending,
+2026-12-04|4278078|ast|under|1.5|card|fair,2026-12-04,card,Fair price,401909451,4278078,P.J. Washington,DAL,ast,under,1.5,0.5993,0.5477,0.0516,-141.0,pending,
+2026-12-04|4066259|ast|under|5.5|card|fair,2026-12-04,card,Fair price,401909451,4066259,De'Aaron Fox,SAS,ast,under,5.5,0.5925,0.5497,0.0429,-142.0,pending,
+2026-12-04|4431680|pa|under|17.5|card|fair,2026-12-04,card,Fair price,401909450,4431680,Onyeka Okongwu,ATL,pa,under,17.5,0.5739,0.5253,0.0486,-128.0,pending,
+2026-12-04|4431680|ast|under|2.5|card|fair,2026-12-04,card,Fair price,401909450,4431680,Onyeka Okongwu,ATL,ast,under,2.5,0.5684,0.5244,0.044,-127.0,pending,
+2026-12-04|5041939|pts|under|24.5|card|fair,2026-12-04,card,Fair price,401909451,5041939,Cooper Flagg,DAL,pts,under,24.5,0.565,0.5218,0.0433,-124.0,pending,
+2026-12-04|5041939|pr|under|31.5|card|fair,2026-12-04,card,Fair price,401909451,5041939,Cooper Flagg,DAL,pr,under,31.5,0.5644,0.5183,0.0461,-124.0,pending,
+2026-12-04|4278078|pts|under|13.5|card|fair,2026-12-04,card,Fair price,401909451,4278078,P.J. Washington,DAL,pts,under,13.5,0.5636,0.5176,0.046,-122.0,pending,
+2026-12-04|5037871|ast|under|4.5|card|fair,2026-12-04,card,Fair price,401909451,5037871,Dylan Harper,SAS,ast,under,4.5,0.5577,0.5,0.0577,-115.0,pending,
+2026-12-04|5037871|ra|under|9.5|card|fair,2026-12-04,card,Fair price,401909451,5037871,Dylan Harper,SAS,ra,under,9.5,0.5538,0.501,0.0527,-115.0,pending,
+2026-12-04|6442|pr|under|25.5|card|fair,2026-12-04,card,Fair price,401909451,6442,Kyrie Irving,DAL,pr,under,25.5,0.5509,0.4969,0.054,-113.0,pending,
+2026-12-04|6442|pts|under|21.5|card|fair,2026-12-04,card,Fair price,401909451,6442,Kyrie Irving,DAL,pts,under,21.5,0.5505,0.4969,0.0536,-111.0,pending,
+2026-12-04|4845367|reb|under|5.5|card|fair,2026-12-04,card,Fair price,401909451,4845367,Stephon Castle,SAS,reb,under,5.5,0.5498,0.5534,-0.0037,-144.0,pending,
+2026-12-04|6442|pa|under|26.5|card|fair,2026-12-04,card,Fair price,401909451,6442,Kyrie Irving,DAL,pa,under,26.5,0.5492,0.4939,0.0553,-112.0,pending,
+2026-12-04|5104157|pr|under|43.5|card|fair,2026-12-04,card,Fair price,401909451,5104157,Victor Wembanyama,SAS,pr,under,43.5,0.5487,0.499,0.0497,-114.0,pending,
+2026-12-04|4278078|pra|under|21.5|card|fair,2026-12-04,card,Fair price,401909451,4278078,P.J. Washington,DAL,pra,under,21.5,0.5472,0.4949,0.0523,-112.0,pending,
+2026-12-04|4066259|pts|under|12.5|card|fair,2026-12-04,card,Fair price,401909451,4066259,De'Aaron Fox,SAS,pts,under,12.5,0.5471,0.5021,0.045,-114.0,pending,
+2026-12-04|6442|pra|under|30.5|card|fair,2026-12-04,card,Fair price,401909451,6442,Kyrie Irving,DAL,pra,under,30.5,0.5469,0.4908,0.0561,-110.0,pending,
+2026-12-04|5037871|pa|under|22.5|card|fair,2026-12-04,card,Fair price,401909451,5037871,Dylan Harper,SAS,pa,under,22.5,0.5419,0.4858,0.0561,-108.0,pending,
+2026-12-04|5041939|pra|under|37.5|card|fair,2026-12-04,card,Fair price,401909451,5041939,Cooper Flagg,DAL,pra,under,37.5,0.5412,0.4919,0.0493,-111.0,pending,
+2026-12-04|4278594|ra|under|5.5|card|fair,2026-12-04,card,Fair price,401909451,4278594,Naji Marshall,DAL,ra,under,5.5,0.5406,0.498,0.0427,-114.0,pending,
+2026-12-04|5037871|pra|under|27.5|card|fair,2026-12-04,card,Fair price,401909451,5037871,Dylan Harper,SAS,pra,under,27.5,0.5392,0.4838,0.0555,-107.0,pending,
+2026-12-04|4066259|pra|under|21.5|card|fair,2026-12-04,card,Fair price,401909451,4066259,De'Aaron Fox,SAS,pra,under,21.5,0.5365,0.4878,0.0487,-109.0,pending,
+2026-12-04|4278078|pa|under|14.5|card|fair,2026-12-04,card,Fair price,401909451,4278078,P.J. Washington,DAL,pa,under,14.5,0.5345,0.4847,0.0498,-107.0,pending,
+2026-12-04|4701230|reb|over|9.5|card|fair,2026-12-04,card,Fair price,401909450,4701230,Jalen Johnson,ATL,reb,over,9.5,0.5332,0.5411,-0.0079,-137.0,pending,
+2026-12-04|4278078|pr|under|19.5|card|fair,2026-12-04,card,Fair price,401909451,4278078,P.J. Washington,DAL,pr,under,19.5,0.5291,0.4788,0.0502,-105.0,pending,
+2026-12-04|4278039|ra|over|5.5|card|fair,2026-12-04,card,Fair price,401909450,4278039,Nickeil Alexander-Walker,ATL,ra,over,5.5,0.5224,0.5622,-0.0398,-150.0,pending,
+2026-12-04|4066259|pa|under|17.5|card|fair,2026-12-04,card,Fair price,401909451,4066259,De'Aaron Fox,SAS,pa,under,17.5,0.5211,0.4727,0.0484,-102.0,pending,
