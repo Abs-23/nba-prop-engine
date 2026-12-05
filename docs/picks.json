@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "date_label": "Saturday, December 5, 2026",
- "generated": "2026-12-05 22:03 UTC",
+ "generated": "2026-12-05 23:33 UTC",
  "games_today": 2,
  "safe": [],
  "market": [
@@ -20,10 +20,10 @@
    "prob": 0.6196,
    "fair": 0.5802,
    "edge": 0.0394,
-   "ev": -0.0004,
+   "ev": -0.0002,
    "price": -163,
    "book": "DraftKings",
-   "proj": 3.9971,
+   "proj": 3.9925,
    "l10": 0.7,
    "l20": 0.7,
    "reasons": [
@@ -49,11 +49,11 @@
     ],
     [
      "+",
-     "Matchup overall: -0.6% reb+ast vs his usual output (6 checks for this pick, 4 against)."
+     "Matchup overall: -0.7% reb+ast vs his usual output (6 checks for this pick, 4 against)."
     ],
     [
      "+",
-     "Assists \u00b7 Vegas team total: Vegas implied team total 100.5 points (-2.7%)."
+     "Assists \u00b7 Vegas team total: Vegas implied team total 100.0 points (-2.8%)."
     ],
     [
      "!",
@@ -100,9 +100,9 @@
      "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
     ]
    ],
-   "matchup_net": 0.0064,
+   "matchup_net": 0.0074,
    "below_bar": false,
-   "prob_model": 0.631,
+   "prob_model": 0.6317,
    "card": "likely",
    "dk_line": null,
    "player_id": 3157465,
@@ -120,11 +120,11 @@
    "side": "under",
    "line": 4.5,
    "label": "Ty Jerome Under 4.5 Assists",
-   "prob": 0.5926,
-   "fair": 0.5622,
-   "edge": 0.0304,
-   "ev": -0.0124,
-   "price": -150,
+   "prob": 0.5859,
+   "fair": 0.5541,
+   "edge": 0.0317,
+   "ev": -0.0101,
+   "price": -145,
    "book": "DraftKings",
    "proj": 4.5797,
    "l10": 0.6,
@@ -132,7 +132,7 @@
    "reasons": [
     [
      "+",
-     "Chance it hits: 59%. DraftKings prices under 4.5 at -150 (56% after removing their margin); our model says 52%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 59%. DraftKings prices under 4.5 at -145 (55% after removing their margin); our model says 52%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "!",
@@ -144,7 +144,7 @@
     ],
     [
      "+",
-     "Model vs DraftKings: 52% vs 56% (they agree)."
+     "Model vs DraftKings: 52% vs 55% (they agree)."
     ],
     [
      "+",
@@ -189,7 +189,7 @@
    "card": "fair",
    "dk_line": null,
    "player_id": 4065733,
-   "price_fmt": "-150"
+   "price_fmt": "-145"
   },
   {
    "kind": "card",
@@ -369,19 +369,19 @@
    "side": "under",
    "line": 9.5,
    "label": "Neemias Queta Under 9.5 Reb+Ast",
-   "prob": 0.5803,
-   "fair": 0.5458,
-   "edge": 0.0345,
-   "ev": -0.0053,
-   "price": -140,
+   "prob": 0.5741,
+   "fair": 0.5384,
+   "edge": 0.0357,
+   "ev": -0.0007,
+   "price": -135,
    "book": "DraftKings",
-   "proj": 9.6402,
+   "proj": 9.6369,
    "l10": 0.6,
    "l20": 0.7,
    "reasons": [
     [
      "+",
-     "Chance it hits: 58%. DraftKings prices under 9.5 at -140 (55% after removing their margin); our model says 53%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 57%. DraftKings prices under 9.5 at -135 (54% after removing their margin); our model says 53%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "!",
@@ -393,7 +393,7 @@
     ],
     [
      "+",
-     "Model vs DraftKings: 53% vs 55% (they agree)."
+     "Model vs DraftKings: 53% vs 54% (they agree)."
     ],
     [
      "+",
@@ -405,7 +405,7 @@
     ],
     [
      "+",
-     "Matchup overall: -2.4% reb+ast vs his usual output (2 checks for this pick, 3 against)."
+     "Matchup overall: -2.5% reb+ast vs his usual output (3 checks for this pick, 3 against)."
     ],
     [
      "+",
@@ -428,6 +428,10 @@
      "Rebounds \u00b7 Position defense: DET allow 3% more rebounds per minute to centers than average (+0.8%)."
     ],
     [
+     "+",
+     "Assists \u00b7 Vegas team total: Vegas implied team total 105.5 points (-0.5%)."
+    ],
+    [
      "i",
      "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
     ],
@@ -436,187 +440,13 @@
      "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
     ]
    ],
-   "matchup_net": 0.0243,
+   "matchup_net": 0.0246,
    "below_bar": false,
-   "prob_model": 0.5297,
+   "prob_model": 0.53,
    "card": "fair",
    "dk_line": null,
    "player_id": 4397424,
-   "price_fmt": "-140"
-  },
-  {
-   "kind": "card",
-   "tier": "Fair price",
-   "game_id": "401909452",
-   "matchup": "BOS @ DET",
-   "player": "Paul George",
-   "team": "BOS",
-   "stat": "ra",
-   "stat_label": "Reb+Ast",
-   "side": "under",
-   "line": 8.5,
-   "label": "Paul George Under 8.5 Reb+Ast",
-   "prob": 0.5645,
-   "fair": 0.5203,
-   "edge": 0.0442,
-   "ev": 0.0161,
-   "price": -125,
-   "book": "DraftKings",
-   "proj": 8.1173,
-   "l10": 0.6,
-   "l20": 0.6,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 56%. DraftKings prices under 8.5 at -125 (52% after removing their margin); our model says 58%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
-    ],
-    [
-     "+",
-     "Projection: 8.1 reb+ast tonight (his usual 8.3) vs the line of 8.5."
-    ],
-    [
-     "i",
-     "Recent form: went under 8.5 in 6 of his last 10 games and 12 of his last 20."
-    ],
-    [
-     "i",
-     "Model vs DraftKings: 58% vs 52% (model higher by 6 pts, within the allowed gap)."
-    ],
-    [
-     "i",
-     "Minutes: projected 30.6 (last 10 avg 30.0, fairly stable at \u00b14.7)."
-    ],
-    [
-     "+",
-     "Matchup overall: -4.0% reb+ast vs his usual output (5 checks for this pick, 3 against)."
-    ],
-    [
-     "+",
-     "Minutes: projected 29.7 minutes vs usual 30.6 (-2.7%)."
-    ],
-    [
-     "+",
-     "Assists \u00b7 Vegas team total: Vegas implied team total 106.0 points (-1.3%)."
-    ],
-    [
-     "!",
-     "Rebounds \u00b7 Position defense: DET allow 7% more rebounds per minute to forwards than average (+1.1%)."
-    ],
-    [
-     "+",
-     "Assists \u00b7 Position defense: DET allow 8% fewer assists per minute to forwards than average (-1.1%)."
-    ],
-    [
-     "+",
-     "Assists \u00b7 Turnovers forced: DET force 17.0 turnovers per 100 possessions (#1 most) (-1.1%)."
-    ],
-    [
-     "!",
-     "Rebounds \u00b7 Opponent rebounding: DET grab 47.4% of all rebounds in their games (#24 of 30); Duren 10.1 rpg, Reed 6.7 rpg (+1.0%)."
-    ],
-    [
-     "+",
-     "Assists \u00b7 Teammates out: No new absences vs his recent games (a returning teammate can lower this) (-0.9%)."
-    ],
-    [
-     "!",
-     "Rebounds \u00b7 Opponent players out: DET without Jalen Duren (19%), Cade Cunningham (12%) of their rebounds (+0.6%)."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.0401,
-   "below_bar": false,
-   "prob_model": 0.5813,
-   "card": "fair",
-   "dk_line": null,
-   "player_id": 4251,
-   "price_fmt": "-125"
-  },
-  {
-   "kind": "card",
-   "tier": "Fair price",
-   "game_id": "401909452",
-   "matchup": "BOS @ DET",
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "stat": "pr",
-   "stat_label": "Pts+Reb",
-   "side": "under",
-   "line": 33.5,
-   "label": "Jayson Tatum Under 33.5 Pts+Reb",
-   "prob": 0.5569,
-   "fair": 0.5133,
-   "edge": 0.0437,
-   "ev": 0.0172,
-   "price": -121,
-   "book": "DraftKings",
-   "proj": 32.6527,
-   "l10": 0.6,
-   "l20": 0.6,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 56%. DraftKings prices under 33.5 at -121 (51% after removing their margin); our model says 57%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
-    ],
-    [
-     "+",
-     "Projection: 32.7 pts+reb tonight (his usual 32.1) vs the line of 33.5."
-    ],
-    [
-     "i",
-     "Recent form: went under 33.5 in 6 of his last 10 games and 12 of his last 20."
-    ],
-    [
-     "i",
-     "Model vs DraftKings: 57% vs 51% (model higher by 5 pts, within the allowed gap)."
-    ],
-    [
-     "+",
-     "Minutes: projected 34.7 (last 10 avg 35.6, stable at \u00b13.1)."
-    ],
-    [
-     "+",
-     "Matchup overall: -1.2% pts+reb vs his usual output (1 check for this pick, 0 against)."
-    ],
-    [
-     "+",
-     "Minutes: projected 33.9 minutes vs usual 34.7 (-2.4%)."
-    ],
-    [
-     "i",
-     "Vegas team total: Vegas implied team total 106.0 points. Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Shooting allowed: DET allow 50.9% effective FG (#27 worst defense). Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Rim protection: DET block 5.7 shots per 100 possessions (#2 most). Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.0122,
-   "below_bar": false,
-   "prob_model": 0.5661,
-   "card": "fair",
-   "dk_line": null,
-   "player_id": 4065648,
-   "price_fmt": "-121"
+   "price_fmt": "-135"
   },
   {
    "kind": "card",
@@ -630,19 +460,19 @@
    "side": "under",
    "line": 40.5,
    "label": "Jayson Tatum Under 40.5 Pts+Reb+Ast",
-   "prob": 0.554,
-   "fair": 0.504,
-   "edge": 0.0499,
-   "ev": 0.0275,
-   "price": -117,
+   "prob": 0.5558,
+   "fair": 0.5061,
+   "edge": 0.0497,
+   "ev": 0.0267,
+   "price": -118,
    "book": "DraftKings",
-   "proj": 38.5439,
+   "proj": 38.5309,
    "l10": 0.7,
    "l20": 0.65,
    "reasons": [
     [
      "+",
-     "Chance it hits: 55%. DraftKings prices under 40.5 at -117 (50% after removing their margin); our model says 61%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 56%. DraftKings prices under 40.5 at -118 (51% after removing their margin); our model says 61%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "+",
@@ -654,7 +484,7 @@
     ],
     [
      "i",
-     "Model vs DraftKings: 61% vs 50% (model higher by 11 pts, within the allowed gap)."
+     "Model vs DraftKings: 61% vs 51% (model higher by 10 pts, within the allowed gap)."
     ],
     [
      "+",
@@ -662,15 +492,19 @@
     ],
     [
      "+",
-     "Matchup overall: -2.9% pts+reb+ast vs his usual output (1 check for this pick, 0 against)."
+     "Matchup overall: -2.9% pts+reb+ast vs his usual output (2 checks for this pick, 0 against)."
     ],
     [
      "+",
      "Minutes: projected 33.9 minutes vs usual 34.7 (-2.4%)."
     ],
     [
+     "+",
+     "Assists \u00b7 Vegas team total: Vegas implied team total 105.5 points (-0.5%)."
+    ],
+    [
      "i",
-     "Vegas team total: Vegas implied team total 106.0 points. Checked, but it had no measurable effect last season, so it is not counted."
+     "Vegas team total: Vegas implied team total 105.5 points. Checked, but it had no measurable effect last season, so it is not counted."
     ],
     [
      "i",
@@ -693,13 +527,104 @@
      "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
     ]
    ],
-   "matchup_net": 0.029,
+   "matchup_net": 0.0293,
    "below_bar": false,
-   "prob_model": 0.6095,
+   "prob_model": 0.6101,
    "card": "fair",
    "dk_line": null,
    "player_id": 4065648,
-   "price_fmt": "-117"
+   "price_fmt": "-118"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401909452",
+   "matchup": "BOS @ DET",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "stat": "pa",
+   "stat_label": "Pts+Ast",
+   "side": "under",
+   "line": 32.5,
+   "label": "Jayson Tatum Under 32.5 Pts+Ast",
+   "prob": 0.5517,
+   "fair": 0.499,
+   "edge": 0.0527,
+   "ev": 0.0356,
+   "price": -114,
+   "book": "DraftKings",
+   "proj": 30.3857,
+   "l10": 0.7,
+   "l20": 0.6,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 55%. DraftKings prices under 32.5 at -114 (50% after removing their margin); our model says 63%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+    ],
+    [
+     "+",
+     "Projection: 30.4 pts+ast tonight (his usual 30.0) vs the line of 32.5."
+    ],
+    [
+     "+",
+     "Recent form: went under 32.5 in 7 of his last 10 games and 12 of his last 20."
+    ],
+    [
+     "i",
+     "Model vs DraftKings: 63% vs 50% (model higher by 13 pts, within the allowed gap)."
+    ],
+    [
+     "i",
+     "Line moved from 33.5 to 32.5 since it opened (the market has moved toward this side; value is thinner)."
+    ],
+    [
+     "+",
+     "Minutes: projected 34.7 (last 10 avg 35.6, stable at \u00b13.1)."
+    ],
+    [
+     "+",
+     "Matchup overall: -4.3% pts+ast vs his usual output (3 checks for this pick, 0 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 33.9 minutes vs usual 34.7 (-2.4%)."
+    ],
+    [
+     "+",
+     "Vegas team total: Vegas implied team total 105.5 points (-0.6%)."
+    ],
+    [
+     "+",
+     "Position defense: DET allow 8% fewer assists per minute to forwards than average (-0.5%)."
+    ],
+    [
+     "i",
+     "Vegas team total: Vegas implied team total 105.5 points. Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Shooting allowed: DET allow 50.9% effective FG (#27 worst defense). Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Rim protection: DET block 5.7 shots per 100 possessions (#2 most). Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0431,
+   "below_bar": false,
+   "prob_model": 0.6265,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4065648,
+   "price_fmt": "-114"
   },
   {
    "kind": "card",
@@ -713,11 +638,11 @@
    "side": "under",
    "line": 25.5,
    "label": "Jayson Tatum Under 25.5 Points",
-   "prob": 0.553,
-   "fair": 0.5062,
-   "edge": 0.0467,
-   "ev": 0.0297,
-   "price": -116,
+   "prob": 0.5512,
+   "fair": 0.5042,
+   "edge": 0.0471,
+   "ev": 0.0306,
+   "price": -115,
    "book": "DraftKings",
    "proj": 24.5075,
    "l10": 0.7,
@@ -725,7 +650,7 @@
    "reasons": [
     [
      "+",
-     "Chance it hits: 55%. DraftKings prices under 25.5 at -116 (51% after removing their margin); our model says 58%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 55%. DraftKings prices under 25.5 at -115 (50% after removing their margin); our model says 58%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "+",
@@ -737,7 +662,7 @@
     ],
     [
      "i",
-     "Model vs DraftKings: 58% vs 51% (model higher by 8 pts, within the allowed gap)."
+     "Model vs DraftKings: 58% vs 50% (model higher by 8 pts, within the allowed gap)."
     ],
     [
      "i",
@@ -757,7 +682,7 @@
     ],
     [
      "i",
-     "Vegas team total: Vegas implied team total 106.0 points. Checked, but it had no measurable effect last season, so it is not counted."
+     "Vegas team total: Vegas implied team total 105.5 points. Checked, but it had no measurable effect last season, so it is not counted."
     ],
     [
      "i",
@@ -778,98 +703,7 @@
    "card": "fair",
    "dk_line": null,
    "player_id": 4065648,
-   "price_fmt": "-116"
-  },
-  {
-   "kind": "card",
-   "tier": "Fair price",
-   "game_id": "401909452",
-   "matchup": "BOS @ DET",
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "stat": "pa",
-   "stat_label": "Pts+Ast",
-   "side": "under",
-   "line": 32.5,
-   "label": "Jayson Tatum Under 32.5 Pts+Ast",
-   "prob": 0.5482,
-   "fair": 0.4949,
-   "edge": 0.0533,
-   "ev": 0.0376,
-   "price": -112,
-   "book": "DraftKings",
-   "proj": 30.3987,
-   "l10": 0.7,
-   "l20": 0.6,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 55%. DraftKings prices under 32.5 at -112 (49% after removing their margin); our model says 63%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
-    ],
-    [
-     "+",
-     "Projection: 30.4 pts+ast tonight (his usual 30.0) vs the line of 32.5."
-    ],
-    [
-     "+",
-     "Recent form: went under 32.5 in 7 of his last 10 games and 12 of his last 20."
-    ],
-    [
-     "i",
-     "Model vs DraftKings: 63% vs 49% (model higher by 13 pts, within the allowed gap)."
-    ],
-    [
-     "i",
-     "Line moved from 33.5 to 32.5 since it opened (the market has moved toward this side; value is thinner)."
-    ],
-    [
-     "+",
-     "Minutes: projected 34.7 (last 10 avg 35.6, stable at \u00b13.1)."
-    ],
-    [
-     "+",
-     "Matchup overall: -4.3% pts+ast vs his usual output (3 checks for this pick, 0 against)."
-    ],
-    [
-     "+",
-     "Minutes: projected 33.9 minutes vs usual 34.7 (-2.4%)."
-    ],
-    [
-     "+",
-     "Vegas team total: Vegas implied team total 106.0 points (-0.6%)."
-    ],
-    [
-     "+",
-     "Position defense: DET allow 8% fewer assists per minute to forwards than average (-0.5%)."
-    ],
-    [
-     "i",
-     "Vegas team total: Vegas implied team total 106.0 points. Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Shooting allowed: DET allow 50.9% effective FG (#27 worst defense). Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Rim protection: DET block 5.7 shots per 100 possessions (#2 most). Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.0428,
-   "below_bar": false,
-   "prob_model": 0.6258,
-   "card": "fair",
-   "dk_line": null,
-   "player_id": 4065648,
-   "price_fmt": "-112"
+   "price_fmt": "-115"
   },
   {
    "kind": "card",
@@ -883,11 +717,11 @@
    "side": "over",
    "line": 2.5,
    "label": "Kevin Huerter Over 2.5 Rebounds",
-   "prob": 0.5478,
-   "fair": 0.5391,
-   "edge": 0.0086,
+   "prob": 0.5511,
+   "fair": 0.5431,
+   "edge": 0.008,
    "ev": -0.0495,
-   "price": -136,
+   "price": -138,
    "book": "DraftKings",
    "proj": 3.4006,
    "l10": 0.6,
@@ -895,7 +729,7 @@
    "reasons": [
     [
      "+",
-     "Chance it hits: 55%. DraftKings prices over 2.5 at -136 (54% after removing their margin); our model says 63%. The two are blended using how each predicted results at real lines."
+     "Chance it hits: 55%. DraftKings prices over 2.5 at -138 (54% after removing their margin); our model says 63%. The two are blended using how each predicted results at real lines."
     ],
     [
      "+",
@@ -940,7 +774,252 @@
    "card": "fair",
    "dk_line": null,
    "player_id": 4066372,
-   "price_fmt": "-136"
+   "price_fmt": "-138"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401909452",
+   "matchup": "BOS @ DET",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "stat": "pr",
+   "stat_label": "Pts+Reb",
+   "side": "under",
+   "line": 33.5,
+   "label": "Jayson Tatum Under 33.5 Pts+Reb",
+   "prob": 0.5509,
+   "fair": 0.5061,
+   "edge": 0.0448,
+   "ev": 0.0178,
+   "price": -118,
+   "book": "DraftKings",
+   "proj": 32.6527,
+   "l10": 0.6,
+   "l20": 0.6,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 55%. DraftKings prices under 33.5 at -118 (51% after removing their margin); our model says 57%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+    ],
+    [
+     "+",
+     "Projection: 32.7 pts+reb tonight (his usual 32.1) vs the line of 33.5."
+    ],
+    [
+     "i",
+     "Recent form: went under 33.5 in 6 of his last 10 games and 12 of his last 20."
+    ],
+    [
+     "i",
+     "Model vs DraftKings: 57% vs 51% (model higher by 6 pts, within the allowed gap)."
+    ],
+    [
+     "+",
+     "Minutes: projected 34.7 (last 10 avg 35.6, stable at \u00b13.1)."
+    ],
+    [
+     "+",
+     "Matchup overall: -1.2% pts+reb vs his usual output (1 check for this pick, 0 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 33.9 minutes vs usual 34.7 (-2.4%)."
+    ],
+    [
+     "i",
+     "Vegas team total: Vegas implied team total 105.5 points. Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Shooting allowed: DET allow 50.9% effective FG (#27 worst defense). Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Rim protection: DET block 5.7 shots per 100 possessions (#2 most). Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0122,
+   "below_bar": false,
+   "prob_model": 0.5661,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4065648,
+   "price_fmt": "-118"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401909452",
+   "matchup": "BOS @ DET",
+   "player": "Paul George",
+   "team": "BOS",
+   "stat": "ra",
+   "stat_label": "Reb+Ast",
+   "side": "under",
+   "line": 8.5,
+   "label": "Paul George Under 8.5 Reb+Ast",
+   "prob": 0.5416,
+   "fair": 0.4929,
+   "edge": 0.0487,
+   "ev": 0.0294,
+   "price": -111,
+   "book": "DraftKings",
+   "proj": 8.1099,
+   "l10": 0.6,
+   "l20": 0.6,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 54%. DraftKings prices under 8.5 at -111 (49% after removing their margin); our model says 58%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+    ],
+    [
+     "+",
+     "Projection: 8.1 reb+ast tonight (his usual 8.3) vs the line of 8.5."
+    ],
+    [
+     "i",
+     "Recent form: went under 8.5 in 6 of his last 10 games and 12 of his last 20."
+    ],
+    [
+     "i",
+     "Model vs DraftKings: 58% vs 49% (model higher by 9 pts, within the allowed gap)."
+    ],
+    [
+     "i",
+     "Minutes: projected 30.6 (last 10 avg 30.0, fairly stable at \u00b14.7)."
+    ],
+    [
+     "+",
+     "Matchup overall: -4.1% reb+ast vs his usual output (5 checks for this pick, 3 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 29.7 minutes vs usual 30.6 (-2.7%)."
+    ],
+    [
+     "+",
+     "Assists \u00b7 Vegas team total: Vegas implied team total 105.5 points (-1.4%)."
+    ],
+    [
+     "!",
+     "Rebounds \u00b7 Position defense: DET allow 7% more rebounds per minute to forwards than average (+1.1%)."
+    ],
+    [
+     "+",
+     "Assists \u00b7 Position defense: DET allow 8% fewer assists per minute to forwards than average (-1.1%)."
+    ],
+    [
+     "+",
+     "Assists \u00b7 Turnovers forced: DET force 17.0 turnovers per 100 possessions (#1 most) (-1.1%)."
+    ],
+    [
+     "!",
+     "Rebounds \u00b7 Opponent rebounding: DET grab 47.4% of all rebounds in their games (#24 of 30); Duren 10.1 rpg, Reed 6.7 rpg (+1.0%)."
+    ],
+    [
+     "+",
+     "Assists \u00b7 Teammates out: No new absences vs his recent games (a returning teammate can lower this) (-0.9%)."
+    ],
+    [
+     "!",
+     "Rebounds \u00b7 Opponent players out: DET without Jalen Duren (19%), Cade Cunningham (12%) of their rebounds (+0.6%)."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0408,
+   "below_bar": false,
+   "prob_model": 0.5822,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4251,
+   "price_fmt": "-111"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401909453",
+   "matchup": "MEM @ POR",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "stat": "reb",
+   "stat_label": "Rebounds",
+   "side": "over",
+   "line": 3.5,
+   "label": "Sidy Cissoko Over 3.5 Rebounds",
+   "prob": 0.5402,
+   "fair": 0.5458,
+   "edge": -0.0056,
+   "ev": -0.0739,
+   "price": -140,
+   "book": "DraftKings",
+   "proj": 3.8124,
+   "l10": 0.7,
+   "l20": 0.5,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 54%. DraftKings prices over 3.5 at -140 (55% after removing their margin); our model says 51%. The two are blended using how each predicted results at real lines."
+    ],
+    [
+     "+",
+     "Projection: 3.8 rebounds tonight (his usual 3.6) vs the line of 3.5."
+    ],
+    [
+     "+",
+     "Recent form: went over 3.5 in 7 of his last 10 games and 10 of his last 20."
+    ],
+    [
+     "+",
+     "Model vs DraftKings: 51% vs 55% (they agree)."
+    ],
+    [
+     "+",
+     "Minutes: projected 26.0 (last 10 avg 28.7, stable at \u00b14.0)."
+    ],
+    [
+     "+",
+     "Matchup overall: +4.4% rebounds vs his usual output (2 checks for this pick, 2 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 27.6 minutes vs usual 26.0 (+1.6 with teammates out) (+6.1%)."
+    ],
+    [
+     "!",
+     "Opponent rebounding: MEM grab 52.1% of all rebounds in their games (#8 of 30); Boozer 9.2 rpg, Edey 9.1 rpg (-1.3%)."
+    ],
+    [
+     "!",
+     "Position defense: MEM allow 2% fewer rebounds per minute to guards than average (-0.6%)."
+    ],
+    [
+     "+",
+     "Opponent players out: MEM without Cameron Boozer (19%), Scotty Pippen Jr. (6%), Jerami Grant (3%) of their rebounds (+0.5%)."
+    ]
+   ],
+   "matchup_net": 0.044,
+   "below_bar": false,
+   "prob_model": 0.5123,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 5081727,
+   "price_fmt": "-140"
   },
   {
    "kind": "card",
@@ -954,19 +1033,19 @@
    "side": "over",
    "line": 2.5,
    "label": "Duncan Robinson Over 2.5 3-Pointers Made",
-   "prob": 0.5222,
-   "fair": 0.5323,
-   "edge": -0.0101,
-   "ev": -0.0822,
-   "price": -132,
+   "prob": 0.5262,
+   "fair": 0.5371,
+   "edge": -0.0109,
+   "ev": -0.084,
+   "price": -135,
    "book": "DraftKings",
-   "proj": 3.3401,
+   "proj": 3.3335,
    "l10": 0.6,
    "l20": 0.65,
    "reasons": [
     [
      "+",
-     "Chance it hits: 52%. DraftKings prices over 2.5 at -132 (53% after removing their margin); our model says 65%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 53%. DraftKings prices over 2.5 at -135 (54% after removing their margin); our model says 65%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "+",
@@ -978,7 +1057,7 @@
     ],
     [
      "i",
-     "Model vs DraftKings: 65% vs 53% (model higher by 12 pts, within the allowed gap)."
+     "Model vs DraftKings: 65% vs 54% (model higher by 11 pts, within the allowed gap)."
     ],
     [
      "i",
@@ -986,7 +1065,7 @@
     ],
     [
      "+",
-     "Matchup overall: +4.1% 3-pointers made vs his usual output (4 checks for this pick, 2 against)."
+     "Matchup overall: +3.9% 3-pointers made vs his usual output (4 checks for this pick, 2 against)."
     ],
     [
      "+",
@@ -994,7 +1073,7 @@
     ],
     [
      "!",
-     "Vegas team total: Vegas implied team total 100.5 points (-4.6%)."
+     "Vegas team total: Vegas implied team total 100.0 points (-4.8%)."
     ],
     [
      "+",
@@ -1021,13 +1100,13 @@
      "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
     ]
    ],
-   "matchup_net": 0.0414,
+   "matchup_net": 0.0394,
    "below_bar": false,
-   "prob_model": 0.6486,
+   "prob_model": 0.6473,
    "card": "fair",
    "dk_line": null,
    "player_id": 3157465,
-   "price_fmt": "-132"
+   "price_fmt": "-135"
   }
  ],
  "lineups": {
@@ -1051,10 +1130,10 @@
       "prob": 0.6196,
       "fair": 0.5802,
       "edge": 0.0394,
-      "ev": -0.0004,
+      "ev": -0.0002,
       "price": -163,
       "book": "DraftKings",
-      "proj": 3.9971,
+      "proj": 3.9925,
       "l10": 0.7,
       "l20": 0.7,
       "reasons": [
@@ -1080,11 +1159,11 @@
        ],
        [
         "+",
-        "Matchup overall: -0.6% reb+ast vs his usual output (6 checks for this pick, 4 against)."
+        "Matchup overall: -0.7% reb+ast vs his usual output (6 checks for this pick, 4 against)."
        ],
        [
         "+",
-        "Assists \u00b7 Vegas team total: Vegas implied team total 100.5 points (-2.7%)."
+        "Assists \u00b7 Vegas team total: Vegas implied team total 100.0 points (-2.8%)."
        ],
        [
         "!",
@@ -1131,9 +1210,9 @@
         "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
        ]
       ],
-      "matchup_net": 0.0064,
+      "matchup_net": 0.0074,
       "below_bar": false,
-      "prob_model": 0.631,
+      "prob_model": 0.6317,
       "card": "likely",
       "dk_line": null,
       "player_id": 3157465,
@@ -1318,8 +1397,8 @@
   ],
   "fair": [
    {
-    "size": 3,
-    "prob": 0.1941,
+    "size": 4,
+    "prob": 0.101,
     "legs": [
      {
       "kind": "card",
@@ -1333,11 +1412,11 @@
       "side": "under",
       "line": 4.5,
       "label": "Ty Jerome Under 4.5 Assists",
-      "prob": 0.5926,
-      "fair": 0.5622,
-      "edge": 0.0304,
-      "ev": -0.0124,
-      "price": -150,
+      "prob": 0.5859,
+      "fair": 0.5541,
+      "edge": 0.0317,
+      "ev": -0.0101,
+      "price": -145,
       "book": "DraftKings",
       "proj": 4.5797,
       "l10": 0.6,
@@ -1345,7 +1424,7 @@
       "reasons": [
        [
         "+",
-        "Chance it hits: 59%. DraftKings prices under 4.5 at -150 (56% after removing their margin); our model says 52%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+        "Chance it hits: 59%. DraftKings prices under 4.5 at -145 (55% after removing their margin); our model says 52%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
        ],
        [
         "!",
@@ -1357,7 +1436,7 @@
        ],
        [
         "+",
-        "Model vs DraftKings: 52% vs 56% (they agree)."
+        "Model vs DraftKings: 52% vs 55% (they agree)."
        ],
        [
         "+",
@@ -1402,7 +1481,7 @@
       "card": "fair",
       "dk_line": null,
       "player_id": 4065733,
-      "price_fmt": "-150"
+      "price_fmt": "-145"
      },
      {
       "kind": "card",
@@ -1416,19 +1495,19 @@
       "side": "under",
       "line": 9.5,
       "label": "Neemias Queta Under 9.5 Reb+Ast",
-      "prob": 0.5803,
-      "fair": 0.5458,
-      "edge": 0.0345,
-      "ev": -0.0053,
-      "price": -140,
+      "prob": 0.5741,
+      "fair": 0.5384,
+      "edge": 0.0357,
+      "ev": -0.0007,
+      "price": -135,
       "book": "DraftKings",
-      "proj": 9.6402,
+      "proj": 9.6369,
       "l10": 0.6,
       "l20": 0.7,
       "reasons": [
        [
         "+",
-        "Chance it hits: 58%. DraftKings prices under 9.5 at -140 (55% after removing their margin); our model says 53%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+        "Chance it hits: 57%. DraftKings prices under 9.5 at -135 (54% after removing their margin); our model says 53%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
        ],
        [
         "!",
@@ -1440,7 +1519,7 @@
        ],
        [
         "+",
-        "Model vs DraftKings: 53% vs 55% (they agree)."
+        "Model vs DraftKings: 53% vs 54% (they agree)."
        ],
        [
         "+",
@@ -1452,7 +1531,7 @@
        ],
        [
         "+",
-        "Matchup overall: -2.4% reb+ast vs his usual output (2 checks for this pick, 3 against)."
+        "Matchup overall: -2.5% reb+ast vs his usual output (3 checks for this pick, 3 against)."
        ],
        [
         "+",
@@ -1475,6 +1554,10 @@
         "Rebounds \u00b7 Position defense: DET allow 3% more rebounds per minute to centers than average (+0.8%)."
        ],
        [
+        "+",
+        "Assists \u00b7 Vegas team total: Vegas implied team total 105.5 points (-0.5%)."
+       ],
+       [
         "i",
         "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
        ],
@@ -1483,91 +1566,83 @@
         "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
        ]
       ],
-      "matchup_net": 0.0243,
+      "matchup_net": 0.0246,
       "below_bar": false,
-      "prob_model": 0.5297,
+      "prob_model": 0.53,
       "card": "fair",
       "dk_line": null,
       "player_id": 4397424,
-      "price_fmt": "-140"
+      "price_fmt": "-135"
      },
      {
       "kind": "card",
       "tier": "Fair price",
       "game_id": "401909452",
       "matchup": "BOS @ DET",
-      "player": "Paul George",
+      "player": "Jayson Tatum",
       "team": "BOS",
-      "stat": "ra",
-      "stat_label": "Reb+Ast",
+      "stat": "pra",
+      "stat_label": "Pts+Reb+Ast",
       "side": "under",
-      "line": 8.5,
-      "label": "Paul George Under 8.5 Reb+Ast",
-      "prob": 0.5645,
-      "fair": 0.5203,
-      "edge": 0.0442,
-      "ev": 0.0161,
-      "price": -125,
+      "line": 40.5,
+      "label": "Jayson Tatum Under 40.5 Pts+Reb+Ast",
+      "prob": 0.5558,
+      "fair": 0.5061,
+      "edge": 0.0497,
+      "ev": 0.0267,
+      "price": -118,
       "book": "DraftKings",
-      "proj": 8.1173,
-      "l10": 0.6,
-      "l20": 0.6,
+      "proj": 38.5309,
+      "l10": 0.7,
+      "l20": 0.65,
       "reasons": [
        [
         "+",
-        "Chance it hits: 56%. DraftKings prices under 8.5 at -125 (52% after removing their margin); our model says 58%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+        "Chance it hits: 56%. DraftKings prices under 40.5 at -118 (51% after removing their margin); our model says 61%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
        ],
        [
         "+",
-        "Projection: 8.1 reb+ast tonight (his usual 8.3) vs the line of 8.5."
+        "Projection: 38.5 pts+reb+ast tonight (his usual 38.3) vs the line of 40.5."
+       ],
+       [
+        "+",
+        "Recent form: went under 40.5 in 7 of his last 10 games and 13 of his last 20."
        ],
        [
         "i",
-        "Recent form: went under 8.5 in 6 of his last 10 games and 12 of his last 20."
+        "Model vs DraftKings: 61% vs 51% (model higher by 10 pts, within the allowed gap)."
+       ],
+       [
+        "+",
+        "Minutes: projected 34.7 (last 10 avg 35.6, stable at \u00b13.1)."
+       ],
+       [
+        "+",
+        "Matchup overall: -2.9% pts+reb+ast vs his usual output (2 checks for this pick, 0 against)."
+       ],
+       [
+        "+",
+        "Minutes: projected 33.9 minutes vs usual 34.7 (-2.4%)."
+       ],
+       [
+        "+",
+        "Assists \u00b7 Vegas team total: Vegas implied team total 105.5 points (-0.5%)."
        ],
        [
         "i",
-        "Model vs DraftKings: 58% vs 52% (model higher by 6 pts, within the allowed gap)."
+        "Vegas team total: Vegas implied team total 105.5 points. Checked, but it had no measurable effect last season, so it is not counted."
        ],
        [
         "i",
-        "Minutes: projected 30.6 (last 10 avg 30.0, fairly stable at \u00b14.7)."
+        "Shooting allowed: DET allow 50.9% effective FG (#27 worst defense). Checked, but it had no measurable effect last season, so it is not counted."
        ],
        [
-        "+",
-        "Matchup overall: -4.0% reb+ast vs his usual output (5 checks for this pick, 3 against)."
+        "i",
+        "Rim protection: DET block 5.7 shots per 100 possessions (#2 most). Checked, but it had no measurable effect last season, so it is not counted."
        ],
        [
-        "+",
-        "Minutes: projected 29.7 minutes vs usual 30.6 (-2.7%)."
-       ],
-       [
-        "+",
-        "Assists \u00b7 Vegas team total: Vegas implied team total 106.0 points (-1.3%)."
-       ],
-       [
-        "!",
-        "Rebounds \u00b7 Position defense: DET allow 7% more rebounds per minute to forwards than average (+1.1%)."
-       ],
-       [
-        "+",
-        "Assists \u00b7 Position defense: DET allow 8% fewer assists per minute to forwards than average (-1.1%)."
-       ],
-       [
-        "+",
-        "Assists \u00b7 Turnovers forced: DET force 17.0 turnovers per 100 possessions (#1 most) (-1.1%)."
-       ],
-       [
-        "!",
-        "Rebounds \u00b7 Opponent rebounding: DET grab 47.4% of all rebounds in their games (#24 of 30); Duren 10.1 rpg, Reed 6.7 rpg (+1.0%)."
-       ],
-       [
-        "+",
-        "Assists \u00b7 Teammates out: No new absences vs his recent games (a returning teammate can lower this) (-0.9%)."
-       ],
-       [
-        "!",
-        "Rebounds \u00b7 Opponent players out: DET without Jalen Duren (19%), Cade Cunningham (12%) of their rebounds (+0.6%)."
+        "i",
+        "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
        ],
        [
         "i",
@@ -1578,21 +1653,93 @@
         "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
        ]
       ],
-      "matchup_net": 0.0401,
+      "matchup_net": 0.0293,
       "below_bar": false,
-      "prob_model": 0.5813,
+      "prob_model": 0.6101,
       "card": "fair",
       "dk_line": null,
-      "player_id": 4251,
-      "price_fmt": "-125"
+      "player_id": 4065648,
+      "price_fmt": "-118"
+     },
+     {
+      "kind": "card",
+      "tier": "Fair price",
+      "game_id": "401909453",
+      "matchup": "MEM @ POR",
+      "player": "Sidy Cissoko",
+      "team": "POR",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "side": "over",
+      "line": 3.5,
+      "label": "Sidy Cissoko Over 3.5 Rebounds",
+      "prob": 0.5402,
+      "fair": 0.5458,
+      "edge": -0.0056,
+      "ev": -0.0739,
+      "price": -140,
+      "book": "DraftKings",
+      "proj": 3.8124,
+      "l10": 0.7,
+      "l20": 0.5,
+      "reasons": [
+       [
+        "+",
+        "Chance it hits: 54%. DraftKings prices over 3.5 at -140 (55% after removing their margin); our model says 51%. The two are blended using how each predicted results at real lines."
+       ],
+       [
+        "+",
+        "Projection: 3.8 rebounds tonight (his usual 3.6) vs the line of 3.5."
+       ],
+       [
+        "+",
+        "Recent form: went over 3.5 in 7 of his last 10 games and 10 of his last 20."
+       ],
+       [
+        "+",
+        "Model vs DraftKings: 51% vs 55% (they agree)."
+       ],
+       [
+        "+",
+        "Minutes: projected 26.0 (last 10 avg 28.7, stable at \u00b14.0)."
+       ],
+       [
+        "+",
+        "Matchup overall: +4.4% rebounds vs his usual output (2 checks for this pick, 2 against)."
+       ],
+       [
+        "+",
+        "Minutes: projected 27.6 minutes vs usual 26.0 (+1.6 with teammates out) (+6.1%)."
+       ],
+       [
+        "!",
+        "Opponent rebounding: MEM grab 52.1% of all rebounds in their games (#8 of 30); Boozer 9.2 rpg, Edey 9.1 rpg (-1.3%)."
+       ],
+       [
+        "!",
+        "Position defense: MEM allow 2% fewer rebounds per minute to guards than average (-0.6%)."
+       ],
+       [
+        "+",
+        "Opponent players out: MEM without Cameron Boozer (19%), Scotty Pippen Jr. (6%), Jerami Grant (3%) of their rebounds (+0.5%)."
+       ]
+      ],
+      "matchup_net": 0.044,
+      "below_bar": false,
+      "prob_model": 0.5123,
+      "card": "fair",
+      "dk_line": null,
+      "player_id": 5081727,
+      "price_fmt": "-140"
      }
     ],
     "title": "Fair price",
     "name": "fair",
-    "n_qualified": 3,
+    "n_qualified": 4,
     "n_filled": 0
    }
-  ]
+  ],
+  "prizepicks": []
  },
  "record": {
   "graded_picks": 2296,
@@ -2110,7 +2257,7 @@
   },
   {
    "ok": true,
-   "text": "Injury report: 96 listed"
+   "text": "Injury report: 95 listed"
   },
   {
    "ok": true,
@@ -2122,11 +2269,11 @@
   },
   {
    "ok": true,
-   "text": "DraftKings lines: 210 for 2 games"
+   "text": "DraftKings lines: 211 for 2 games"
   },
   {
    "ok": true,
-   "text": "PrizePicks: downloads in the final run, 1 hour before the first tip"
+   "text": "PrizePicks: 262 lines, 14 credits used, 417 left this month"
   }
  ],
  "odds_enabled": true,

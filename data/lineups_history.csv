@@ -84,4 +84,4 @@ date,flavor,size,prob,legs,result
 2026-12-04,fair,4,0.1064,"[""2026-12-04|4066259|ast|under|5.5|card|fair"", ""2026-12-04|4278078|ast|under|1.5|card|fair"", ""2026-12-04|4431680|ast|under|2.5|card|fair"", ""2026-12-04|4701230|reb|over|9.5|card|fair""]",loss
 2026-12-04,prizepicks,3,0.1782,"[""2026-12-04|4431680|ast|under|2.5|card|prizepicks"", ""2026-12-04|4278078|pts|under|13.5|card|prizepicks"", ""2026-12-04|4869342|ast|under|6.0|card|prizepicks""]",loss
 2026-12-05,likely,3,0.2303,"[""2026-12-05|3157465|ra|under|4.5|card|likely"", ""2026-12-05|4065733|fg3m|under|2.5|card|likely"", ""2026-12-05|4903027|fg3m|under|2.5|card|likely""]",pending
-2026-12-05,fair,3,0.1941,"[""2026-12-05|4065733|ast|under|4.5|card|fair"", ""2026-12-05|4397424|ra|under|9.5|card|fair"", ""2026-12-05|4251|ra|under|8.5|card|fair""]",pending
+2026-12-05,fair,4,0.101,"[""2026-12-05|4065733|ast|under|4.5|card|fair"", ""2026-12-05|4397424|ra|under|9.5|card|fair"", ""2026-12-05|4065648|pra|under|40.5|card|fair"", ""2026-12-05|5081727|reb|over|3.5|card|fair""]",pending
