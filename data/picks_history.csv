@@ -4616,59 +4616,86 @@ pick_id,date,kind,tier,game_id,player_id,player,team,stat,side,line,prob,fair,ed
 2026-12-06|3936299|ftm|over|4.5|shadow|shadow,2026-12-06,shadow,Shadow test,401937102,3936299,Jamal Murray,DEN,ftm,over,4.5,0.5474,,,,miss,0.0
 2026-12-06|3138196|ftm|under|1.5|shadow|shadow,2026-12-06,shadow,Shadow test,401937102,3138196,Cameron Johnson,DEN,ftm,under,1.5,0.5875,,,,hit,0.0
 2026-12-06|3112335|ftm|under|4.5|shadow|shadow,2026-12-06,shadow,Shadow test,401937102,3112335,Nikola Jokic,DEN,ftm,under,4.5,0.5646,,,,hit,4.0
-2026-12-07|4432194|fg3m|under|0.5|card|likely,2026-12-07,card,Most likely,401937105,4432194,Day'Ron Sharpe,BKN,fg3m,under,0.5,0.7158,0.6963,0.0195,-284.0,pending,
-2026-12-07|4684272|fg3m|under|2.5|card|likely,2026-12-07,card,Most likely,401937104,4684272,Ja'Kobe Walter,TOR,fg3m,under,2.5,0.6237,0.6012,0.0225,-179.0,pending,
-2026-12-07|4433134|fg3m|over|0.5|card|likely,2026-12-07,card,Most likely,401937104,4433134,Scottie Barnes,TOR,fg3m,over,0.5,0.6121,0.6361,-0.024,-210.0,pending,
-2026-12-07|5144091|ast|under|6.5|card|fair,2026-12-07,card,Fair price,401937106,5144091,Jeremiah Fears,NOP,ast,under,6.5,0.6031,0.5523,0.0508,-144.0,pending,
-2026-12-07|5144091|fg3m|under|1.5|card|fair,2026-12-07,card,Fair price,401937106,5144091,Jeremiah Fears,NOP,fg3m,under,1.5,0.5897,0.5516,0.0381,-143.0,pending,
-2026-12-07|4395651|fg3m|under|2.5|card|fair,2026-12-07,card,Fair price,401937104,4395651,Coby White,CHA,fg3m,under,2.5,0.5805,0.5523,0.0282,-144.0,pending,
-2026-12-07|4432194|pts|under|11.5|card|fair,2026-12-07,card,Fair price,401937105,4432194,Day'Ron Sharpe,BKN,pts,under,11.5,0.5772,0.5239,0.0534,-125.0,pending,
-2026-12-07|4684272|pra|under|17.5|card|fair,2026-12-07,card,Fair price,401937104,4684272,Ja'Kobe Walter,TOR,pra,under,17.5,0.5748,0.5253,0.0495,-128.0,pending,
-2026-12-07|4684272|pr|under|15.5|card|fair,2026-12-07,card,Fair price,401937104,4684272,Ja'Kobe Walter,TOR,pr,under,15.5,0.5741,0.5253,0.0488,-128.0,pending,
-2026-12-07|5101761|pts|under|15.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,pts,under,15.5,0.5696,0.5125,0.0571,-119.0,pending,
-2026-12-07|4432194|pra|under|24.5|card|fair,2026-12-07,card,Fair price,401937105,4432194,Day'Ron Sharpe,BKN,pra,under,24.5,0.5679,0.5101,0.0577,-120.0,pending,
-2026-12-07|5101761|pra|under|22.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,pra,under,22.5,0.5619,0.501,0.0609,-115.0,pending,
-2026-12-07|5101761|ast|under|4.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,ast,under,4.5,0.5609,0.502,0.0589,-116.0,pending,
-2026-12-07|4433287|pa|under|22.5|card|fair,2026-12-07,card,Fair price,401937104,4433287,Brandon Miller,CHA,pa,under,22.5,0.5594,0.5122,0.0472,-121.0,pending,
-2026-12-07|4278104|pr|under|29.5|card|fair,2026-12-07,card,Fair price,401937105,4278104,Michael Porter Jr.,BKN,pr,under,29.5,0.5582,0.5092,0.049,-119.0,pending,
-2026-12-07|4433287|pts|under|19.5|card|fair,2026-12-07,card,Fair price,401937104,4433287,Brandon Miller,CHA,pts,under,19.5,0.546,0.4979,0.048,-112.0,pending,
-2026-12-07|5101761|pr|under|17.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,pr,under,17.5,0.5424,0.4838,0.0586,-107.0,pending,
-2026-12-07|4433287|pr|under|23.5|card|fair,2026-12-07,card,Fair price,401937104,4433287,Brandon Miller,CHA,pr,under,23.5,0.5371,0.4878,0.0492,-109.0,pending,
-2026-12-07|4278104|pra|under|31.5|card|fair,2026-12-07,card,Fair price,401937105,4278104,Michael Porter Jr.,BKN,pra,under,31.5,0.5352,0.4838,0.0514,-107.0,pending,
-2026-12-07|4066436|ast|over|2.5|card|fair,2026-12-07,card,Fair price,401937106,4066436,De'Anthony Melton,GSW,ast,over,2.5,0.5308,0.5477,-0.0169,-141.0,pending,
-2026-12-07|4395724|fg3m|over|2.5|card|fair,2026-12-07,card,Fair price,401937104,4395724,Immanuel Quickley,TOR,fg3m,over,2.5,0.5216,0.5477,-0.0262,-141.0,pending,
-2026-12-07|4433134|fgm|under|10.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433134,Scottie Barnes,TOR,fgm,under,10.5,0.5384,,,,pending,
-2026-12-07|4395724|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395724,Immanuel Quickley,TOR,fgm,under,7.0,0.6736,,,,pending,
-2026-12-07|4433287|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433287,Brandon Miller,CHA,fgm,under,7.0,0.6027,,,,pending,
-2026-12-07|4395651|fgm|under|6.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395651,Coby White,CHA,fgm,under,6.0,0.5494,,,,pending,
-2026-12-07|4396971|fgm|over|5.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4396971,Naz Reid,CHA,fgm,over,5.5,0.5431,,,,pending,
-2026-12-07|3135045|fgm|over|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,3135045,Grayson Allen,CHA,fgm,over,4.0,0.525,,,,pending,
-2026-12-07|4395651|fta|under|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395651,Coby White,CHA,fta,under,4.5,0.5904,,,,pending,
-2026-12-07|4433287|fta|under|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433287,Brandon Miller,CHA,fta,under,4.0,0.6981,,,,pending,
-2026-12-07|4396971|fta|under|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4396971,Naz Reid,CHA,fta,under,4.0,0.663,,,,pending,
-2026-12-07|4395724|fta|under|3.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395724,Immanuel Quickley,TOR,fta,under,3.5,0.6416,,,,pending,
-2026-12-07|4395651|ftm|under|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395651,Coby White,CHA,ftm,under,4.0,0.6207,,,,pending,
-2026-12-07|4433134|ftm|over|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433134,Scottie Barnes,TOR,ftm,over,4.0,0.5051,,,,pending,
-2026-12-07|4433287|ftm|under|3.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433287,Brandon Miller,CHA,ftm,under,3.0,0.6229,,,,pending,
-2026-12-07|4395724|ftm|under|2.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395724,Immanuel Quickley,TOR,ftm,under,2.5,0.5967,,,,pending,
-2026-12-07|4433249|ftm|under|1.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433249,Moussa Diabate,CHA,ftm,under,1.5,0.5269,,,,pending,
-2026-12-07|4278104|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4278104,Michael Porter Jr.,BKN,fgm,under,7.0,0.5449,,,,pending,
-2026-12-07|4397189|fgm|under|5.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4397189,Jalen Smith,CHI,fgm,under,5.5,0.5365,,,,pending,
-2026-12-07|4432194|fgm|under|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4432194,Day'Ron Sharpe,BKN,fgm,under,4.5,0.6355,,,,pending,
-2026-12-07|3064514|fgm|under|8.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,3064514,Julius Randle,BKN,fgm,under,8.0,0.6523,,,,pending,
-2026-12-07|3064514|fta|under|6.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,3064514,Julius Randle,BKN,fta,under,6.0,0.5385,,,,pending,
-2026-12-07|4278104|fta|under|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4278104,Michael Porter Jr.,BKN,fta,under,4.5,0.5676,,,,pending,
-2026-12-07|5101761|fta|under|3.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,5101761,Mikel Brown Jr.,BKN,fta,under,3.0,0.6752,,,,pending,
-2026-12-07|3064514|ftm|over|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,3064514,Julius Randle,BKN,ftm,over,4.5,0.5194,,,,pending,
-2026-12-07|4278104|ftm|under|3.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4278104,Michael Porter Jr.,BKN,ftm,under,3.5,0.5529,,,,pending,
-2026-12-07|4397189|ftm|under|1.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4397189,Jalen Smith,CHI,ftm,under,1.5,0.5281,,,,pending,
-2026-12-07|4432194|ftm|under|1.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4432194,Day'Ron Sharpe,BKN,ftm,under,1.5,0.5383,,,,pending,
-2026-12-07|4395628|fgm|under|8.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,4395628,Zion Williamson,NOP,fgm,under,8.0,0.5306,,,,pending,
-2026-12-07|5175737|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5175737,Yaxel Lendeborg,GSW,fgm,under,7.0,0.527,,,,pending,
-2026-12-07|5144091|fgm|under|6.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5144091,Jeremiah Fears,NOP,fgm,under,6.0,0.5754,,,,pending,
-2026-12-07|4397136|fgm|over|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,4397136,Saddiq Bey,NOP,fgm,over,4.0,0.6639,,,,pending,
-2026-12-07|5175737|fta|over|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5175737,Yaxel Lendeborg,GSW,fta,over,4.5,0.8603,,,,pending,
-2026-12-07|5144091|fta|under|3.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5144091,Jeremiah Fears,NOP,fta,under,3.5,0.598,,,,pending,
-2026-12-07|5144091|ftm|under|2.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5144091,Jeremiah Fears,NOP,ftm,under,2.5,0.5468,,,,pending,
-2026-12-07|5175737|ftm|over|3.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5175737,Yaxel Lendeborg,GSW,ftm,over,3.0,0.8681,,,,pending,
-2026-12-07|4433134|ast|under|5.5|card|prizepicks,2026-12-07,card,PrizePicks,401937104,4433134,Scottie Barnes,TOR,ast,under,5.5,0.5829,0.556,0.0829,,pending,
+2026-12-07|4432194|fg3m|under|0.5|card|likely,2026-12-07,card,Most likely,401937105,4432194,Day'Ron Sharpe,BKN,fg3m,under,0.5,0.7158,0.6963,0.0195,-284.0,hit,0.0
+2026-12-07|4684272|fg3m|under|2.5|card|likely,2026-12-07,card,Most likely,401937104,4684272,Ja'Kobe Walter,TOR,fg3m,under,2.5,0.6237,0.6012,0.0225,-179.0,hit,1.0
+2026-12-07|4433134|fg3m|over|0.5|card|likely,2026-12-07,card,Most likely,401937104,4433134,Scottie Barnes,TOR,fg3m,over,0.5,0.6121,0.6361,-0.024,-210.0,hit,1.0
+2026-12-07|5144091|ast|under|6.5|card|fair,2026-12-07,card,Fair price,401937106,5144091,Jeremiah Fears,NOP,ast,under,6.5,0.6031,0.5523,0.0508,-144.0,hit,3.0
+2026-12-07|5144091|fg3m|under|1.5|card|fair,2026-12-07,card,Fair price,401937106,5144091,Jeremiah Fears,NOP,fg3m,under,1.5,0.5897,0.5516,0.0381,-143.0,miss,2.0
+2026-12-07|4395651|fg3m|under|2.5|card|fair,2026-12-07,card,Fair price,401937104,4395651,Coby White,CHA,fg3m,under,2.5,0.5805,0.5523,0.0282,-144.0,miss,4.0
+2026-12-07|4432194|pts|under|11.5|card|fair,2026-12-07,card,Fair price,401937105,4432194,Day'Ron Sharpe,BKN,pts,under,11.5,0.5772,0.5239,0.0534,-125.0,hit,4.0
+2026-12-07|4684272|pra|under|17.5|card|fair,2026-12-07,card,Fair price,401937104,4684272,Ja'Kobe Walter,TOR,pra,under,17.5,0.5748,0.5253,0.0495,-128.0,hit,10.0
+2026-12-07|4684272|pr|under|15.5|card|fair,2026-12-07,card,Fair price,401937104,4684272,Ja'Kobe Walter,TOR,pr,under,15.5,0.5741,0.5253,0.0488,-128.0,hit,9.0
+2026-12-07|5101761|pts|under|15.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,pts,under,15.5,0.5696,0.5125,0.0571,-119.0,hit,12.0
+2026-12-07|4432194|pra|under|24.5|card|fair,2026-12-07,card,Fair price,401937105,4432194,Day'Ron Sharpe,BKN,pra,under,24.5,0.5679,0.5101,0.0577,-120.0,hit,18.0
+2026-12-07|5101761|pra|under|22.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,pra,under,22.5,0.5619,0.501,0.0609,-115.0,hit,16.0
+2026-12-07|5101761|ast|under|4.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,ast,under,4.5,0.5609,0.502,0.0589,-116.0,hit,3.0
+2026-12-07|4433287|pa|under|22.5|card|fair,2026-12-07,card,Fair price,401937104,4433287,Brandon Miller,CHA,pa,under,22.5,0.5594,0.5122,0.0472,-121.0,hit,20.0
+2026-12-07|4278104|pr|under|29.5|card|fair,2026-12-07,card,Fair price,401937105,4278104,Michael Porter Jr.,BKN,pr,under,29.5,0.5582,0.5092,0.049,-119.0,hit,27.0
+2026-12-07|4433287|pts|under|19.5|card|fair,2026-12-07,card,Fair price,401937104,4433287,Brandon Miller,CHA,pts,under,19.5,0.546,0.4979,0.048,-112.0,hit,18.0
+2026-12-07|5101761|pr|under|17.5|card|fair,2026-12-07,card,Fair price,401937105,5101761,Mikel Brown Jr.,BKN,pr,under,17.5,0.5424,0.4838,0.0586,-107.0,hit,13.0
+2026-12-07|4433287|pr|under|23.5|card|fair,2026-12-07,card,Fair price,401937104,4433287,Brandon Miller,CHA,pr,under,23.5,0.5371,0.4878,0.0492,-109.0,hit,22.0
+2026-12-07|4278104|pra|under|31.5|card|fair,2026-12-07,card,Fair price,401937105,4278104,Michael Porter Jr.,BKN,pra,under,31.5,0.5352,0.4838,0.0514,-107.0,hit,28.0
+2026-12-07|4066436|ast|over|2.5|card|fair,2026-12-07,card,Fair price,401937106,4066436,De'Anthony Melton,GSW,ast,over,2.5,0.5308,0.5477,-0.0169,-141.0,hit,3.0
+2026-12-07|4395724|fg3m|over|2.5|card|fair,2026-12-07,card,Fair price,401937104,4395724,Immanuel Quickley,TOR,fg3m,over,2.5,0.5216,0.5477,-0.0262,-141.0,miss,1.0
+2026-12-07|4433134|fgm|under|10.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433134,Scottie Barnes,TOR,fgm,under,10.5,0.5384,,,,miss,23.0
+2026-12-07|4395724|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395724,Immanuel Quickley,TOR,fgm,under,7.0,0.6736,,,,hit,3.0
+2026-12-07|4433287|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433287,Brandon Miller,CHA,fgm,under,7.0,0.6027,,,,hit,5.0
+2026-12-07|4395651|fgm|under|6.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395651,Coby White,CHA,fgm,under,6.0,0.5494,,,,miss,8.0
+2026-12-07|4396971|fgm|over|5.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4396971,Naz Reid,CHA,fgm,over,5.5,0.5431,,,,hit,8.0
+2026-12-07|3135045|fgm|over|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,3135045,Grayson Allen,CHA,fgm,over,4.0,0.525,,,,miss,3.0
+2026-12-07|4395651|fta|under|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395651,Coby White,CHA,fta,under,4.5,0.5904,,,,hit,0.0
+2026-12-07|4433287|fta|under|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433287,Brandon Miller,CHA,fta,under,4.0,0.6981,,,,miss,6.0
+2026-12-07|4396971|fta|under|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4396971,Naz Reid,CHA,fta,under,4.0,0.663,,,,miss,7.0
+2026-12-07|4395724|fta|under|3.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395724,Immanuel Quickley,TOR,fta,under,3.5,0.6416,,,,hit,1.0
+2026-12-07|4395651|ftm|under|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395651,Coby White,CHA,ftm,under,4.0,0.6207,,,,hit,0.0
+2026-12-07|4433134|ftm|over|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433134,Scottie Barnes,TOR,ftm,over,4.0,0.5051,,,,hit,7.0
+2026-12-07|4433287|ftm|under|3.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433287,Brandon Miller,CHA,ftm,under,3.0,0.6229,,,,miss,6.0
+2026-12-07|4395724|ftm|under|2.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4395724,Immanuel Quickley,TOR,ftm,under,2.5,0.5967,,,,hit,1.0
+2026-12-07|4433249|ftm|under|1.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937104,4433249,Moussa Diabate,CHA,ftm,under,1.5,0.5269,,,,miss,9.0
+2026-12-07|4278104|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4278104,Michael Porter Jr.,BKN,fgm,under,7.0,0.5449,,,,miss,8.0
+2026-12-07|4397189|fgm|under|5.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4397189,Jalen Smith,CHI,fgm,under,5.5,0.5365,,,,hit,1.0
+2026-12-07|4432194|fgm|under|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4432194,Day'Ron Sharpe,BKN,fgm,under,4.5,0.6355,,,,hit,2.0
+2026-12-07|3064514|fgm|under|8.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,3064514,Julius Randle,BKN,fgm,under,8.0,0.6523,,,,hit,6.0
+2026-12-07|3064514|fta|under|6.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,3064514,Julius Randle,BKN,fta,under,6.0,0.5385,,,,miss,10.0
+2026-12-07|4278104|fta|under|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4278104,Michael Porter Jr.,BKN,fta,under,4.5,0.5676,,,,hit,0.0
+2026-12-07|5101761|fta|under|3.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,5101761,Mikel Brown Jr.,BKN,fta,under,3.0,0.6752,,,,hit,2.0
+2026-12-07|3064514|ftm|over|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,3064514,Julius Randle,BKN,ftm,over,4.5,0.5194,,,,hit,10.0
+2026-12-07|4278104|ftm|under|3.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4278104,Michael Porter Jr.,BKN,ftm,under,3.5,0.5529,,,,hit,0.0
+2026-12-07|4397189|ftm|under|1.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4397189,Jalen Smith,CHI,ftm,under,1.5,0.5281,,,,hit,0.0
+2026-12-07|4432194|ftm|under|1.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937105,4432194,Day'Ron Sharpe,BKN,ftm,under,1.5,0.5383,,,,hit,0.0
+2026-12-07|4395628|fgm|under|8.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,4395628,Zion Williamson,NOP,fgm,under,8.0,0.5306,,,,miss,10.0
+2026-12-07|5175737|fgm|under|7.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5175737,Yaxel Lendeborg,GSW,fgm,under,7.0,0.527,,,,hit,3.0
+2026-12-07|5144091|fgm|under|6.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5144091,Jeremiah Fears,NOP,fgm,under,6.0,0.5754,,,,hit,5.0
+2026-12-07|4397136|fgm|over|4.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,4397136,Saddiq Bey,NOP,fgm,over,4.0,0.6639,,,,miss,2.0
+2026-12-07|5175737|fta|over|4.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5175737,Yaxel Lendeborg,GSW,fta,over,4.5,0.8603,,,,miss,4.0
+2026-12-07|5144091|fta|under|3.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5144091,Jeremiah Fears,NOP,fta,under,3.5,0.598,,,,hit,2.0
+2026-12-07|5144091|ftm|under|2.5|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5144091,Jeremiah Fears,NOP,ftm,under,2.5,0.5468,,,,hit,2.0
+2026-12-07|5175737|ftm|over|3.0|shadow|shadow,2026-12-07,shadow,Shadow test,401937106,5175737,Yaxel Lendeborg,GSW,ftm,over,3.0,0.8681,,,,miss,2.0
+2026-12-07|4433134|ast|under|5.5|card|prizepicks,2026-12-07,card,PrizePicks,401937104,4433134,Scottie Barnes,TOR,ast,under,5.5,0.5829,0.556,0.0829,,miss,7.0
+2026-12-08|4397424|fg3m|under|0.5|card|likely,2026-12-08,card,Most likely,401937079,4397424,Neemias Queta,BOS,fg3m,under,0.5,0.8514,0.8539,-0.0025,-840.0,pending,
+2026-12-08|4431680|ast|under|2.5|card|likely,2026-12-08,card,Most likely,401937079,4431680,Onyeka Okongwu,ATL,ast,under,2.5,0.6431,0.6109,0.0322,-187.0,pending,
+2026-12-08|3078576|fg3m|under|2.5|card|likely,2026-12-08,card,Most likely,401937079,3078576,Derrick White,BOS,fg3m,under,2.5,0.636,0.6095,0.0265,-186.0,pending,
+2026-12-08|4433083|fg3m|under|2.5|card|likely,2026-12-08,card,Most likely,401937080,4433083,Cam Spencer,MEM,fg3m,under,2.5,0.6062,0.5819,0.0244,-164.0,pending,
+2026-12-08|4066354|reb|under|3.5|card|likely,2026-12-08,card,Most likely,401937079,4066354,Payton Pritchard,BOS,reb,under,3.5,0.5924,0.5873,0.0052,-168.0,pending,
+2026-12-08|4066259|pa|under|19.5|card|fair,2026-12-08,card,Fair price,401937080,4066259,De'Aaron Fox,SAS,pa,under,19.5,0.575,0.5282,0.0468,-130.0,pending,
+2026-12-08|4066259|pra|under|23.5|card|fair,2026-12-08,card,Fair price,401937080,4066259,De'Aaron Fox,SAS,pra,under,23.5,0.5726,0.5253,0.0473,-128.0,pending,
+2026-12-08|4066259|ra|under|9.5|card|fair,2026-12-08,card,Fair price,401937080,4066259,De'Aaron Fox,SAS,ra,under,9.5,0.5715,0.5294,0.0421,-130.0,pending,
+2026-12-08|5037871|pr|under|24.5|card|fair,2026-12-08,card,Fair price,401937080,5037871,Dylan Harper,SAS,pr,under,24.5,0.5697,0.5183,0.0515,-124.0,pending,
+2026-12-08|4066259|ast|under|5.5|card|fair,2026-12-08,card,Fair price,401937080,4066259,De'Aaron Fox,SAS,ast,under,5.5,0.567,0.5273,0.0397,-129.0,pending,
+2026-12-08|4397424|ra|under|9.5|card|fair,2026-12-08,card,Fair price,401937079,4397424,Neemias Queta,BOS,ra,under,9.5,0.5643,0.5253,0.0391,-128.0,pending,
+2026-12-08|4066259|pr|under|17.5|card|fair,2026-12-08,card,Fair price,401937080,4066259,De'Aaron Fox,SAS,pr,under,17.5,0.5635,0.5162,0.0473,-123.0,pending,
+2026-12-08|4066354|pa|under|18.5|card|fair,2026-12-08,card,Fair price,401937079,4066354,Payton Pritchard,BOS,pa,under,18.5,0.5607,0.5183,0.0424,-124.0,pending,
+2026-12-08|4066259|pts|under|13.5|card|fair,2026-12-08,card,Fair price,401937080,4066259,De'Aaron Fox,SAS,pts,under,13.5,0.5549,0.5062,0.0486,-116.0,pending,
+2026-12-08|5104157|reb|under|12.5|card|fair,2026-12-08,card,Fair price,401937080,5104157,Victor Wembanyama,SAS,reb,under,12.5,0.5463,0.5391,0.0071,-136.0,pending,
+2026-12-08|4066354|pra|under|21.5|card|fair,2026-12-08,card,Fair price,401937079,4066354,Payton Pritchard,BOS,pra,under,21.5,0.5436,0.498,0.0457,-114.0,pending,
+2026-12-08|4066354|ra|under|7.5|card|fair,2026-12-08,card,Fair price,401937079,4066354,Payton Pritchard,BOS,ra,under,7.5,0.5432,0.4949,0.0483,-112.0,pending,
+2026-12-08|4065648|pa|under|32.5|card|fair,2026-12-08,card,Fair price,401937079,4065648,Jayson Tatum,BOS,pa,under,32.5,0.543,0.4919,0.0511,-111.0,pending,
+2026-12-08|4065648|pra|under|40.5|card|fair,2026-12-08,card,Fair price,401937079,4065648,Jayson Tatum,BOS,pra,under,40.5,0.5395,0.4878,0.0516,-109.0,pending,
+2026-12-08|4869342|ast|under|5.5|card|fair,2026-12-08,card,Fair price,401937079,4869342,Dyson Daniels,ATL,ast,under,5.5,0.5384,0.499,0.0394,-114.0,pending,
+2026-12-08|3078576|reb|under|3.5|card|fair,2026-12-08,card,Fair price,401937079,3078576,Derrick White,BOS,reb,under,3.5,0.5379,0.5363,0.0015,-134.0,pending,
+2026-12-08|4065648|ast|under|6.5|card|fair,2026-12-08,card,Fair price,401937079,4065648,Jayson Tatum,BOS,ast,under,6.5,0.5367,0.4878,0.0488,-109.0,pending,
+2026-12-08|4065648|pts|under|25.5|card|fair,2026-12-08,card,Fair price,401937079,4065648,Jayson Tatum,BOS,pts,under,25.5,0.5359,0.4875,0.0484,-107.0,pending,
+2026-12-08|4869342|reb|over|7.5|card|fair,2026-12-08,card,Fair price,401937079,4869342,Dyson Daniels,ATL,reb,over,7.5,0.5345,0.5323,0.0023,-132.0,pending,
+2026-12-08|4065648|ra|under|14.5|card|fair,2026-12-08,card,Fair price,401937079,4065648,Jayson Tatum,BOS,ra,under,14.5,0.5342,0.4858,0.0484,-108.0,pending,
+2026-12-08|4065648|pr|under|33.5|card|fair,2026-12-08,card,Fair price,401937079,4065648,Jayson Tatum,BOS,pr,under,33.5,0.531,0.4817,0.0493,-106.0,pending,
+2026-12-08|4397424|reb|under|7.5|card|fair,2026-12-08,card,Fair price,401937079,4397424,Neemias Queta,BOS,reb,under,7.5,0.5233,0.5244,-0.0011,-127.0,pending,
