@@ -1,11 +1,233 @@
 {
- "date": "2026-12-11",
- "date_label": "Friday, December 11, 2026",
- "generated": "2026-12-12 04:07 UTC",
- "games_today": 0,
+ "date": "2026-12-12",
+ "date_label": "Saturday, December 12, 2026",
+ "generated": "2026-12-13 02:50 UTC",
+ "games_today": 1,
  "safe": [],
- "market": [],
- "lineups": {},
+ "market": [
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401910097",
+   "matchup": "ATL @ POR",
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "stat": "ast",
+   "stat_label": "Assists",
+   "side": "under",
+   "line": 2.5,
+   "label": "Onyeka Okongwu Under 2.5 Assists",
+   "prob": 0.5735,
+   "fair": 0.5391,
+   "edge": 0.0344,
+   "ev": -0.0048,
+   "price": -136,
+   "book": "DraftKings",
+   "proj": 2.6935,
+   "l10": 0.8,
+   "l20": 0.65,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 57%. DraftKings prices under 2.5 at -136 (54% after removing their margin); our model says 52%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+    ],
+    [
+     "!",
+     "Projection: 2.7 assists tonight (his usual 2.5) vs the line of 2.5."
+    ],
+    [
+     "+",
+     "Recent form: went under 2.5 in 8 of his last 10 games and 13 of his last 20."
+    ],
+    [
+     "+",
+     "Model vs DraftKings: 52% vs 54% (they agree)."
+    ],
+    [
+     "+",
+     "Minutes: projected 31.9 (last 10 avg 32.5, stable at \u00b13.6)."
+    ],
+    [
+     "+",
+     "Matchup overall: -1.1% assists vs his usual output (2 checks for this pick, 2 against)."
+    ],
+    [
+     "+",
+     "Assisted shots allowed: 60% of made shots vs POR are assisted (#30 most) (-1.7%)."
+    ],
+    [
+     "+",
+     "Position defense: POR allow 5% fewer assists per minute to forwards than average (-1.7%)."
+    ],
+    [
+     "!",
+     "Minutes: projected 32.3 minutes vs usual 31.9 (+0.4 with teammates out) (+1.4%)."
+    ],
+    [
+     "!",
+     "Turnovers forced: POR force 13.1 turnovers per 100 possessions (#24 most) (+0.9%)."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 4 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0107,
+   "below_bar": false,
+   "prob_model": 0.5186,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4431680,
+   "price_fmt": "-136"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401910097",
+   "matchup": "ATL @ POR",
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "stat": "reb",
+   "stat_label": "Rebounds",
+   "side": "over",
+   "line": 2.5,
+   "label": "Scoot Henderson Over 2.5 Rebounds",
+   "prob": 0.5599,
+   "fair": 0.5604,
+   "edge": -0.0004,
+   "ev": -0.0643,
+   "price": -149,
+   "book": "DraftKings",
+   "proj": 3.0149,
+   "l10": 0.9,
+   "l20": 0.5,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 56%. DraftKings prices over 2.5 at -149 (56% after removing their margin); our model says 58%. The two are blended using how each predicted results at real lines."
+    ],
+    [
+     "+",
+     "Projection: 3.0 rebounds tonight (his usual 3.0) vs the line of 2.5."
+    ],
+    [
+     "+",
+     "Recent form: went over 2.5 in 9 of his last 10 games and 10 of his last 20."
+    ],
+    [
+     "+",
+     "Model vs DraftKings: 58% vs 56% (they agree)."
+    ],
+    [
+     "i",
+     "Minutes: projected 27.0 (last 10 avg 28.8, fairly stable at \u00b15.3)."
+    ],
+    [
+     "+",
+     "Matchup overall: +4.2% rebounds vs his usual output (2 checks for this pick, 1 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 28.4 minutes vs usual 27.0 (+1.4 with teammates out) (+5.3%)."
+    ],
+    [
+     "!",
+     "Position defense: ATL allow 6% fewer rebounds per minute to guards than average (-1.8%)."
+    ],
+    [
+     "+",
+     "Rebound chances: 90.1 total rebounds per game in ATL games (#4 of 30) (+1.3%)."
+    ]
+   ],
+   "matchup_net": 0.0423,
+   "below_bar": false,
+   "prob_model": 0.5801,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4683678,
+   "price_fmt": "-149"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401910097",
+   "matchup": "ATL @ POR",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "stat": "ast",
+   "stat_label": "Assists",
+   "side": "under",
+   "line": 5.5,
+   "label": "Dyson Daniels Under 5.5 Assists",
+   "prob": 0.5296,
+   "fair": 0.4878,
+   "edge": 0.0417,
+   "ev": 0.0154,
+   "price": -109,
+   "book": "DraftKings",
+   "proj": 5.7002,
+   "l10": 0.6,
+   "l20": 0.55,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 53%. DraftKings prices under 5.5 at -109 (49% after removing their margin); our model says 51%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+    ],
+    [
+     "!",
+     "Projection: 5.7 assists tonight (his usual 5.3) vs the line of 5.5."
+    ],
+    [
+     "i",
+     "Recent form: went under 5.5 in 6 of his last 10 games and 11 of his last 20."
+    ],
+    [
+     "+",
+     "Model vs DraftKings: 51% vs 49% (they agree)."
+    ],
+    [
+     "+",
+     "Minutes: projected 34.2 (last 10 avg 34.9, stable at \u00b13.9)."
+    ],
+    [
+     "+",
+     "Matchup overall: -1.9% assists vs his usual output (2 checks for this pick, 2 against)."
+    ],
+    [
+     "+",
+     "Position defense: POR allow 13% fewer assists per minute to guards than average (-4.8%)."
+    ],
+    [
+     "!",
+     "Minutes: projected 35.5 minutes vs usual 34.2 (+1.3 with teammates out) (+3.7%)."
+    ],
+    [
+     "+",
+     "Assisted shots allowed: 60% of made shots vs POR are assisted (#30 most) (-1.7%)."
+    ],
+    [
+     "!",
+     "Turnovers forced: POR force 13.1 turnovers per 100 possessions (#24 most) (+0.9%)."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 4 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0193,
+   "below_bar": false,
+   "prob_model": 0.511,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4869342,
+   "price_fmt": "-109"
+  }
+ ],
+ "lineups": {
+  "likely": [],
+  "fair": [],
+  "prizepicks": []
+ },
  "record": {
   "graded_picks": 2462,
   "by_tier": [
@@ -514,9 +736,121 @@
  "health": [
   {
    "ok": true,
-   "text": "1,640 games in database"
+   "text": "1,641 games in database"
+  },
+  {
+   "ok": true,
+   "text": "Rosters loaded"
+  },
+  {
+   "ok": true,
+   "text": "Injury report: 92 listed"
+  },
+  {
+   "ok": true,
+   "text": "Matchup checks: 37 weighted, from 24,444 player-games"
+  },
+  {
+   "ok": true,
+   "text": "45 rotation players out tonight"
+  },
+  {
+   "ok": true,
+   "text": "DraftKings lines: 126 for 1 games"
+  },
+  {
+   "ok": true,
+   "text": "PrizePicks: 294 lines, 11 credits used, 362 left this month"
   }
  ],
  "odds_enabled": true,
- "out_tonight": {}
+ "out_tonight": {
+  "LAC": [
+   "Bradley Beal",
+   "Jordan Miller"
+  ],
+  "GSW": [
+   "Jimmy Butler III",
+   "Moses Moody",
+   "Kristaps Porzingis",
+   "Draymond Green"
+  ],
+  "WAS": [
+   "Jamir Watkins",
+   "Justin Champagnie"
+  ],
+  "PHX": [
+   "Mark Williams"
+  ],
+  "MIN": [
+   "Donte DiVincenzo",
+   "Anthony Edwards",
+   "LaMelo Ball",
+   "Joan Beringer",
+   "Terrence Shannon Jr."
+  ],
+  "IND": [
+   "Ben Sheppard",
+   "Quenton Jackson"
+  ],
+  "ORL": [
+   "Paolo Banchero",
+   "Franz Wagner"
+  ],
+  "TOR": [
+   "Kawhi Leonard"
+  ],
+  "DET": [
+   "Jalen Duren",
+   "Cade Cunningham",
+   "Paul Reed",
+   "Javonte Green"
+  ],
+  "OKC": [
+   "Jalen Williams",
+   "Cason Wallace",
+   "Chet Holmgren"
+  ],
+  "UTA": [
+   "Jaren Jackson Jr.",
+   "Josh Green"
+  ],
+  "CHA": [
+   "Kon Knueppel"
+  ],
+  "CHI": [
+   "Caleb Wilson",
+   "Norman Powell"
+  ],
+  "ATL": [
+   "CJ McCollum",
+   "Luguentz Dort"
+  ],
+  "MEM": [
+   "Cameron Boozer",
+   "Ty Jerome"
+  ],
+  "BKN": [
+   "Nolan Traore"
+  ],
+  "POR": [
+   "Damian Lillard",
+   "Jrue Holiday"
+  ],
+  "PHI": [
+   "Jaylen Brown",
+   "Dean Wade"
+  ],
+  "MIL": [
+   "Myles Turner",
+   "Kyle Kuzma"
+  ],
+  "SAS": [
+   "Keldon Johnson",
+   "De'Aaron Fox"
+  ],
+  "MIA": [
+   "Pelle Larsson"
+  ]
+ }
 }
