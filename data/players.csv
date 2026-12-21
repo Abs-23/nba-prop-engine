@@ -223,6 +223,7 @@ player_id,player,team,height,pos
 5105854,Braden Smith,IND,70.0,G
 4278355,Obi Toppin,IND,81.0,F
 5106060,Jarace Walker,IND,79.0,F
+4683935,Blake Wesley,IND,76.0,G
 4017837,Ivica Zubac,IND,84.0,C
 6580,Bradley Beal,LAC,76.0,G
 4845363,Cam Christie,LAC,77.0,G
@@ -241,7 +242,6 @@ player_id,player,team,height,pos
 4702352,Kobe Sanders,LAC,80.0,G
 4065778,Max Strus,LAC,77.0,G
 5254165,Keaton Wagler,LAC,77.0,G
-4683935,Blake Wesley,LAC,76.0,G
 5113969,Cameron Carr,LAL,77.0,G
 5105817,Carson Cooper,LAL,83.0,C
 3945274,Luka Doncic,LAL,80.0,G
@@ -496,6 +496,7 @@ player_id,player,team,height,pos
 4432737,Jaden Bradley,TOR,75.0,G
 5149115,Allen Graves,TOR,80.0,F
 4431684,Trayce Jackson-Davis,TOR,81.0,F
+4279143,Tyreke Key,TOR,74.0,G
 6450,Kawhi Leonard,TOR,78.0,F
 4702656,Alijah Martin,TOR,74.0,G
 4411057,Kevin McCullar Jr.,TOR,78.0,G
