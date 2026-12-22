@@ -1,10 +1,76 @@
 {
  "date": "2026-12-22",
  "date_label": "Tuesday, December 22, 2026",
- "generated": "2026-12-22 21:32 UTC",
+ "generated": "2026-12-22 23:02 UTC",
  "games_today": 3,
  "safe": [],
  "market": [
+  {
+   "kind": "card",
+   "tier": "PrizePicks",
+   "game_id": "401910170",
+   "matchup": "DET @ OKC",
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "stat": "pts",
+   "stat_label": "Points",
+   "side": "over",
+   "line": 26.5,
+   "label": "Shai Gilgeous-Alexander More 26.5 Points",
+   "prob": 0.7228,
+   "fair": 0.7611,
+   "edge": 0.2228,
+   "ev": 0.1778,
+   "price": null,
+   "book": "PrizePicks",
+   "proj": 32.8246,
+   "l10": 0.7,
+   "l20": 0.8,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 72%. DraftKings has 32.5 (over -104 / under -123); PrizePicks' 26.5 is 6 easier for More. Matching DraftKings' price puts More 26.5 at 76%; our model says 77%."
+    ],
+    [
+     "+",
+     "Projection: 32.8 points tonight (his usual 29.3; DraftKings implies 32.6) vs PrizePicks' 26.5."
+    ],
+    [
+     "+",
+     "Recent form: went more 26.5 in 7 of his last 10 and 16 of his last 20."
+    ],
+    [
+     "+",
+     "Minutes: projected 34.9 (last 10 avg 35.4, stable at \u00b12.4)."
+    ],
+    [
+     "+",
+     "Matchup overall: +7.5% points vs his usual output (1 check for this pick, 0 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 37.5 minutes vs usual 34.9 (+2.6 with teammates out) (+7.5%)."
+    ],
+    [
+     "i",
+     "Position defense: DET allow 7% fewer points per minute to guards than average. Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Shooting allowed: DET allow 51.8% effective FG (#26 worst defense). Checked, but it had no measurable effect last season, so it is not counted."
+    ],
+    [
+     "i",
+     "Rim protection: DET block 5.4 shots per 100 possessions (#4 most). Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0751,
+   "below_bar": false,
+   "prob_model": 0.7683,
+   "card": "prizepicks",
+   "dk_line": 32.5,
+   "player_id": 4278073
+  },
   {
    "kind": "card",
    "tier": "Most likely",
@@ -17,19 +83,19 @@
    "side": "under",
    "line": 0.5,
    "label": "Anthony Davis Under 0.5 3-Pointers Made",
-   "prob": 0.6052,
-   "fair": 0.5796,
-   "edge": 0.0256,
-   "ev": -0.0212,
-   "price": -162,
+   "prob": 0.6054,
+   "fair": 0.5802,
+   "edge": 0.0252,
+   "ev": -0.0232,
+   "price": -163,
    "book": "DraftKings",
-   "proj": 0.4859,
+   "proj": 0.4904,
    "l10": 0.7,
    "l20": 0.7,
    "reasons": [
     [
      "+",
-     "Chance it hits: 61%. DraftKings prices under 0.5 at -162 (58% after removing their margin); our model says 65%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 61%. DraftKings prices under 0.5 at -163 (58% after removing their margin); our model says 65%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "+",
@@ -49,7 +115,7 @@
     ],
     [
      "+",
-     "Matchup overall: -3.9% 3-pointers made vs his usual output (3 checks for this pick, 2 against)."
+     "Matchup overall: -3.1% 3-pointers made vs his usual output (3 checks for this pick, 3 against)."
     ],
     [
      "+",
@@ -61,166 +127,111 @@
     ],
     [
      "!",
+     "Opponent players out: TOR without Scottie Barnes (15%), Jakob Poeltl (12%), Kawhi Leonard (11%) of their minutes (+1.6%)."
+    ],
+    [
+     "!",
      "Teammates out: WAS without Jamir Watkins (13%), Justin Champagnie (8%) of the team's 3PA (+0.9%)."
+    ],
+    [
+     "+",
+     "Vegas team total: Vegas implied team total 111.0 points (-0.7%)."
     ],
     [
      "!",
      "Minutes: projected 34.7 minutes vs usual 34.5 (+0.5%)."
     ],
     [
-     "+",
-     "Vegas team total: Vegas implied team total 111.5 points (-0.5%)."
-    ],
-    [
      "i",
      "3P% allowed: TOR allow 37.3% from three (#5 worst). Checked, but it had no measurable effect last season, so it is not counted."
     ]
    ],
-   "matchup_net": 0.0394,
+   "matchup_net": 0.0306,
    "below_bar": false,
-   "prob_model": 0.6512,
+   "prob_model": 0.6487,
    "card": "likely",
    "dk_line": null,
    "player_id": 6583,
-   "price_fmt": "-162"
+   "price_fmt": "-163"
   },
   {
    "kind": "card",
    "tier": "Fair price",
-   "game_id": "401910170",
-   "matchup": "DET @ OKC",
-   "player": "Aday Mara",
-   "team": "OKC",
+   "game_id": "401910171",
+   "matchup": "DAL @ GSW",
+   "player": "Cooper Flagg",
+   "team": "DAL",
    "stat": "reb",
    "stat_label": "Rebounds",
    "side": "over",
-   "line": 7.5,
-   "label": "Aday Mara Over 7.5 Rebounds",
-   "prob": 0.5619,
-   "fair": 0.5516,
-   "edge": 0.0103,
-   "ev": -0.0452,
-   "price": -143,
+   "line": 6.5,
+   "label": "Cooper Flagg Over 6.5 Rebounds",
+   "prob": 0.5616,
+   "fair": 0.5548,
+   "edge": 0.0067,
+   "ev": -0.0538,
+   "price": -146,
    "book": "DraftKings",
-   "proj": 9.5828,
-   "l10": 0.7,
-   "l20": 0.6,
+   "proj": 7.6097,
+   "l10": 0.9,
+   "l20": 0.7,
    "reasons": [
     [
      "+",
-     "Chance it hits: 56%. DraftKings prices over 7.5 at -143 (55% after removing their margin); our model says 66%. The two are blended using how each predicted results at real lines."
+     "Chance it hits: 56%. DraftKings prices over 6.5 at -146 (55% after removing their margin); our model says 64%. The two are blended using how each predicted results at real lines."
     ],
     [
      "+",
-     "Projection: 9.6 rebounds tonight (his usual 8.8) vs the line of 7.5."
+     "Projection: 7.6 rebounds tonight (his usual 7.1) vs the line of 6.5."
     ],
     [
      "+",
-     "Recent form: went over 7.5 in 7 of his last 10 games and 12 of his last 20."
+     "Recent form: went over 6.5 in 9 of his last 10 games and 14 of his last 20."
     ],
     [
      "i",
-     "Model vs DraftKings: 66% vs 55% (model higher by 11 pts, within the allowed gap)."
+     "Model vs DraftKings: 64% vs 55% (model higher by 8 pts, within the allowed gap)."
     ],
     [
      "+",
-     "Line moved from 8.5 to 7.5 since it opened (it moved against this side, so the number is now easier)."
+     "Minutes: projected 36.0 (last 10 avg 37.3, stable at \u00b14.2)."
     ],
     [
      "+",
-     "Minutes: projected 26.2 (last 10 avg 26.9, stable at \u00b13.4)."
+     "Matchup overall: +5.3% rebounds vs his usual output (2 checks for this pick, 3 against)."
     ],
     [
      "+",
-     "Matchup overall: +10.7% rebounds vs his usual output (3 checks for this pick, 0 against)."
+     "Opponent players out: GSW without Kristaps Porzingis (15%), Jimmy Butler III (13%), Draymond Green (10%) of their rebounds (+3.7%)."
     ],
     [
      "+",
-     "Minutes: projected 27.9 minutes vs usual 26.2 (+1.7 with teammates out) (+6.4%)."
+     "Minutes: projected 37.3 minutes vs usual 36.0 (+1.3 with teammates out) (+3.5%)."
     ],
     [
-     "+",
-     "Opponent rebounding: DET grab 47.2% of all rebounds in their games (#27 of 30); Duren 9.9 rpg, Smith 7.2 rpg (+2.4%)."
+     "!",
+     "Opponent rebounding: GSW grab 51.1% of all rebounds in their games (#10 of 30); Bassey 7.7 rpg, Lendeborg 7.2 rpg (-0.9%)."
     ],
     [
-     "+",
-     "Opponent players out: DET without Jalen Duren (19%), Cade Cunningham (12%) of their rebounds (+0.9%)."
+     "!",
+     "Rebound chances: 85.7 total rebounds per game in GSW games (#22 of 30) (-0.7%)."
+    ],
+    [
+     "!",
+     "Position defense: GSW allow 2% fewer rebounds per minute to forwards than average (-0.7%)."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
     ]
    ],
-   "matchup_net": 0.1072,
+   "matchup_net": 0.053,
    "below_bar": false,
-   "prob_model": 0.6629,
+   "prob_model": 0.6367,
    "card": "fair",
    "dk_line": null,
-   "player_id": 5174983,
-   "price_fmt": "-143"
-  },
-  {
-   "kind": "card",
-   "tier": "Fair price",
-   "game_id": "401910169",
-   "matchup": "TOR @ WAS",
-   "player": "AJ Dybantsa",
-   "team": "WAS",
-   "stat": "pa",
-   "stat_label": "Pts+Ast",
-   "side": "under",
-   "line": 20.5,
-   "label": "AJ Dybantsa Under 20.5 Pts+Ast",
-   "prob": 0.5566,
-   "fair": 0.5133,
-   "edge": 0.0433,
-   "ev": 0.0165,
-   "price": -121,
-   "book": "DraftKings",
-   "proj": 19.9915,
-   "l10": 0.6,
-   "l20": 0.45,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 56%. DraftKings prices under 20.5 at -121 (51% after removing their margin); our model says 56%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
-    ],
-    [
-     "+",
-     "Projection: 20.0 pts+ast tonight (his usual 19.8) vs the line of 20.5."
-    ],
-    [
-     "i",
-     "Recent form: went under 20.5 in 6 of his last 10 games and 9 of his last 20."
-    ],
-    [
-     "+",
-     "Model vs DraftKings: 56% vs 51% (they agree)."
-    ],
-    [
-     "+",
-     "Minutes: projected 35.1 (last 10 avg 34.8, stable at \u00b11.5)."
-    ],
-    [
-     "+",
-     "Matchup overall: -1.0% pts+ast vs his usual output (1 check for this pick, 0 against)."
-    ],
-    [
-     "+",
-     "Position defense: TOR allow 11% fewer assists per minute to forwards than average (-0.6%)."
-    ],
-    [
-     "i",
-     "Position defense: TOR allow 4% fewer points per minute to forwards than average. Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Rim protection: TOR block 4.5 shots per 100 possessions (#20 most). Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.0103,
-   "below_bar": false,
-   "prob_model": 0.5626,
-   "card": "fair",
-   "dk_line": null,
-   "player_id": 5142718,
-   "price_fmt": "-121"
+   "player_id": 5041939,
+   "price_fmt": "-146"
   },
   {
    "kind": "card",
@@ -234,23 +245,23 @@
    "side": "under",
    "line": 10.5,
    "label": "AJ Dybantsa Under 10.5 Reb+Ast",
-   "prob": 0.5528,
-   "fair": 0.5142,
-   "edge": 0.0387,
-   "ev": 0.006,
-   "price": -122,
+   "prob": 0.5581,
+   "fair": 0.5224,
+   "edge": 0.0357,
+   "ev": 0.001,
+   "price": -126,
    "book": "DraftKings",
-   "proj": 10.585,
+   "proj": 10.7293,
    "l10": 0.6,
    "l20": 0.55,
    "reasons": [
     [
      "+",
-     "Chance it hits: 55%. DraftKings prices under 10.5 at -122 (51% after removing their margin); our model says 52%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 56%. DraftKings prices under 10.5 at -126 (52% after removing their margin); our model says 51%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "!",
-     "Projection: 10.6 reb+ast tonight (his usual 10.6) vs the line of 10.5."
+     "Projection: 10.7 reb+ast tonight (his usual 10.6) vs the line of 10.5."
     ],
     [
      "i",
@@ -258,7 +269,7 @@
     ],
     [
      "+",
-     "Model vs DraftKings: 52% vs 51% (they agree)."
+     "Model vs DraftKings: 51% vs 52% (they agree)."
     ],
     [
      "+",
@@ -266,11 +277,15 @@
     ],
     [
      "+",
-     "Matchup overall: -3.4% reb+ast vs his usual output (4 checks for this pick, 1 against)."
+     "Matchup overall: -2.1% reb+ast vs his usual output (4 checks for this pick, 3 against)."
     ],
     [
      "+",
      "Rebounds \u00b7 Rebound chances: 82.8 total rebounds per game in TOR games (#29 of 30) (-1.6%)."
+    ],
+    [
+     "!",
+     "Rebounds \u00b7 Opponent players out: TOR without Jakob Poeltl (18%), Scottie Barnes (15%), Kawhi Leonard (14%) of their rebounds (+1.4%)."
     ],
     [
      "+",
@@ -287,15 +302,19 @@
     [
      "!",
      "Rebounds \u00b7 Opponent rebounding: TOR grab 49.4% of all rebounds in their games (#19 of 30); Poeltl 6.8 rpg, Jackson-Davis 6.4 rpg (+0.6%)."
+    ],
+    [
+     "!",
+     "Assists \u00b7 Opponent players out: TOR without Scottie Barnes (15%), Jakob Poeltl (12%), Kawhi Leonard (11%) of their minutes (+0.5%)."
     ]
    ],
-   "matchup_net": 0.0342,
+   "matchup_net": 0.021,
    "below_bar": false,
-   "prob_model": 0.5208,
+   "prob_model": 0.5054,
    "card": "fair",
    "dk_line": null,
    "player_id": 5142718,
-   "price_fmt": "-122"
+   "price_fmt": "-126"
   },
   {
    "kind": "card",
@@ -309,13 +328,13 @@
    "side": "under",
    "line": 19.5,
    "label": "Kyshawn George Under 19.5 Pts+Ast",
-   "prob": 0.5474,
+   "prob": 0.5472,
    "fair": 0.5092,
-   "edge": 0.0382,
-   "ev": 0.0074,
+   "edge": 0.038,
+   "ev": 0.007,
    "price": -119,
    "book": "DraftKings",
-   "proj": 20.1397,
+   "proj": 20.1812,
    "l10": 0.7,
    "l20": 0.6,
    "reasons": [
@@ -325,7 +344,7 @@
     ],
     [
      "!",
-     "Projection: 20.1 pts+ast tonight (his usual 20.0) vs the line of 19.5."
+     "Projection: 20.2 pts+ast tonight (his usual 20.0) vs the line of 19.5."
     ],
     [
      "+",
@@ -345,7 +364,7 @@
     ],
     [
      "+",
-     "Matchup overall: -1.2% pts+ast vs his usual output (1 check for this pick, 0 against)."
+     "Matchup overall: -1.0% pts+ast vs his usual output (1 check for this pick, 0 against)."
     ],
     [
      "+",
@@ -360,80 +379,13 @@
      "Rim protection: TOR block 4.5 shots per 100 possessions (#20 most). Checked, but it had no measurable effect last season, so it is not counted."
     ]
    ],
-   "matchup_net": 0.0124,
+   "matchup_net": 0.0104,
    "below_bar": false,
-   "prob_model": 0.5093,
+   "prob_model": 0.5071,
    "card": "fair",
    "dk_line": null,
    "player_id": 5174563,
    "price_fmt": "-119"
-  },
-  {
-   "kind": "card",
-   "tier": "Fair price",
-   "game_id": "401910169",
-   "matchup": "TOR @ WAS",
-   "player": "AJ Dybantsa",
-   "team": "WAS",
-   "stat": "pra",
-   "stat_label": "Pts+Reb+Ast",
-   "side": "under",
-   "line": 27.5,
-   "label": "AJ Dybantsa Under 27.5 Pts+Reb+Ast",
-   "prob": 0.5329,
-   "fair": 0.4899,
-   "edge": 0.043,
-   "ev": 0.0174,
-   "price": -110,
-   "book": "DraftKings",
-   "proj": 27.5364,
-   "l10": 0.6,
-   "l20": 0.45,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 53%. DraftKings prices under 27.5 at -110 (49% after removing their margin); our model says 53%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
-    ],
-    [
-     "!",
-     "Projection: 27.5 pts+reb+ast tonight (his usual 27.4) vs the line of 27.5."
-    ],
-    [
-     "i",
-     "Recent form: went under 27.5 in 6 of his last 10 games and 9 of his last 20."
-    ],
-    [
-     "+",
-     "Model vs DraftKings: 53% vs 49% (they agree)."
-    ],
-    [
-     "+",
-     "Minutes: projected 35.1 (last 10 avg 34.8, stable at \u00b11.5)."
-    ],
-    [
-     "+",
-     "Matchup overall: -1.3% pts+reb+ast vs his usual output (1 check for this pick, 0 against)."
-    ],
-    [
-     "+",
-     "Rebounds \u00b7 Rebound chances: 82.8 total rebounds per game in TOR games (#29 of 30) (-0.6%)."
-    ],
-    [
-     "i",
-     "Position defense: TOR allow 4% fewer points per minute to forwards than average. Checked, but it had no measurable effect last season, so it is not counted."
-    ],
-    [
-     "i",
-     "Rim protection: TOR block 4.5 shots per 100 possessions (#20 most). Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.0132,
-   "below_bar": false,
-   "prob_model": 0.526,
-   "card": "fair",
-   "dk_line": null,
-   "player_id": 5142718,
-   "price_fmt": "-110"
   },
   {
    "kind": "card",
@@ -447,11 +399,11 @@
    "side": "over",
    "line": 6.5,
    "label": "Daniel Gafford Over 6.5 Rebounds",
-   "prob": 0.5299,
-   "fair": 0.5294,
-   "edge": 0.0005,
-   "ev": -0.0625,
-   "price": -130,
+   "prob": 0.5375,
+   "fair": 0.5384,
+   "edge": -0.0008,
+   "ev": -0.0643,
+   "price": -135,
    "book": "DraftKings",
    "proj": 7.2524,
    "l10": 0.7,
@@ -459,7 +411,7 @@
    "reasons": [
     [
      "+",
-     "Chance it hits: 53%. DraftKings prices over 6.5 at -130 (53% after removing their margin); our model says 55%. The two are blended using how each predicted results at real lines."
+     "Chance it hits: 54%. DraftKings prices over 6.5 at -135 (54% after removing their margin); our model says 55%. The two are blended using how each predicted results at real lines."
     ],
     [
      "+",
@@ -471,7 +423,7 @@
     ],
     [
      "+",
-     "Model vs DraftKings: 55% vs 53% (they agree)."
+     "Model vs DraftKings: 55% vs 54% (they agree)."
     ],
     [
      "i",
@@ -512,7 +464,7 @@
    "card": "fair",
    "dk_line": null,
    "player_id": 4278049,
-   "price_fmt": "-130"
+   "price_fmt": "-135"
   },
   {
    "kind": "card",
@@ -526,11 +478,11 @@
    "side": "over",
    "line": 1.5,
    "label": "Shai Gilgeous-Alexander Over 1.5 3-Pointers Made",
-   "prob": 0.526,
-   "fair": 0.5438,
-   "edge": -0.0179,
-   "ev": -0.0956,
-   "price": -139,
+   "prob": 0.5363,
+   "fair": 0.556,
+   "edge": -0.0197,
+   "ev": -0.0963,
+   "price": -146,
    "book": "DraftKings",
    "proj": 2.0405,
    "l10": 0.6,
@@ -538,7 +490,7 @@
    "reasons": [
     [
      "+",
-     "Chance it hits: 53%. DraftKings prices over 1.5 at -139 (54% after removing their margin); our model says 60%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 54%. DraftKings prices over 1.5 at -146 (56% after removing their margin); our model says 60%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "+",
@@ -549,8 +501,8 @@
      "Recent form: went over 1.5 in 6 of his last 10 games and 13 of his last 20."
     ],
     [
-     "i",
-     "Model vs DraftKings: 60% vs 54% (model higher by 5 pts, within the allowed gap)."
+     "+",
+     "Model vs DraftKings: 60% vs 56% (they agree)."
     ],
     [
      "+",
@@ -595,124 +547,210 @@
    "card": "fair",
    "dk_line": null,
    "player_id": 4278073,
-   "price_fmt": "-139"
+   "price_fmt": "-146"
   }
  ],
  "lineups": {
-  "likely": [],
-  "fair": [
+  "likely": [
    {
-    "size": 5,
-    "prob": 0.0477,
+    "size": 3,
+    "prob": 0.1942,
     "legs": [
      {
       "kind": "card",
-      "tier": "Fair price",
-      "game_id": "401910170",
-      "matchup": "DET @ OKC",
-      "player": "Aday Mara",
-      "team": "OKC",
-      "stat": "reb",
-      "stat_label": "Rebounds",
-      "side": "over",
-      "line": 7.5,
-      "label": "Aday Mara Over 7.5 Rebounds",
-      "prob": 0.5619,
-      "fair": 0.5516,
-      "edge": 0.0103,
-      "ev": -0.0452,
-      "price": -143,
+      "tier": "Most likely",
+      "game_id": "401910169",
+      "matchup": "TOR @ WAS",
+      "player": "Anthony Davis",
+      "team": "WAS",
+      "stat": "fg3m",
+      "stat_label": "3-Pointers Made",
+      "side": "under",
+      "line": 0.5,
+      "label": "Anthony Davis Under 0.5 3-Pointers Made",
+      "prob": 0.6054,
+      "fair": 0.5802,
+      "edge": 0.0252,
+      "ev": -0.0232,
+      "price": -163,
       "book": "DraftKings",
-      "proj": 9.5828,
+      "proj": 0.4904,
       "l10": 0.7,
-      "l20": 0.6,
+      "l20": 0.7,
       "reasons": [
        [
         "+",
-        "Chance it hits: 56%. DraftKings prices over 7.5 at -143 (55% after removing their margin); our model says 66%. The two are blended using how each predicted results at real lines."
+        "Chance it hits: 61%. DraftKings prices under 0.5 at -163 (58% after removing their margin); our model says 65%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
        ],
        [
         "+",
-        "Projection: 9.6 rebounds tonight (his usual 8.8) vs the line of 7.5."
+        "Projection: 0.5 3-pointers made tonight (his usual 0.5) vs the line of 0.5."
        ],
        [
         "+",
-        "Recent form: went over 7.5 in 7 of his last 10 games and 12 of his last 20."
+        "Recent form: went under 0.5 in 7 of his last 10 games and 14 of his last 20."
        ],
        [
         "i",
-        "Model vs DraftKings: 66% vs 55% (model higher by 11 pts, within the allowed gap)."
+        "Model vs DraftKings: 65% vs 58% (model higher by 7 pts, within the allowed gap)."
        ],
        [
         "+",
-        "Line moved from 8.5 to 7.5 since it opened (it moved against this side, so the number is now easier)."
+        "Minutes: projected 34.5 (last 10 avg 35.6, stable at \u00b12.8)."
        ],
        [
         "+",
-        "Minutes: projected 26.2 (last 10 avg 26.9, stable at \u00b13.4)."
+        "Matchup overall: -3.1% 3-pointers made vs his usual output (3 checks for this pick, 3 against)."
        ],
        [
         "+",
-        "Matchup overall: +10.7% rebounds vs his usual output (3 checks for this pick, 0 against)."
+        "Position defense: TOR allow 14% fewer 3-pointers made per minute to forwards than average (-3.3%)."
        ],
        [
         "+",
-        "Minutes: projected 27.9 minutes vs usual 26.2 (+1.7 with teammates out) (+6.4%)."
+        "3s allowed: 41% of shots vs TOR are 3s (#23 most) (-2.0%)."
+       ],
+       [
+        "!",
+        "Opponent players out: TOR without Scottie Barnes (15%), Jakob Poeltl (12%), Kawhi Leonard (11%) of their minutes (+1.6%)."
+       ],
+       [
+        "!",
+        "Teammates out: WAS without Jamir Watkins (13%), Justin Champagnie (8%) of the team's 3PA (+0.9%)."
        ],
        [
         "+",
-        "Opponent rebounding: DET grab 47.2% of all rebounds in their games (#27 of 30); Duren 9.9 rpg, Smith 7.2 rpg (+2.4%)."
+        "Vegas team total: Vegas implied team total 111.0 points (-0.7%)."
        ],
        [
-        "+",
-        "Opponent players out: DET without Jalen Duren (19%), Cade Cunningham (12%) of their rebounds (+0.9%)."
+        "!",
+        "Minutes: projected 34.7 minutes vs usual 34.5 (+0.5%)."
+       ],
+       [
+        "i",
+        "3P% allowed: TOR allow 37.3% from three (#5 worst). Checked, but it had no measurable effect last season, so it is not counted."
        ]
       ],
-      "matchup_net": 0.1072,
+      "matchup_net": 0.0306,
       "below_bar": false,
-      "prob_model": 0.6629,
-      "card": "fair",
+      "prob_model": 0.6487,
+      "card": "likely",
       "dk_line": null,
-      "player_id": 5174983,
-      "price_fmt": "-143"
+      "player_id": 6583,
+      "price_fmt": "-163"
      },
      {
       "kind": "card",
-      "tier": "Fair price",
+      "tier": "Most likely",
+      "game_id": "401910170",
+      "matchup": "DET @ OKC",
+      "player": "Isaiah Joe",
+      "team": "DET",
+      "stat": "fg3m",
+      "stat_label": "3-Pointers Made",
+      "side": "over",
+      "line": 2.5,
+      "label": "Isaiah Joe Over 2.5 3-Pointers Made",
+      "prob": 0.5701,
+      "fair": 0.5977,
+      "edge": -0.0277,
+      "ev": -0.106,
+      "price": -176,
+      "book": "DraftKings",
+      "proj": 3.104,
+      "l10": 0.7,
+      "l20": 0.5,
+      "reasons": [
+       [
+        "!",
+        "Chance it hits: 57%. DraftKings prices over 2.5 at -176 (60% after removing their margin); our model says 58%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+       ],
+       [
+        "+",
+        "Projection: 3.1 3-pointers made tonight (his usual 3.1) vs the line of 2.5."
+       ],
+       [
+        "+",
+        "Recent form: went over 2.5 in 7 of his last 10 games and 10 of his last 20."
+       ],
+       [
+        "+",
+        "Model vs DraftKings: 58% vs 60% (they agree)."
+       ],
+       [
+        "+",
+        "Minutes: projected 27.2 (last 10 avg 31.5, stable at \u00b12.9)."
+       ],
+       [
+        "+",
+        "Matchup overall: +9.5% 3-pointers made vs his usual output (3 checks for this pick, 2 against)."
+       ],
+       [
+        "+",
+        "3s allowed: 48% of shots vs OKC are 3s (#2 most) (+6.4%)."
+       ],
+       [
+        "+",
+        "Opponent players out: OKC without Ajay Mitchell (13%), Chet Holmgren (12%), Jalen Williams (11%) of their minutes (+3.7%)."
+       ],
+       [
+        "+",
+        "Position defense: OKC allow 8% more 3-pointers made per minute to guards than average (+1.8%)."
+       ],
+       [
+        "!",
+        "Vegas team total: Vegas implied team total 108.5 points (-1.6%)."
+       ],
+       [
+        "!",
+        "Teammates out: DET without Cade Cunningham (17%), Jalen Duren (1%) of the team's 3PA (-0.9%)."
+       ]
+      ],
+      "matchup_net": 0.0951,
+      "below_bar": true,
+      "prob_model": 0.5756,
+      "card": "likely",
+      "dk_line": null,
+      "player_id": 4395702,
+      "price_fmt": "-176"
+     },
+     {
+      "kind": "card",
+      "tier": "Most likely",
       "game_id": "401910169",
       "matchup": "TOR @ WAS",
       "player": "AJ Dybantsa",
       "team": "WAS",
-      "stat": "pa",
-      "stat_label": "Pts+Ast",
+      "stat": "pts",
+      "stat_label": "Points",
       "side": "under",
-      "line": 20.5,
-      "label": "AJ Dybantsa Under 20.5 Pts+Ast",
-      "prob": 0.5566,
-      "fair": 0.5133,
-      "edge": 0.0433,
-      "ev": 0.0165,
-      "price": -121,
+      "line": 17.5,
+      "label": "AJ Dybantsa Under 17.5 Points",
+      "prob": 0.5629,
+      "fair": 0.5197,
+      "edge": 0.0432,
+      "ev": 0.0205,
+      "price": -123,
       "book": "DraftKings",
-      "proj": 19.9915,
+      "proj": 16.9514,
       "l10": 0.6,
-      "l20": 0.45,
+      "l20": 0.5,
       "reasons": [
        [
-        "+",
-        "Chance it hits: 56%. DraftKings prices under 20.5 at -121 (51% after removing their margin); our model says 56%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+        "!",
+        "Chance it hits: 56%. DraftKings prices under 17.5 at -123 (52% after removing their margin); our model says 57%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
        ],
        [
         "+",
-        "Projection: 20.0 pts+ast tonight (his usual 19.8) vs the line of 20.5."
+        "Projection: 17.0 points tonight (his usual 16.8) vs the line of 17.5."
        ],
        [
         "i",
-        "Recent form: went under 20.5 in 6 of his last 10 games and 9 of his last 20."
+        "Recent form: went under 17.5 in 6 of his last 10 games and 10 of his last 20."
        ],
        [
-        "+",
-        "Model vs DraftKings: 56% vs 51% (they agree)."
+        "i",
+        "Model vs DraftKings: 57% vs 52% (model higher by 5 pts, within the allowed gap)."
        ],
        [
         "+",
@@ -720,11 +758,7 @@
        ],
        [
         "+",
-        "Matchup overall: -1.0% pts+ast vs his usual output (1 check for this pick, 0 against)."
-       ],
-       [
-        "+",
-        "Position defense: TOR allow 11% fewer assists per minute to forwards than average (-0.6%)."
+        "Matchup overall: +0.0% points vs his usual output (0 checks for this pick, 0 against)."
        ],
        [
         "i",
@@ -735,13 +769,187 @@
         "Rim protection: TOR block 4.5 shots per 100 possessions (#20 most). Checked, but it had no measurable effect last season, so it is not counted."
        ]
       ],
-      "matchup_net": 0.0103,
+      "matchup_net": -0.0,
+      "below_bar": true,
+      "prob_model": 0.5711,
+      "card": "likely",
+      "dk_line": null,
+      "player_id": 5142718,
+      "price_fmt": "-123"
+     }
+    ],
+    "title": "Most likely",
+    "name": "likely",
+    "n_qualified": 1,
+    "n_filled": 2
+   }
+  ],
+  "fair": [
+   {
+    "size": 5,
+    "prob": 0.0494,
+    "legs": [
+     {
+      "kind": "card",
+      "tier": "Fair price",
+      "game_id": "401910171",
+      "matchup": "DAL @ GSW",
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "side": "over",
+      "line": 6.5,
+      "label": "Cooper Flagg Over 6.5 Rebounds",
+      "prob": 0.5616,
+      "fair": 0.5548,
+      "edge": 0.0067,
+      "ev": -0.0538,
+      "price": -146,
+      "book": "DraftKings",
+      "proj": 7.6097,
+      "l10": 0.9,
+      "l20": 0.7,
+      "reasons": [
+       [
+        "+",
+        "Chance it hits: 56%. DraftKings prices over 6.5 at -146 (55% after removing their margin); our model says 64%. The two are blended using how each predicted results at real lines."
+       ],
+       [
+        "+",
+        "Projection: 7.6 rebounds tonight (his usual 7.1) vs the line of 6.5."
+       ],
+       [
+        "+",
+        "Recent form: went over 6.5 in 9 of his last 10 games and 14 of his last 20."
+       ],
+       [
+        "i",
+        "Model vs DraftKings: 64% vs 55% (model higher by 8 pts, within the allowed gap)."
+       ],
+       [
+        "+",
+        "Minutes: projected 36.0 (last 10 avg 37.3, stable at \u00b14.2)."
+       ],
+       [
+        "+",
+        "Matchup overall: +5.3% rebounds vs his usual output (2 checks for this pick, 3 against)."
+       ],
+       [
+        "+",
+        "Opponent players out: GSW without Kristaps Porzingis (15%), Jimmy Butler III (13%), Draymond Green (10%) of their rebounds (+3.7%)."
+       ],
+       [
+        "+",
+        "Minutes: projected 37.3 minutes vs usual 36.0 (+1.3 with teammates out) (+3.5%)."
+       ],
+       [
+        "!",
+        "Opponent rebounding: GSW grab 51.1% of all rebounds in their games (#10 of 30); Bassey 7.7 rpg, Lendeborg 7.2 rpg (-0.9%)."
+       ],
+       [
+        "!",
+        "Rebound chances: 85.7 total rebounds per game in GSW games (#22 of 30) (-0.7%)."
+       ],
+       [
+        "!",
+        "Position defense: GSW allow 2% fewer rebounds per minute to forwards than average (-0.7%)."
+       ],
+       [
+        "i",
+        "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+       ]
+      ],
+      "matchup_net": 0.053,
       "below_bar": false,
-      "prob_model": 0.5626,
+      "prob_model": 0.6367,
+      "card": "fair",
+      "dk_line": null,
+      "player_id": 5041939,
+      "price_fmt": "-146"
+     },
+     {
+      "kind": "card",
+      "tier": "Fair price",
+      "game_id": "401910169",
+      "matchup": "TOR @ WAS",
+      "player": "AJ Dybantsa",
+      "team": "WAS",
+      "stat": "ra",
+      "stat_label": "Reb+Ast",
+      "side": "under",
+      "line": 10.5,
+      "label": "AJ Dybantsa Under 10.5 Reb+Ast",
+      "prob": 0.5581,
+      "fair": 0.5224,
+      "edge": 0.0357,
+      "ev": 0.001,
+      "price": -126,
+      "book": "DraftKings",
+      "proj": 10.7293,
+      "l10": 0.6,
+      "l20": 0.55,
+      "reasons": [
+       [
+        "+",
+        "Chance it hits: 56%. DraftKings prices under 10.5 at -126 (52% after removing their margin); our model says 51%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+       ],
+       [
+        "!",
+        "Projection: 10.7 reb+ast tonight (his usual 10.6) vs the line of 10.5."
+       ],
+       [
+        "i",
+        "Recent form: went under 10.5 in 6 of his last 10 games and 11 of his last 20."
+       ],
+       [
+        "+",
+        "Model vs DraftKings: 51% vs 52% (they agree)."
+       ],
+       [
+        "+",
+        "Minutes: projected 35.1 (last 10 avg 34.8, stable at \u00b11.5)."
+       ],
+       [
+        "+",
+        "Matchup overall: -2.1% reb+ast vs his usual output (4 checks for this pick, 3 against)."
+       ],
+       [
+        "+",
+        "Rebounds \u00b7 Rebound chances: 82.8 total rebounds per game in TOR games (#29 of 30) (-1.6%)."
+       ],
+       [
+        "!",
+        "Rebounds \u00b7 Opponent players out: TOR without Jakob Poeltl (18%), Scottie Barnes (15%), Kawhi Leonard (14%) of their rebounds (+1.4%)."
+       ],
+       [
+        "+",
+        "Assists \u00b7 Position defense: TOR allow 11% fewer assists per minute to forwards than average (-1.1%)."
+       ],
+       [
+        "+",
+        "Rebounds \u00b7 Position defense: TOR allow 5% fewer rebounds per minute to forwards than average (-1.0%)."
+       ],
+       [
+        "+",
+        "Assists \u00b7 Turnovers forced: TOR force 16.4 turnovers per 100 possessions (#2 most) (-0.6%)."
+       ],
+       [
+        "!",
+        "Rebounds \u00b7 Opponent rebounding: TOR grab 49.4% of all rebounds in their games (#19 of 30); Poeltl 6.8 rpg, Jackson-Davis 6.4 rpg (+0.6%)."
+       ],
+       [
+        "!",
+        "Assists \u00b7 Opponent players out: TOR without Scottie Barnes (15%), Jakob Poeltl (12%), Kawhi Leonard (11%) of their minutes (+0.5%)."
+       ]
+      ],
+      "matchup_net": 0.021,
+      "below_bar": false,
+      "prob_model": 0.5054,
       "card": "fair",
       "dk_line": null,
       "player_id": 5142718,
-      "price_fmt": "-121"
+      "price_fmt": "-126"
      },
      {
       "kind": "card",
@@ -755,13 +963,13 @@
       "side": "under",
       "line": 19.5,
       "label": "Kyshawn George Under 19.5 Pts+Ast",
-      "prob": 0.5474,
+      "prob": 0.5472,
       "fair": 0.5092,
-      "edge": 0.0382,
-      "ev": 0.0074,
+      "edge": 0.038,
+      "ev": 0.007,
       "price": -119,
       "book": "DraftKings",
-      "proj": 20.1397,
+      "proj": 20.1812,
       "l10": 0.7,
       "l20": 0.6,
       "reasons": [
@@ -771,7 +979,7 @@
        ],
        [
         "!",
-        "Projection: 20.1 pts+ast tonight (his usual 20.0) vs the line of 19.5."
+        "Projection: 20.2 pts+ast tonight (his usual 20.0) vs the line of 19.5."
        ],
        [
         "+",
@@ -791,7 +999,7 @@
        ],
        [
         "+",
-        "Matchup overall: -1.2% pts+ast vs his usual output (1 check for this pick, 0 against)."
+        "Matchup overall: -1.0% pts+ast vs his usual output (1 check for this pick, 0 against)."
        ],
        [
         "+",
@@ -806,9 +1014,9 @@
         "Rim protection: TOR block 4.5 shots per 100 possessions (#20 most). Checked, but it had no measurable effect last season, so it is not counted."
        ]
       ],
-      "matchup_net": 0.0124,
+      "matchup_net": 0.0104,
       "below_bar": false,
-      "prob_model": 0.5093,
+      "prob_model": 0.5071,
       "card": "fair",
       "dk_line": null,
       "player_id": 5174563,
@@ -826,11 +1034,11 @@
       "side": "over",
       "line": 6.5,
       "label": "Daniel Gafford Over 6.5 Rebounds",
-      "prob": 0.5299,
-      "fair": 0.5294,
-      "edge": 0.0005,
-      "ev": -0.0625,
-      "price": -130,
+      "prob": 0.5375,
+      "fair": 0.5384,
+      "edge": -0.0008,
+      "ev": -0.0643,
+      "price": -135,
       "book": "DraftKings",
       "proj": 7.2524,
       "l10": 0.7,
@@ -838,7 +1046,7 @@
       "reasons": [
        [
         "+",
-        "Chance it hits: 53%. DraftKings prices over 6.5 at -130 (53% after removing their margin); our model says 55%. The two are blended using how each predicted results at real lines."
+        "Chance it hits: 54%. DraftKings prices over 6.5 at -135 (54% after removing their margin); our model says 55%. The two are blended using how each predicted results at real lines."
        ],
        [
         "+",
@@ -850,7 +1058,7 @@
        ],
        [
         "+",
-        "Model vs DraftKings: 55% vs 53% (they agree)."
+        "Model vs DraftKings: 55% vs 54% (they agree)."
        ],
        [
         "i",
@@ -891,7 +1099,7 @@
       "card": "fair",
       "dk_line": null,
       "player_id": 4278049,
-      "price_fmt": "-130"
+      "price_fmt": "-135"
      },
      {
       "kind": "card",
@@ -905,11 +1113,11 @@
       "side": "over",
       "line": 1.5,
       "label": "Shai Gilgeous-Alexander Over 1.5 3-Pointers Made",
-      "prob": 0.526,
-      "fair": 0.5438,
-      "edge": -0.0179,
-      "ev": -0.0956,
-      "price": -139,
+      "prob": 0.5363,
+      "fair": 0.556,
+      "edge": -0.0197,
+      "ev": -0.0963,
+      "price": -146,
       "book": "DraftKings",
       "proj": 2.0405,
       "l10": 0.6,
@@ -917,7 +1125,7 @@
       "reasons": [
        [
         "+",
-        "Chance it hits: 53%. DraftKings prices over 1.5 at -139 (54% after removing their margin); our model says 60%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+        "Chance it hits: 54%. DraftKings prices over 1.5 at -146 (56% after removing their margin); our model says 60%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
        ],
        [
         "+",
@@ -928,8 +1136,8 @@
         "Recent form: went over 1.5 in 6 of his last 10 games and 13 of his last 20."
        ],
        [
-        "i",
-        "Model vs DraftKings: 60% vs 54% (model higher by 5 pts, within the allowed gap)."
+        "+",
+        "Model vs DraftKings: 60% vs 56% (they agree)."
        ],
        [
         "+",
@@ -974,13 +1182,211 @@
       "card": "fair",
       "dk_line": null,
       "player_id": 4278073,
-      "price_fmt": "-139"
+      "price_fmt": "-146"
      }
     ],
     "title": "Fair price",
     "name": "fair",
     "n_qualified": 5,
     "n_filled": 0
+   }
+  ],
+  "prizepicks": [
+   {
+    "size": 3,
+    "prob": 0.2309,
+    "legs": [
+     {
+      "kind": "card",
+      "tier": "PrizePicks",
+      "game_id": "401910170",
+      "matchup": "DET @ OKC",
+      "player": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "stat": "pts",
+      "stat_label": "Points",
+      "side": "over",
+      "line": 26.5,
+      "label": "Shai Gilgeous-Alexander More 26.5 Points",
+      "prob": 0.7228,
+      "fair": 0.7611,
+      "edge": 0.2228,
+      "ev": 0.1778,
+      "price": null,
+      "book": "PrizePicks",
+      "proj": 32.8246,
+      "l10": 0.7,
+      "l20": 0.8,
+      "reasons": [
+       [
+        "+",
+        "Chance it hits: 72%. DraftKings has 32.5 (over -104 / under -123); PrizePicks' 26.5 is 6 easier for More. Matching DraftKings' price puts More 26.5 at 76%; our model says 77%."
+       ],
+       [
+        "+",
+        "Projection: 32.8 points tonight (his usual 29.3; DraftKings implies 32.6) vs PrizePicks' 26.5."
+       ],
+       [
+        "+",
+        "Recent form: went more 26.5 in 7 of his last 10 and 16 of his last 20."
+       ],
+       [
+        "+",
+        "Minutes: projected 34.9 (last 10 avg 35.4, stable at \u00b12.4)."
+       ],
+       [
+        "+",
+        "Matchup overall: +7.5% points vs his usual output (1 check for this pick, 0 against)."
+       ],
+       [
+        "+",
+        "Minutes: projected 37.5 minutes vs usual 34.9 (+2.6 with teammates out) (+7.5%)."
+       ],
+       [
+        "i",
+        "Position defense: DET allow 7% fewer points per minute to guards than average. Checked, but it had no measurable effect last season, so it is not counted."
+       ],
+       [
+        "i",
+        "Shooting allowed: DET allow 51.8% effective FG (#26 worst defense). Checked, but it had no measurable effect last season, so it is not counted."
+       ],
+       [
+        "i",
+        "Rim protection: DET block 5.4 shots per 100 possessions (#4 most). Checked, but it had no measurable effect last season, so it is not counted."
+       ]
+      ],
+      "matchup_net": 0.0751,
+      "below_bar": false,
+      "prob_model": 0.7683,
+      "card": "prizepicks",
+      "dk_line": 32.5,
+      "player_id": 4278073
+     },
+     {
+      "kind": "card",
+      "tier": "PrizePicks",
+      "game_id": "401910171",
+      "matchup": "DAL @ GSW",
+      "player": "Brandin Podziemski",
+      "team": "GSW",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "side": "over",
+      "line": 5.0,
+      "label": "Brandin Podziemski More 5.0 Rebounds",
+      "prob": 0.5676,
+      "fair": 0.563,
+      "edge": 0.0676,
+      "ev": 0.0226,
+      "price": null,
+      "book": "PrizePicks",
+      "proj": 6.0712,
+      "l10": 0.5556,
+      "l20": 0.5263,
+      "reasons": [
+       [
+        "!",
+        "Chance it hits: 57%. DraftKings has 5.5 (over -105 / under -125); PrizePicks' 5.0 is 0.5 easier for More. Matching DraftKings' price puts More 5.0 at 56%; our model says 63%."
+       ],
+       [
+        "+",
+        "Projection: 6.1 rebounds tonight (his usual 5.1; DraftKings implies 5.7) vs PrizePicks' 5.0."
+       ],
+       [
+        "i",
+        "Recent form: went more 5.0 in 5 of his last 10 and 10 of his last 20."
+       ],
+       [
+        "+",
+        "Minutes: projected 32.9 (last 10 avg 34.4, stable at \u00b12.5)."
+       ],
+       [
+        "+",
+        "Matchup overall: +20.2% rebounds vs his usual output (3 checks for this pick, 0 against)."
+       ],
+       [
+        "+",
+        "Minutes: projected 38.3 minutes vs usual 32.9 (+5.4 with teammates out) (+16.3%)."
+       ],
+       [
+        "+",
+        "Teammates out: GSW without Kristaps Porzingis (15%), Jimmy Butler III (13%), Draymond Green (10%) of the team's rebounds (+1.9%)."
+       ],
+       [
+        "+",
+        "Position defense: DAL allow 4% more rebounds per minute to guards than average (+1.2%)."
+       ]
+      ],
+      "matchup_net": 0.2019,
+      "below_bar": true,
+      "prob_model": 0.6293,
+      "card": "prizepicks",
+      "dk_line": 5.5,
+      "player_id": 4709138
+     },
+     {
+      "kind": "card",
+      "tier": "PrizePicks",
+      "game_id": "401910169",
+      "matchup": "TOR @ WAS",
+      "player": "AJ Dybantsa",
+      "team": "WAS",
+      "stat": "pts",
+      "stat_label": "Points",
+      "side": "under",
+      "line": 17.5,
+      "label": "AJ Dybantsa Less 17.5 Points",
+      "prob": 0.5629,
+      "fair": 0.5197,
+      "edge": 0.0629,
+      "ev": 0.0179,
+      "price": null,
+      "book": "PrizePicks",
+      "proj": 16.9514,
+      "l10": 0.6,
+      "l20": 0.5,
+      "reasons": [
+       [
+        "!",
+        "Chance it hits: 56%. DraftKings has the same line (17.5) and prices this side at -123. Matching DraftKings' price puts Less 17.5 at 52%; our model says 57%."
+       ],
+       [
+        "+",
+        "Projection: 17.0 points tonight (his usual 16.8; DraftKings implies 17.7) vs PrizePicks' 17.5."
+       ],
+       [
+        "i",
+        "Recent form: went less 17.5 in 6 of his last 10 and 10 of his last 20."
+       ],
+       [
+        "+",
+        "Minutes: projected 35.1 (last 10 avg 34.8, stable at \u00b11.5)."
+       ],
+       [
+        "+",
+        "Matchup overall: +0.0% points vs his usual output (0 checks for this pick, 0 against)."
+       ],
+       [
+        "i",
+        "Position defense: TOR allow 4% fewer points per minute to forwards than average. Checked, but it had no measurable effect last season, so it is not counted."
+       ],
+       [
+        "i",
+        "Rim protection: TOR block 4.5 shots per 100 possessions (#20 most). Checked, but it had no measurable effect last season, so it is not counted."
+       ]
+      ],
+      "matchup_net": -0.0,
+      "below_bar": true,
+      "prob_model": 0.5711,
+      "card": "prizepicks",
+      "dk_line": 17.5,
+      "player_id": 5142718
+     }
+    ],
+    "title": "PrizePicks",
+    "name": "prizepicks",
+    "n_qualified": 1,
+    "n_filled": 2
    }
   ]
  },
@@ -1507,7 +1913,7 @@
   },
   {
    "ok": true,
-   "text": "Injury report: 115 listed"
+   "text": "Injury report: 116 listed"
   },
   {
    "ok": true,
@@ -1515,7 +1921,7 @@
   },
   {
    "ok": true,
-   "text": "52 rotation players out tonight"
+   "text": "56 rotation players out tonight"
   },
   {
    "ok": true,
@@ -1523,7 +1929,7 @@
   },
   {
    "ok": true,
-   "text": "PrizePicks: downloads in the final run, 1 hour before the first tip"
+   "text": "PrizePicks: 482 lines, 24 credits used, 226 left this month"
   }
  ],
  "odds_enabled": true,
@@ -1565,7 +1971,8 @@
   ],
   "TOR": [
    "Kawhi Leonard",
-   "Scottie Barnes"
+   "Scottie Barnes",
+   "Jakob Poeltl"
   ],
   "OKC": [
    "Jalen Williams",
@@ -1575,7 +1982,8 @@
    "Ajay Mitchell"
   ],
   "CHA": [
-   "Kon Knueppel"
+   "Kon Knueppel",
+   "Moussa Diabate"
   ],
   "CHI": [
    "Caleb Wilson",
@@ -1617,11 +2025,15 @@
    "P.J. Washington",
    "Kyrie Irving"
   ],
+  "NYK": [
+   "Landry Shamet"
+  ],
   "SAC": [
    "Keegan Murray"
   ],
   "PHI": [
-   "Joel Embiid"
+   "Joel Embiid",
+   "LeBron James"
   ],
   "HOU": [
    "Jabari Smith Jr."
