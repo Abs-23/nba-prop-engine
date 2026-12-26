@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "date_label": "Saturday, December 26, 2026",
- "generated": "2026-12-26 16:52 UTC",
+ "generated": "2026-12-26 17:02 UTC",
  "games_today": 8,
  "safe": [],
  "market": [
@@ -162,172 +162,6 @@
    "dk_line": null,
    "player_id": 5144091,
    "price_fmt": "-141"
-  },
-  {
-   "kind": "card",
-   "tier": "Most likely",
-   "game_id": "401910191",
-   "matchup": "TOR @ ORL",
-   "player": "Jalen Suggs",
-   "team": "ORL",
-   "stat": "reb",
-   "stat_label": "Rebounds",
-   "side": "over",
-   "line": 4.5,
-   "label": "Jalen Suggs Over 4.5 Rebounds",
-   "prob": 0.5806,
-   "fair": 0.578,
-   "edge": 0.0027,
-   "ev": -0.0588,
-   "price": -161,
-   "book": "DraftKings",
-   "proj": 5.5199,
-   "l10": 0.7,
-   "l20": 0.7,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 58%. DraftKings prices over 4.5 at -161 (58% after removing their margin); our model says 63%. The two are blended using how each predicted results at real lines."
-    ],
-    [
-     "+",
-     "Projection: 5.5 rebounds tonight (his usual 5.1) vs the line of 4.5."
-    ],
-    [
-     "+",
-     "Recent form: went over 4.5 in 7 of his last 10 games and 14 of his last 20."
-    ],
-    [
-     "i",
-     "Model vs DraftKings: 63% vs 58% (model higher by 5 pts, within the allowed gap)."
-    ],
-    [
-     "i",
-     "Minutes: projected 29.2 (last 10 avg 28.3, fairly stable at \u00b15.0)."
-    ],
-    [
-     "+",
-     "Matchup overall: +4.5% rebounds vs his usual output (4 checks for this pick, 2 against)."
-    ],
-    [
-     "+",
-     "Minutes: projected 30.3 minutes vs usual 29.2 (+1.1 with teammates out) (+3.8%)."
-    ],
-    [
-     "!",
-     "Rebound chances: 82.6 total rebounds per game in TOR games (#29 of 30) (-2.4%)."
-    ],
-    [
-     "+",
-     "Opponent players out: TOR without Jakob Poeltl (18%), Scottie Barnes (15%), Kawhi Leonard (14%) of their rebounds (+2.0%)."
-    ],
-    [
-     "+",
-     "Teammates out: ORL without Paolo Banchero (20%), Goga Bitadze (19%), Franz Wagner (15%) of the team's rebounds (+1.0%)."
-    ],
-    [
-     "+",
-     "Opponent rebounding: TOR grab 49.3% of all rebounds in their games (#18 of 30); Poeltl 6.8 rpg, Jackson-Davis 6.4 rpg (+0.9%)."
-    ],
-    [
-     "!",
-     "Position defense: TOR allow 3% fewer rebounds per minute to guards than average (-0.8%)."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.045,
-   "below_bar": false,
-   "prob_model": 0.6319,
-   "card": "likely",
-   "dk_line": null,
-   "player_id": 4432165,
-   "price_fmt": "-161"
-  },
-  {
-   "kind": "card",
-   "tier": "Fair price",
-   "game_id": "401910188",
-   "matchup": "CHA @ ATL",
-   "player": "Naz Reid",
-   "team": "CHA",
-   "stat": "fg3m",
-   "stat_label": "3-Pointers Made",
-   "side": "under",
-   "line": 2.5,
-   "label": "Naz Reid Under 2.5 3-Pointers Made",
-   "prob": 0.5801,
-   "fair": 0.5579,
-   "edge": 0.0222,
-   "ev": -0.0253,
-   "price": -147,
-   "book": "DraftKings",
-   "proj": 2.327,
-   "l10": 0.6,
-   "l20": 0.6,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 58%. DraftKings prices under 2.5 at -147 (56% after removing their margin); our model says 59%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
-    ],
-    [
-     "+",
-     "Projection: 2.3 3-pointers made tonight (his usual 2.3) vs the line of 2.5."
-    ],
-    [
-     "i",
-     "Recent form: went under 2.5 in 6 of his last 10 games and 12 of his last 20."
-    ],
-    [
-     "+",
-     "Model vs DraftKings: 59% vs 56% (they agree)."
-    ],
-    [
-     "+",
-     "Minutes: projected 34.2 (last 10 avg 35.7, stable at \u00b13.7)."
-    ],
-    [
-     "+",
-     "Matchup overall: -2.5% 3-pointers made vs his usual output (3 checks for this pick, 3 against)."
-    ],
-    [
-     "+",
-     "Vegas team total: Vegas implied team total 104.0 points (-3.3%)."
-    ],
-    [
-     "+",
-     "Position defense: ATL allow 13% fewer 3-pointers made per minute to centers than average (-3.1%)."
-    ],
-    [
-     "!",
-     "Minutes: projected 35.0 minutes vs usual 34.2 (+0.8 with teammates out) (+2.5%)."
-    ],
-    [
-     "!",
-     "Opponent players out: ATL without Jalen Johnson (13%), CJ McCollum (11%), Aaron Wiggins (10%) of their minutes (+1.3%)."
-    ],
-    [
-     "!",
-     "Teammates out: CHA without Coby White (19%), Kon Knueppel (13%), Moussa Diabate (0%) of the team's 3PA (+1.1%)."
-    ],
-    [
-     "+",
-     "3s allowed: 43% of shots vs ATL are 3s (#20 most) (-0.8%)."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.0248,
-   "below_bar": false,
-   "prob_model": 0.5889,
-   "card": "fair",
-   "dk_line": null,
-   "player_id": 4396971,
-   "price_fmt": "-147"
   },
   {
    "kind": "card",
@@ -1146,6 +980,89 @@
   {
    "kind": "card",
    "tier": "Fair price",
+   "game_id": "401910191",
+   "matchup": "TOR @ ORL",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "stat": "reb",
+   "stat_label": "Rebounds",
+   "side": "over",
+   "line": 4.5,
+   "label": "Jalen Suggs Over 4.5 Rebounds",
+   "prob": 0.555,
+   "fair": 0.5477,
+   "edge": 0.0073,
+   "ev": -0.0514,
+   "price": -141,
+   "book": "DraftKings",
+   "proj": 5.5199,
+   "l10": 0.7,
+   "l20": 0.7,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 56%. DraftKings prices over 4.5 at -141 (55% after removing their margin); our model says 63%. The two are blended using how each predicted results at real lines."
+    ],
+    [
+     "+",
+     "Projection: 5.5 rebounds tonight (his usual 5.1) vs the line of 4.5."
+    ],
+    [
+     "+",
+     "Recent form: went over 4.5 in 7 of his last 10 games and 14 of his last 20."
+    ],
+    [
+     "i",
+     "Model vs DraftKings: 63% vs 55% (model higher by 8 pts, within the allowed gap)."
+    ],
+    [
+     "i",
+     "Minutes: projected 29.2 (last 10 avg 28.3, fairly stable at \u00b15.0)."
+    ],
+    [
+     "+",
+     "Matchup overall: +4.5% rebounds vs his usual output (4 checks for this pick, 2 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 30.3 minutes vs usual 29.2 (+1.1 with teammates out) (+3.8%)."
+    ],
+    [
+     "!",
+     "Rebound chances: 82.6 total rebounds per game in TOR games (#29 of 30) (-2.4%)."
+    ],
+    [
+     "+",
+     "Opponent players out: TOR without Jakob Poeltl (18%), Scottie Barnes (15%), Kawhi Leonard (14%) of their rebounds (+2.0%)."
+    ],
+    [
+     "+",
+     "Teammates out: ORL without Paolo Banchero (20%), Goga Bitadze (19%), Franz Wagner (15%) of the team's rebounds (+1.0%)."
+    ],
+    [
+     "+",
+     "Opponent rebounding: TOR grab 49.3% of all rebounds in their games (#18 of 30); Poeltl 6.8 rpg, Jackson-Davis 6.4 rpg (+0.9%)."
+    ],
+    [
+     "!",
+     "Position defense: TOR allow 3% fewer rebounds per minute to guards than average (-0.8%)."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.045,
+   "below_bar": false,
+   "prob_model": 0.6319,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4432165,
+   "price_fmt": "-141"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
    "game_id": "401910192",
    "matchup": "DET @ CHI",
    "player": "Ausar Thompson",
@@ -1957,11 +1874,11 @@
    "side": "under",
    "line": 12.5,
    "label": "Scoot Henderson Under 12.5 Points",
-   "prob": 0.5399,
-   "fair": 0.4969,
-   "edge": 0.043,
-   "ev": 0.0263,
-   "price": -111,
+   "prob": 0.5373,
+   "fair": 0.4938,
+   "edge": 0.0435,
+   "ev": 0.0257,
+   "price": -110,
    "book": "DraftKings",
    "proj": 13.0143,
    "l10": 0.6,
@@ -1969,7 +1886,7 @@
    "reasons": [
     [
      "+",
-     "Chance it hits: 54%. DraftKings prices under 12.5 at -111 (50% after removing their margin); our model says 54%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+     "Chance it hits: 54%. DraftKings prices under 12.5 at -110 (49% after removing their margin); our model says 54%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
     ],
     [
      "!",
@@ -1981,7 +1898,7 @@
     ],
     [
      "+",
-     "Model vs DraftKings: 54% vs 50% (they agree)."
+     "Model vs DraftKings: 54% vs 49% (they agree)."
     ],
     [
      "i",
@@ -2010,86 +1927,7 @@
    "card": "fair",
    "dk_line": null,
    "player_id": 4683678,
-   "price_fmt": "-111"
-  },
-  {
-   "kind": "card",
-   "tier": "Fair price",
-   "game_id": "401910191",
-   "matchup": "TOR @ ORL",
-   "player": "Wendell Carter Jr.",
-   "team": "ORL",
-   "stat": "reb",
-   "stat_label": "Rebounds",
-   "side": "over",
-   "line": 7.5,
-   "label": "Wendell Carter Jr. Over 7.5 Rebounds",
-   "prob": 0.5395,
-   "fair": 0.5343,
-   "edge": 0.0052,
-   "ev": -0.0549,
-   "price": -133,
-   "book": "DraftKings",
-   "proj": 8.4976,
-   "l10": 0.6,
-   "l20": 0.6,
-   "reasons": [
-    [
-     "+",
-     "Chance it hits: 54%. DraftKings prices over 7.5 at -133 (53% after removing their margin); our model says 60%. The two are blended using how each predicted results at real lines."
-    ],
-    [
-     "+",
-     "Projection: 8.5 rebounds tonight (his usual 7.8) vs the line of 7.5."
-    ],
-    [
-     "i",
-     "Recent form: went over 7.5 in 6 of his last 10 games and 12 of his last 20."
-    ],
-    [
-     "i",
-     "Model vs DraftKings: 60% vs 53% (model higher by 6 pts, within the allowed gap)."
-    ],
-    [
-     "i",
-     "Minutes: projected 30.4 (last 10 avg 30.5, fairly stable at \u00b15.4)."
-    ],
-    [
-     "+",
-     "Matchup overall: +6.7% rebounds vs his usual output (4 checks for this pick, 1 against)."
-    ],
-    [
-     "+",
-     "Minutes: projected 32.0 minutes vs usual 30.4 (+1.6 with teammates out) (+5.4%)."
-    ],
-    [
-     "!",
-     "Rebound chances: 82.6 total rebounds per game in TOR games (#29 of 30) (-2.4%)."
-    ],
-    [
-     "+",
-     "Opponent players out: TOR without Jakob Poeltl (18%), Scottie Barnes (15%), Kawhi Leonard (14%) of their rebounds (+2.0%)."
-    ],
-    [
-     "+",
-     "Teammates out: ORL without Paolo Banchero (20%), Goga Bitadze (19%), Franz Wagner (15%) of the team's rebounds (+1.0%)."
-    ],
-    [
-     "+",
-     "Opponent rebounding: TOR grab 49.3% of all rebounds in their games (#18 of 30); Poeltl 6.8 rpg, Jackson-Davis 6.4 rpg (+0.9%)."
-    ],
-    [
-     "i",
-     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-    ]
-   ],
-   "matchup_net": 0.0666,
-   "below_bar": false,
-   "prob_model": 0.595,
-   "card": "fair",
-   "dk_line": null,
-   "player_id": 4277847,
-   "price_fmt": "-133"
+   "price_fmt": "-110"
   },
   {
    "kind": "card",
@@ -2173,6 +2011,176 @@
    "dk_line": null,
    "player_id": 5144091,
    "price_fmt": "-110"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401910191",
+   "matchup": "TOR @ ORL",
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "stat": "ast",
+   "stat_label": "Assists",
+   "side": "over",
+   "line": 5.5,
+   "label": "Immanuel Quickley Over 5.5 Assists",
+   "prob": 0.5337,
+   "fair": 0.5622,
+   "edge": -0.0285,
+   "ev": -0.1106,
+   "price": -150,
+   "book": "DraftKings",
+   "proj": 7.1887,
+   "l10": 0.8,
+   "l20": 0.8,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 53%. DraftKings prices over 5.5 at -150 (56% after removing their margin); our model says 67%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+    ],
+    [
+     "+",
+     "Projection: 7.2 assists tonight (his usual 6.8) vs the line of 5.5."
+    ],
+    [
+     "+",
+     "Recent form: went over 5.5 in 8 of his last 10 games and 16 of his last 20."
+    ],
+    [
+     "i",
+     "Model vs DraftKings: 67% vs 56% (model higher by 11 pts, within the allowed gap)."
+    ],
+    [
+     "+",
+     "Line moved from 6.5 to 5.5 since it opened (it moved against this side, so the number is now easier)."
+    ],
+    [
+     "+",
+     "Minutes: projected 31.5 (last 10 avg 31.6, stable at \u00b14.7)."
+    ],
+    [
+     "+",
+     "Matchup overall: +5.2% assists vs his usual output (5 checks for this pick, 2 against)."
+    ],
+    [
+     "+",
+     "Teammates out: TOR without Scottie Barnes (23%), Jakob Poeltl (6%), Kawhi Leonard (5%) of the team's assists (+3.4%)."
+    ],
+    [
+     "!",
+     "Vegas team total: Vegas implied team total 106.5 points (-3.0%)."
+    ],
+    [
+     "+",
+     "Minutes: projected 32.4 minutes vs usual 31.5 (+0.9 with teammates out) (+2.9%)."
+    ],
+    [
+     "+",
+     "Opponent players out: ORL without Paolo Banchero (16%), Franz Wagner (14%), Goga Bitadze (11%) of their minutes (+2.7%)."
+    ],
+    [
+     "!",
+     "Position defense: ORL allow 7% fewer assists per minute to guards than average (-2.4%)."
+    ],
+    [
+     "+",
+     "Assisted shots allowed: 68% of made shots vs ORL are assisted (#6 most) (+0.9%)."
+    ],
+    [
+     "+",
+     "Turnovers forced: ORL force 13.3 turnovers per 100 possessions (#21 most) (+0.7%)."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0516,
+   "below_bar": false,
+   "prob_model": 0.6723,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4395724,
+   "price_fmt": "-150"
+  },
+  {
+   "kind": "card",
+   "tier": "Fair price",
+   "game_id": "401910191",
+   "matchup": "TOR @ ORL",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "stat": "reb",
+   "stat_label": "Rebounds",
+   "side": "over",
+   "line": 7.5,
+   "label": "Wendell Carter Jr. Over 7.5 Rebounds",
+   "prob": 0.5311,
+   "fair": 0.5244,
+   "edge": 0.0067,
+   "ev": -0.0507,
+   "price": -127,
+   "book": "DraftKings",
+   "proj": 8.4976,
+   "l10": 0.6,
+   "l20": 0.6,
+   "reasons": [
+    [
+     "+",
+     "Chance it hits: 53%. DraftKings prices over 7.5 at -127 (52% after removing their margin); our model says 60%. The two are blended using how each predicted results at real lines."
+    ],
+    [
+     "+",
+     "Projection: 8.5 rebounds tonight (his usual 7.8) vs the line of 7.5."
+    ],
+    [
+     "i",
+     "Recent form: went over 7.5 in 6 of his last 10 games and 12 of his last 20."
+    ],
+    [
+     "i",
+     "Model vs DraftKings: 60% vs 52% (model higher by 7 pts, within the allowed gap)."
+    ],
+    [
+     "i",
+     "Minutes: projected 30.4 (last 10 avg 30.5, fairly stable at \u00b15.4)."
+    ],
+    [
+     "+",
+     "Matchup overall: +6.7% rebounds vs his usual output (4 checks for this pick, 1 against)."
+    ],
+    [
+     "+",
+     "Minutes: projected 32.0 minutes vs usual 30.4 (+1.6 with teammates out) (+5.4%)."
+    ],
+    [
+     "!",
+     "Rebound chances: 82.6 total rebounds per game in TOR games (#29 of 30) (-2.4%)."
+    ],
+    [
+     "+",
+     "Opponent players out: TOR without Jakob Poeltl (18%), Scottie Barnes (15%), Kawhi Leonard (14%) of their rebounds (+2.0%)."
+    ],
+    [
+     "+",
+     "Teammates out: ORL without Paolo Banchero (20%), Goga Bitadze (19%), Franz Wagner (15%) of the team's rebounds (+1.0%)."
+    ],
+    [
+     "+",
+     "Opponent rebounding: TOR grab 49.3% of all rebounds in their games (#18 of 30); Poeltl 6.8 rpg, Jackson-Davis 6.4 rpg (+0.9%)."
+    ],
+    [
+     "i",
+     "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+    ]
+   ],
+   "matchup_net": 0.0666,
+   "below_bar": false,
+   "prob_model": 0.595,
+   "card": "fair",
+   "dk_line": null,
+   "player_id": 4277847,
+   "price_fmt": "-127"
   },
   {
    "kind": "card",
@@ -2491,7 +2499,7 @@
   "likely": [
    {
     "size": 3,
-    "prob": 0.2208,
+    "prob": 0.2277,
     "legs": [
      {
       "kind": "card",
@@ -2575,89 +2583,6 @@
      {
       "kind": "card",
       "tier": "Most likely",
-      "game_id": "401910191",
-      "matchup": "TOR @ ORL",
-      "player": "Jalen Suggs",
-      "team": "ORL",
-      "stat": "reb",
-      "stat_label": "Rebounds",
-      "side": "over",
-      "line": 4.5,
-      "label": "Jalen Suggs Over 4.5 Rebounds",
-      "prob": 0.5806,
-      "fair": 0.578,
-      "edge": 0.0027,
-      "ev": -0.0588,
-      "price": -161,
-      "book": "DraftKings",
-      "proj": 5.5199,
-      "l10": 0.7,
-      "l20": 0.7,
-      "reasons": [
-       [
-        "+",
-        "Chance it hits: 58%. DraftKings prices over 4.5 at -161 (58% after removing their margin); our model says 63%. The two are blended using how each predicted results at real lines."
-       ],
-       [
-        "+",
-        "Projection: 5.5 rebounds tonight (his usual 5.1) vs the line of 4.5."
-       ],
-       [
-        "+",
-        "Recent form: went over 4.5 in 7 of his last 10 games and 14 of his last 20."
-       ],
-       [
-        "i",
-        "Model vs DraftKings: 63% vs 58% (model higher by 5 pts, within the allowed gap)."
-       ],
-       [
-        "i",
-        "Minutes: projected 29.2 (last 10 avg 28.3, fairly stable at \u00b15.0)."
-       ],
-       [
-        "+",
-        "Matchup overall: +4.5% rebounds vs his usual output (4 checks for this pick, 2 against)."
-       ],
-       [
-        "+",
-        "Minutes: projected 30.3 minutes vs usual 29.2 (+1.1 with teammates out) (+3.8%)."
-       ],
-       [
-        "!",
-        "Rebound chances: 82.6 total rebounds per game in TOR games (#29 of 30) (-2.4%)."
-       ],
-       [
-        "+",
-        "Opponent players out: TOR without Jakob Poeltl (18%), Scottie Barnes (15%), Kawhi Leonard (14%) of their rebounds (+2.0%)."
-       ],
-       [
-        "+",
-        "Teammates out: ORL without Paolo Banchero (20%), Goga Bitadze (19%), Franz Wagner (15%) of the team's rebounds (+1.0%)."
-       ],
-       [
-        "+",
-        "Opponent rebounding: TOR grab 49.3% of all rebounds in their games (#18 of 30); Poeltl 6.8 rpg, Jackson-Davis 6.4 rpg (+0.9%)."
-       ],
-       [
-        "!",
-        "Position defense: TOR allow 3% fewer rebounds per minute to guards than average (-0.8%)."
-       ],
-       [
-        "i",
-        "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-       ]
-      ],
-      "matchup_net": 0.045,
-      "below_bar": false,
-      "prob_model": 0.6319,
-      "card": "likely",
-      "dk_line": null,
-      "player_id": 4432165,
-      "price_fmt": "-161"
-     },
-     {
-      "kind": "card",
-      "tier": "Most likely",
       "game_id": "401910192",
       "matchup": "DET @ CHI",
       "player": "Josh Giddey",
@@ -2733,18 +2658,105 @@
       "dk_line": null,
       "player_id": 4871145,
       "price_fmt": "-162"
+     },
+     {
+      "kind": "card",
+      "tier": "Most likely",
+      "game_id": "401910188",
+      "matchup": "CHA @ ATL",
+      "player": "Onyeka Okongwu",
+      "team": "ATL",
+      "stat": "fg3m",
+      "stat_label": "3-Pointers Made",
+      "side": "over",
+      "line": 1.5,
+      "label": "Onyeka Okongwu Over 1.5 3-Pointers Made",
+      "prob": 0.5986,
+      "fair": 0.6202,
+      "edge": -0.0215,
+      "ev": -0.0944,
+      "price": -195,
+      "book": "DraftKings",
+      "proj": 2.3498,
+      "l10": 0.6,
+      "l20": 0.7,
+      "reasons": [
+       [
+        "+",
+        "Chance it hits: 60%. DraftKings prices over 1.5 at -195 (62% after removing their margin); our model says 66%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
+       ],
+       [
+        "+",
+        "Projection: 2.3 3-pointers made tonight (his usual 2.2) vs the line of 1.5."
+       ],
+       [
+        "i",
+        "Recent form: went over 1.5 in 6 of his last 10 games and 14 of his last 20."
+       ],
+       [
+        "+",
+        "Model vs DraftKings: 66% vs 62% (they agree)."
+       ],
+       [
+        "+",
+        "Line moved from 2.5 to 1.5 since it opened (it moved against this side, so the number is now easier)."
+       ],
+       [
+        "+",
+        "Minutes: projected 30.2 (last 10 avg 30.0, stable at \u00b14.3)."
+       ],
+       [
+        "+",
+        "Matchup overall: +8.3% 3-pointers made vs his usual output (4 checks for this pick, 1 against)."
+       ],
+       [
+        "+",
+        "Minutes: projected 31.9 minutes vs usual 30.2 (+1.7 with teammates out) (+5.5%)."
+       ],
+       [
+        "+",
+        "Teammates out: ATL without Aaron Wiggins (16%), CJ McCollum (10%), Jalen Johnson (9%) of the team's 3PA (+2.5%)."
+       ],
+       [
+        "!",
+        "Vegas team total: Vegas implied team total 109.5 points (-1.3%)."
+       ],
+       [
+        "+",
+        "Opponent players out: CHA without Coby White (12%), Kon Knueppel (12%), Moussa Diabate (12%) of their minutes (+1.0%)."
+       ],
+       [
+        "+",
+        "Position defense: CHA allow 4% more 3-pointers made per minute to forwards than average (+0.8%)."
+       ],
+       [
+        "i",
+        "3P% allowed: CHA allow 38.3% from three (#1 worst). Checked, but it had no measurable effect last season, so it is not counted."
+       ],
+       [
+        "i",
+        "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+       ]
+      ],
+      "matchup_net": 0.0835,
+      "below_bar": true,
+      "prob_model": 0.6578,
+      "card": "likely",
+      "dk_line": null,
+      "player_id": 4431680,
+      "price_fmt": "-195"
      }
     ],
     "title": "Most likely",
     "name": "likely",
-    "n_qualified": 2,
-    "n_filled": 1
+    "n_qualified": 1,
+    "n_filled": 2
    }
   ],
   "fair": [
    {
     "size": 6,
-    "prob": 0.0368,
+    "prob": 0.0356,
     "legs": [
      {
       "kind": "card",
@@ -2824,89 +2836,6 @@
       "dk_line": null,
       "player_id": 5144091,
       "price_fmt": "-141"
-     },
-     {
-      "kind": "card",
-      "tier": "Fair price",
-      "game_id": "401910188",
-      "matchup": "CHA @ ATL",
-      "player": "Naz Reid",
-      "team": "CHA",
-      "stat": "fg3m",
-      "stat_label": "3-Pointers Made",
-      "side": "under",
-      "line": 2.5,
-      "label": "Naz Reid Under 2.5 3-Pointers Made",
-      "prob": 0.5801,
-      "fair": 0.5579,
-      "edge": 0.0222,
-      "ev": -0.0253,
-      "price": -147,
-      "book": "DraftKings",
-      "proj": 2.327,
-      "l10": 0.6,
-      "l20": 0.6,
-      "reasons": [
-       [
-        "+",
-        "Chance it hits: 58%. DraftKings prices under 2.5 at -147 (56% after removing their margin); our model says 59%. The two are blended using how each predicted results at real lines, including the market's lean toward overs (unders beat DraftKings' price ~3.5 pts on average)."
-       ],
-       [
-        "+",
-        "Projection: 2.3 3-pointers made tonight (his usual 2.3) vs the line of 2.5."
-       ],
-       [
-        "i",
-        "Recent form: went under 2.5 in 6 of his last 10 games and 12 of his last 20."
-       ],
-       [
-        "+",
-        "Model vs DraftKings: 59% vs 56% (they agree)."
-       ],
-       [
-        "+",
-        "Minutes: projected 34.2 (last 10 avg 35.7, stable at \u00b13.7)."
-       ],
-       [
-        "+",
-        "Matchup overall: -2.5% 3-pointers made vs his usual output (3 checks for this pick, 3 against)."
-       ],
-       [
-        "+",
-        "Vegas team total: Vegas implied team total 104.0 points (-3.3%)."
-       ],
-       [
-        "+",
-        "Position defense: ATL allow 13% fewer 3-pointers made per minute to centers than average (-3.1%)."
-       ],
-       [
-        "!",
-        "Minutes: projected 35.0 minutes vs usual 34.2 (+0.8 with teammates out) (+2.5%)."
-       ],
-       [
-        "!",
-        "Opponent players out: ATL without Jalen Johnson (13%), CJ McCollum (11%), Aaron Wiggins (10%) of their minutes (+1.3%)."
-       ],
-       [
-        "!",
-        "Teammates out: CHA without Coby White (19%), Kon Knueppel (13%), Moussa Diabate (0%) of the team's 3PA (+1.1%)."
-       ],
-       [
-        "+",
-        "3s allowed: 43% of shots vs ATL are 3s (#20 most) (-0.8%)."
-       ],
-       [
-        "i",
-        "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
-       ]
-      ],
-      "matchup_net": 0.0248,
-      "below_bar": false,
-      "prob_model": 0.5889,
-      "card": "fair",
-      "dk_line": null,
-      "player_id": 4396971,
-      "price_fmt": "-147"
      },
      {
       "kind": "card",
@@ -3263,6 +3192,89 @@
       "dk_line": null,
       "player_id": 4432194,
       "price_fmt": "-123"
+     },
+     {
+      "kind": "card",
+      "tier": "Fair price",
+      "game_id": "401910193",
+      "matchup": "PHX @ DAL",
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "stat": "reb",
+      "stat_label": "Rebounds",
+      "side": "over",
+      "line": 6.5,
+      "label": "Cooper Flagg Over 6.5 Rebounds",
+      "prob": 0.5607,
+      "fair": 0.556,
+      "edge": 0.0047,
+      "ev": -0.0553,
+      "price": -146,
+      "book": "DraftKings",
+      "proj": 7.488,
+      "l10": 1.0,
+      "l20": 0.7,
+      "reasons": [
+       [
+        "+",
+        "Chance it hits: 56%. DraftKings prices over 6.5 at -146 (56% after removing their margin); our model says 62%. The two are blended using how each predicted results at real lines."
+       ],
+       [
+        "+",
+        "Projection: 7.5 rebounds tonight (his usual 7.3) vs the line of 6.5."
+       ],
+       [
+        "+",
+        "Recent form: went over 6.5 in 10 of his last 10 games and 14 of his last 20."
+       ],
+       [
+        "i",
+        "Model vs DraftKings: 62% vs 56% (model higher by 6 pts, within the allowed gap)."
+       ],
+       [
+        "+",
+        "Line moved from 7.5 to 6.5 since it opened (it moved against this side, so the number is now easier)."
+       ],
+       [
+        "+",
+        "Minutes: projected 36.3 (last 10 avg 37.5, stable at \u00b13.3)."
+       ],
+       [
+        "+",
+        "Matchup overall: +3.0% rebounds vs his usual output (3 checks for this pick, 2 against)."
+       ],
+       [
+        "+",
+        "Minutes: projected 37.3 minutes vs usual 36.3 (+1.1 with teammates out) (+3.0%)."
+       ],
+       [
+        "!",
+        "Position defense: PHX allow 7% fewer rebounds per minute to forwards than average (-2.0%)."
+       ],
+       [
+        "+",
+        "Opponent rebounding: PHX grab 48.4% of all rebounds in their games (#23 of 30); Williams 7.5 rpg, Maluach 6.6 rpg (+1.8%)."
+       ],
+       [
+        "!",
+        "Rebound chances: 85.2 total rebounds per game in PHX games (#24 of 30) (-0.9%)."
+       ],
+       [
+        "+",
+        "Opponent players out: PHX without Mark Williams (16%), Collin Gillespie (11%), Dillon Brooks (6%) of their rebounds (+0.9%)."
+       ],
+       [
+        "i",
+        "Extra rest (3+ days): 3 days since last game. Checked, but it had no measurable effect last season, so it is not counted."
+       ]
+      ],
+      "matchup_net": 0.0295,
+      "below_bar": false,
+      "prob_model": 0.6202,
+      "card": "fair",
+      "dk_line": null,
+      "player_id": 5041939,
+      "price_fmt": "-146"
      }
     ],
     "title": "Fair price",
@@ -3812,7 +3824,7 @@
   },
   {
    "ok": true,
-   "text": "PrizePicks: 277 lines, 26 credits used, 154 left this month"
+   "text": "PrizePicks: 277 lines (downloaded earlier today)"
   }
  ],
  "odds_enabled": true,
