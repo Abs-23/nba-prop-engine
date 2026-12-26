@@ -12,6 +12,7 @@ player_id,player,team,height,pos
 5177362,Riley Minix,CLE,79.0,F
 4432187,Reece Beekman,WAS,75.0,G
 4593049,Orlando Robinson,CHI,82.0,C
+4277843,Gary Trent Jr.,MIL,77.0,G
 4278039,Nickeil Alexander-Walker,ATL,77.0,G
 4684443,Rafael Castro,ATL,81.0,F
 4869342,Dyson Daniels,ATL,79.0,G
@@ -312,7 +313,6 @@ player_id,player,team,height,pos
 4591725,Ryan Rollins,MIL,75.0,G
 4397114,Cormac Ryan,MIL,77.0,G
 4277922,Jericho Sims,MIL,82.0,C
-4277843,Gary Trent Jr.,MIL,77.0,G
 3133628,Myles Turner,MIL,83.0,C
 5105623,Kel'el Ware,MIL,84.0,C
 4432816,LaMelo Ball,MIN,79.0,G
